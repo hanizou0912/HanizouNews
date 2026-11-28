@@ -347,7 +347,7 @@
     <div class="header-inner">
       <div class="brand">
         <span class="brand-title">DAILY SIGNAL — MS WORK EDITION</span>
-        <span class="brand-sub">2026/11/28 (Sat) 発行</span>
+        <span class="brand-sub">2026/11/29 (Sun) 発行</span>
       </div>
       <div class="nav-group">
         <a class="tab-link active" href="./work.html">💼 MS仕事用</a>
@@ -364,25 +364,25 @@
     
     <article class="card">
       <div class="card-meta">
-        <span class="badge badge-ms">Microsoft基盤・セキュリティ</span>
+        <span class="badge badge-ms">Microsoft 基盤・セキュリティ</span>
         
         <span class="tag">#Intune</span>
         
-        <span class="tag">#Windows Server</span>
+        <span class="tag">#AIガバナンス</span>
         
-        <span class="tag">#クラウド管理</span>
+        <span class="tag">#エンドポイント管理</span>
         
       </div>
-      <h2 class="article-title">Microsoft IntuneによるWindows Serverのクラウド一元管理手法</h2>
+      <h2 class="article-title">Microsoft IntuneによるローカルAIエージェントのガバナンス統制と企業管理の勘所</h2>
 
       <div class="block">
         <div class="block-title">📖 これまでのあらすじ・前提</div>
-        <p>これまでクライアントPCの管理が中心だったMicrosoft Intuneにおいて、サーバーワークロードのクラウド移行ニーズが高まってきている。現場のIT管理者からは、PCと同等のポリシーやセキュリティ設定でサーバーも一元管理したいという要望が強く寄せられていた。特にワークステーション用途などで利用される一部のWindows Serverにおいて、管理手法の共通化が急務となっていた。</p>
+        <p>従業員が日常業務でローカルAIエージェントを使用し、リポジトリへのアクセスやファイル分析、タスク自動化を行う機会が急速に増えています。管理されたデバイス上での利便性が高まる一方で、企業側としてはセキュリティリスクやシャドーIT化の懸念が浮上していました。こうした背景から、IT管理部門が野良AIを把握し適切にコントロールする仕組みが急務となっていました。</p>
       </div>
 
       <div class="block">
         <div class="block-title">🔍 何が起きたか・構造の解説</div>
-        <p>Microsoftは、Intuneを活用してWindows Serverを通常のPC端末と同様にクラウド上で直接管理する機能の提供を進めている。これにより、従来のグループポリシー（GPO）やオンプレミス前提のActive Directoryに依存していたサーバー管理の一部を、モダンなクラウド管理へ移行することが可能になる。パッチ適用やセキュリティベースラインの適用をクラウド側から一気通貫で行える点が最大の特徴である。</p>
+        <p>Microsoft Intuneを活用することで、エンドポイント上で稼働するローカルAIエージェントの動作を可視化し、一元的にガバナンスを効かせる手法が示されています。デバイス側で処理されるAIであっても、管理ポリシーによってアクセス権限や外部サービスとの連携を制限できます。これにより、機密データの流出を防ぎつつ、従業員が安全にAIツールを活用できる環境を構築できるようになります。</p>
       </div>
 
       <div class="block">
@@ -391,17 +391,17 @@
           
           <div class="flow-step">
             <span class="flow-num">STEP 1</span>
-            IntuneによるWindows Serverの管理範囲が拡大する
+            従業員によるローカルAIエージェントの利用拡大
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 2</span>
-            PCとサーバーの管理基盤がクラウド上に一本化される
+            Intuneによるデバイス横断でのポリシー適用と可視化
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 3</span>
-            オンプレミスADへの依存度が下がり運用工数が大幅に削減される
+            セキュリティを担保した安全なAI活用の両立
           </div>
           
         </div>
@@ -410,35 +410,35 @@
       
       <div class="glossary">
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-1-1')">📘 Microsoft Intune</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-1-1')">📘 ローカルAIエージェント</button>
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-1-2')">📘 ワークロード</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-1-2')">📘 Intune</button>
         
       </div>
       
       <div id="g-1-1" class="glossary-box">
-        <strong>Microsoft Intune：</strong>クラウドベースのエンドポイント管理（MDM/MAM）サービス。PCやモバイルに加えサーバーの管理にも対応範囲を拡大中。
+        <strong>ローカルAIエージェント：</strong>クラウド側ではなく、手元のデバイス上で動作して作業を補助するAIプログラム。
       </div>
       
       <div id="g-1-2" class="glossary-box">
-        <strong>ワークロード：</strong>システムやサーバー上で実行される処理や業務アプリケーション、データの総称。
+        <strong>Intune：</strong>マイクロソフトが提供するクラウドベースのエンドポイント管理（MDM/MAM）サービス。
       </div>
       
       
 
       <div class="contrarian">
         <div class="block-title">⚡ 逆張り・リスク・実務上の注意点</div>
-        <p>サーバー固有の複雑な設定やレガシーなアプリケーションが稼働する環境では、クラウド管理への完全移行が予期せぬ不具合を招くリスクがある。段階的な適用検証と、万が一の際のロールバック手順の事前確認が不可欠である。</p>
+        <p>厳格なポリシーを適用しすぎると、かえって従業員の業務効率が低下したり、非公式なツールへの逃避（シャドーIT）を招いたりするリスクがあります。利便性と統制のバランスを見極めた段階的なポリシー設計が不可欠です。</p>
       </div>
 
       <textarea hidden id="ai-prompt-dd-1">以下のニュースについて深掘りして壁打ちしたいです。
 
-【タイトル】Microsoft IntuneによるWindows Serverのクラウド一元管理手法
-【カテゴリ】Microsoft基盤・セキュリティ
-【前提・あらすじ】これまでクライアントPCの管理が中心だったMicrosoft Intuneにおいて、サーバーワークロードのクラウド移行ニーズが高まってきている。現場のIT管理者からは、PCと同等のポリシーやセキュリティ設定でサーバーも一元管理したいという要望が強く寄せられていた。特にワークステーション用途などで利用される一部のWindows Serverにおいて、管理手法の共通化が急務となっていた。
-【構造・要点】Microsoftは、Intuneを活用してWindows Serverを通常のPC端末と同様にクラウド上で直接管理する機能の提供を進めている。これにより、従来のグループポリシー（GPO）やオンプレミス前提のActive Directoryに依存していたサーバー管理の一部を、モダンなクラウド管理へ移行することが可能になる。パッチ適用やセキュリティベースラインの適用をクラウド側から一気通貫で行える点が最大の特徴である。
-【注意点・逆張り視点】サーバー固有の複雑な設定やレガシーなアプリケーションが稼働する環境では、クラウド管理への完全移行が予期せぬ不具合を招くリスクがある。段階的な適用検証と、万が一の際のロールバック手順の事前確認が不可欠である。
-【元記事URL】https://techcommunity.microsoft.com/t5/intune-customer-success/manage-windows-servers-alongside-pcs-with-microsoft-intune/ba-p/4572643
+【タイトル】Microsoft IntuneによるローカルAIエージェントのガバナンス統制と企業管理の勘所
+【カテゴリ】Microsoft 基盤・セキュリティ
+【前提・あらすじ】従業員が日常業務でローカルAIエージェントを使用し、リポジトリへのアクセスやファイル分析、タスク自動化を行う機会が急速に増えています。管理されたデバイス上での利便性が高まる一方で、企業側としてはセキュリティリスクやシャドーIT化の懸念が浮上していました。こうした背景から、IT管理部門が野良AIを把握し適切にコントロールする仕組みが急務となっていました。
+【構造・要点】Microsoft Intuneを活用することで、エンドポイント上で稼働するローカルAIエージェントの動作を可視化し、一元的にガバナンスを効かせる手法が示されています。デバイス側で処理されるAIであっても、管理ポリシーによってアクセス権限や外部サービスとの連携を制限できます。これにより、機密データの流出を防ぎつつ、従業員が安全にAIツールを活用できる環境を構築できるようになります。
+【注意点・逆張り視点】厳格なポリシーを適用しすぎると、かえって従業員の業務効率が低下したり、非公式なツールへの逃避（シャドーIT）を招いたりするリスクがあります。利便性と統制のバランスを見極めた段階的なポリシー設計が不可欠です。
+【元記事URL】https://techcommunity.microsoft.com/t5/intune-customer-success/a-guide-to-governing-local-ai-agents-with-intune/ba-p/4573284
 
 上記を踏まえて、以下の観点でさらに踏み込んで解説してください。
 1. エンタープライズ環境（Microsoft 365 / Azure / Intune / Entra ID等）の実務・設計への具体的な影響
@@ -446,10 +446,10 @@
 3. 次に私が深掘り・確認すべき論点（3つ）</textarea>
 
       <div class="card-footer">
-        <a href="https://techcommunity.microsoft.com/t5/intune-customer-success/manage-windows-servers-alongside-pcs-with-microsoft-intune/ba-p/4572643" target="_blank" rel="noopener">元記事を読む ↗</a>
+        <a href="https://techcommunity.microsoft.com/t5/intune-customer-success/a-guide-to-governing-local-ai-agents-with-intune/ba-p/4573284" target="_blank" rel="noopener">元記事を読む ↗</a>
         <div class="footer-actions">
           <button class="ai-btn" onclick="openDeepDive('ai-prompt-dd-1')">🤖 AIで深掘り</button>
-          <button class="memo-btn" data-title="Microsoft IntuneによるWindows Serverのクラウド一元管理手法" data-url="https://techcommunity.microsoft.com/t5/intune-customer-success/manage-windows-servers-alongside-pcs-with-microsoft-intune/ba-p/4572643" onclick="toggleMemo(this)">🔖 メモに追加</button>
+          <button class="memo-btn" data-title="Microsoft IntuneによるローカルAIエージェントのガバナンス統制と企業管理の勘所" data-url="https://techcommunity.microsoft.com/t5/intune-customer-success/a-guide-to-governing-local-ai-agents-with-intune/ba-p/4573284" onclick="toggleMemo(this)">🔖 メモに追加</button>
         </div>
       </div>
     </article>
@@ -457,7 +457,7 @@
     
     <article class="card">
       <div class="card-meta">
-        <span class="badge badge-ms">Microsoft AI・クラウド・モダンワーク</span>
+        <span class="badge badge-ms">Microsoft AI・クラウド</span>
         
         <span class="tag">#Copilot</span>
         
@@ -466,16 +466,16 @@
         <span class="tag">#Workspaces</span>
         
       </div>
-      <h2 class="article-title">Microsoft Ignite 2026で発表された「Copilot」の次世代ワークスペース機能</h2>
+      <h2 class="article-title">Microsoft Ignite 2026で発表されたCopilotの大幅進化と「仕事の新しいOS」への挑戦</h2>
 
       <div class="block">
         <div class="block-title">📖 これまでのあらすじ・前提</div>
-        <p>Microsoftは年次カンファレンス「Ignite 2026」において、Copilotを単なるチャットアシスタントから「仕事の新しいOS」へと進化させる重大なアップデートを発表した。これまでのアプリ個別の利用や手動での切り替え作業が、ユーザーの業務効率を分断しているという課題があった。組織におけるAI活用の定着率をさらに高めるための抜本的な刷新が求められていた。</p>
+        <p>マイクロソフトは「Microsoft Ignite 2026」を開催し、AIの活用フェーズを単なるチャット補助から、自律的な業務遂行へと大きくシフトさせる方針を示しました。これまでの個別ツールの枠を超えて、ユーザーとAIエージェントが密に協働する仕組みが求められていました。競合AIサービスが台頭する中、コストパフォーマンスと統合性の面で優位性を示す必要性もありました。</p>
       </div>
 
       <div class="block">
         <div class="block-title">🔍 何が起きたか・構造の解説</div>
-        <p>今回のアップデートでは、業務向けCopilotアプリにOffice機能が直接統合され、チャット機能と自律的な業務遂行機能が1つの画面にシームレスに集約された。新機能の「Workspaces」などでは、人とAIエージェントが同じ画面上で協働し、複雑なタスクを並行して処理できるよう設計されている。競合製品と比較してコストパフォーマンスに優れつつ、実務に直結する機能拡張が図られている。</p>
+        <p>今回のアップデートでは、業務向けCopilotアプリにOffice機能が統合され、チャット画面と自律業務が1画面に集約されました。「Workspaces」の導入により、人とエージェントが協働してタスクを進行できる環境が整えられています。さらに、財務などの特定業務向けスキルが急増し、コスト効率も競合比で最大84%低く抑えられるなど、実務での本格導入を後押しする仕様となっています。</p>
       </div>
 
       <div class="block">
@@ -484,17 +484,17 @@
           
           <div class="flow-step">
             <span class="flow-num">STEP 1</span>
-            CopilotにOffice機能とWorkspacesが統合される
+            Ignite 2026での「仕事の新しいOS」を掲げた新機能群の発表
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 2</span>
-            ユーザーとAIエージェントが同一画面で協働可能になる
+            1画面への統合とWorkspacesによる協働体制の構築
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 3</span>
-            日常業務の分断が解消され、組織全体でAIの生産性が飛躍的に向上する
+            コスト優位性と特化型スキルの拡充による企業導入の加速
           </div>
           
         </div>
@@ -505,32 +505,32 @@
         
         <button class="chip" onclick="toggleGlossary(this, 'g-2-1')">📘 Ignite</button>
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-2-2')">📘 エージェント</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-2-2')">📘 Workspaces</button>
         
       </div>
       
       <div id="g-2-1" class="glossary-box">
-        <strong>Ignite：</strong>MicrosoftがITプロフェッショナルや開発者向けに毎年開催する世界最大級のテクニカルカンファレンス。
+        <strong>Ignite：</strong>マイクロソフトがITプロフェッショナルや開発者向けに開催する最大規模の年次カンファレンス。
       </div>
       
       <div id="g-2-2" class="glossary-box">
-        <strong>エージェント：</strong>人間の指示を受けて自律的に判断し、データの収集やタスクの実行を行う高度なAIプログラム。
+        <strong>Workspaces：</strong>人間とAIエージェントが協働して一連のタスクを進めるための統合作業空間。
       </div>
       
       
 
       <div class="contrarian">
         <div class="block-title">⚡ 逆張り・リスク・実務上の注意点</div>
-        <p>機能が多岐にわたる一方で、エンドユーザーが新しいUIや操作フローに適応しきれず、社内サポートへの問い合わせが急増するリスクがある。事前にパイロットグループを組織した段階的な展開が成功の鍵となる。</p>
+        <p>機能やスキルが急激に拡張される一方で、現場のユーザーがすべての機能を把握して使いこなすのは容易ではありません。管理者側で利用ガイドラインやユースケースを事前に整理しないと、投資対効果が見えにくくなる点に注意が必要です。</p>
       </div>
 
       <textarea hidden id="ai-prompt-dd-2">以下のニュースについて深掘りして壁打ちしたいです。
 
-【タイトル】Microsoft Ignite 2026で発表された「Copilot」の次世代ワークスペース機能
-【カテゴリ】Microsoft AI・クラウド・モダンワーク
-【前提・あらすじ】Microsoftは年次カンファレンス「Ignite 2026」において、Copilotを単なるチャットアシスタントから「仕事の新しいOS」へと進化させる重大なアップデートを発表した。これまでのアプリ個別の利用や手動での切り替え作業が、ユーザーの業務効率を分断しているという課題があった。組織におけるAI活用の定着率をさらに高めるための抜本的な刷新が求められていた。
-【構造・要点】今回のアップデートでは、業務向けCopilotアプリにOffice機能が直接統合され、チャット機能と自律的な業務遂行機能が1つの画面にシームレスに集約された。新機能の「Workspaces」などでは、人とAIエージェントが同じ画面上で協働し、複雑なタスクを並行して処理できるよう設計されている。競合製品と比較してコストパフォーマンスに優れつつ、実務に直結する機能拡張が図られている。
-【注意点・逆張り視点】機能が多岐にわたる一方で、エンドユーザーが新しいUIや操作フローに適応しきれず、社内サポートへの問い合わせが急増するリスクがある。事前にパイロットグループを組織した段階的な展開が成功の鍵となる。
+【タイトル】Microsoft Ignite 2026で発表されたCopilotの大幅進化と「仕事の新しいOS」への挑戦
+【カテゴリ】Microsoft AI・クラウド
+【前提・あらすじ】マイクロソフトは「Microsoft Ignite 2026」を開催し、AIの活用フェーズを単なるチャット補助から、自律的な業務遂行へと大きくシフトさせる方針を示しました。これまでの個別ツールの枠を超えて、ユーザーとAIエージェントが密に協働する仕組みが求められていました。競合AIサービスが台頭する中、コストパフォーマンスと統合性の面で優位性を示す必要性もありました。
+【構造・要点】今回のアップデートでは、業務向けCopilotアプリにOffice機能が統合され、チャット画面と自律業務が1画面に集約されました。「Workspaces」の導入により、人とエージェントが協働してタスクを進行できる環境が整えられています。さらに、財務などの特定業務向けスキルが急増し、コスト効率も競合比で最大84%低く抑えられるなど、実務での本格導入を後押しする仕様となっています。
+【注意点・逆張り視点】機能やスキルが急激に拡張される一方で、現場のユーザーがすべての機能を把握して使いこなすのは容易ではありません。管理者側で利用ガイドラインやユースケースを事前に整理しないと、投資対効果が見えにくくなる点に注意が必要です。
 【元記事URL】https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5SFI5MFBaUVNFbnZIZjhURXRnZTJlNGxDUWtwdU5BSFlSTGNNb2YxNTdXb21zQ2k5ZWd3QnJfelhnVEFXR1ptNExJN2p2SmRR?oc=5
 
 上記を踏まえて、以下の観点でさらに踏み込んで解説してください。
@@ -542,7 +542,7 @@
         <a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5SFI5MFBaUVNFbnZIZjhURXRnZTJlNGxDUWtwdU5BSFlSTGNNb2YxNTdXb21zQ2k5ZWd3QnJfelhnVEFXR1ptNExJN2p2SmRR?oc=5" target="_blank" rel="noopener">元記事を読む ↗</a>
         <div class="footer-actions">
           <button class="ai-btn" onclick="openDeepDive('ai-prompt-dd-2')">🤖 AIで深掘り</button>
-          <button class="memo-btn" data-title="Microsoft Ignite 2026で発表された「Copilot」の次世代ワークスペース機能" data-url="https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5SFI5MFBaUVNFbnZIZjhURXRnZTJlNGxDUWtwdU5BSFlSTGNNb2YxNTdXb21zQ2k5ZWd3QnJfelhnVEFXR1ptNExJN2p2SmRR?oc=5" onclick="toggleMemo(this)">🔖 メモに追加</button>
+          <button class="memo-btn" data-title="Microsoft Ignite 2026で発表されたCopilotの大幅進化と「仕事の新しいOS」への挑戦" data-url="https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5SFI5MFBaUVNFbnZIZjhURXRnZTJlNGxDUWtwdU5BSFlSTGNNb2YxNTdXb21zQ2k5ZWd3QnJfelhnVEFXR1ptNExJN2p2SmRR?oc=5" onclick="toggleMemo(this)">🔖 メモに追加</button>
         </div>
       </div>
     </article>
@@ -557,17 +557,17 @@
           <div class="card-meta">
             <span class="badge badge-ms">MS小ネタ</span>
           </div>
-          <h3 class="radar-title">Exchange Onlineで「Reject Direct Send」が一般提供（GA）開始</h3>
-          <p class="radar-body">プリンターや業務アプライアンスからの直接送信（Direct Send）を拒否する設定が正式にGA。セキュリティ強化のため従来の認証なしメール送信の見直しが必須。管理者は自社システムの送信経路の点検が急務。</p>
-          <div class="radar-why"><strong>なぜ今話題？：</strong>不正なスプーフィングや脆弱性を突いたメール送信を根本からブロックするため。</div>
+          <h3 class="radar-title">Exchange Onlineで「ダイレクトセンド拒否」機能が一般提供へ</h3>
+          <p class="radar-body">複合機や社内アプリから認証なしでメールを直接送信する「ダイレクトセンド」の拒否機能が正式に一般提供（GA）を開始しました。セキュリティリスクの高い古い送信方法をブロックし、不正中継やなりすましを防ぐための重要なアップデートです。管理者側は社内デバイスからの送信方式の見直しが迫られます。</p>
+          <div class="radar-why"><strong>なぜ今話題？：</strong>メールセキュリティ強化の流れにおいて、脆弱な送信経路を塞ぐ施策が標準機能として提供開始されたため。</div>
         </div>
 
         <textarea hidden id="ai-prompt-qr-1">以下のトピックについて、もう少し詳しく教えてください。
 
-【タイトル】Exchange Onlineで「Reject Direct Send」が一般提供（GA）開始
+【タイトル】Exchange Onlineで「ダイレクトセンド拒否」機能が一般提供へ
 【カテゴリ】MS小ネタ
-【概要】プリンターや業務アプライアンスからの直接送信（Direct Send）を拒否する設定が正式にGA。セキュリティ強化のため従来の認証なしメール送信の見直しが必須。管理者は自社システムの送信経路の点検が急務。
-【なぜ今話題か】不正なスプーフィングや脆弱性を突いたメール送信を根本からブロックするため。
+【概要】複合機や社内アプリから認証なしでメールを直接送信する「ダイレクトセンド」の拒否機能が正式に一般提供（GA）を開始しました。セキュリティリスクの高い古い送信方法をブロックし、不正中継やなりすましを防ぐための重要なアップデートです。管理者側は社内デバイスからの送信方式の見直しが迫られます。
+【なぜ今話題か】メールセキュリティ強化の流れにおいて、脆弱な送信経路を塞ぐ施策が標準機能として提供開始されたため。
 【元記事URL】https://techcommunity.microsoft.com/t5/exchange-team-blog/reject-direct-send-now-generally-available-in-exchange-online/ba-p/4573787
 
 前提知識がなくてもわかるように背景を整理したうえで、今後注目すべきポイントを3点挙げてください。</textarea>
@@ -576,7 +576,7 @@
           <a href="https://techcommunity.microsoft.com/t5/exchange-team-blog/reject-direct-send-now-generally-available-in-exchange-online/ba-p/4573787" target="_blank" rel="noopener">元記事 ↗</a>
           <div class="footer-actions">
             <button class="ai-btn" onclick="openDeepDive('ai-prompt-qr-1')">🤖 深掘り</button>
-            <button class="memo-btn" data-title="Exchange Onlineで「Reject Direct Send」が一般提供（GA）開始" data-url="https://techcommunity.microsoft.com/t5/exchange-team-blog/reject-direct-send-now-generally-available-in-exchange-online/ba-p/4573787" onclick="toggleMemo(this)">🔖 メモ</button>
+            <button class="memo-btn" data-title="Exchange Onlineで「ダイレクトセンド拒否」機能が一般提供へ" data-url="https://techcommunity.microsoft.com/t5/exchange-team-blog/reject-direct-send-now-generally-available-in-exchange-online/ba-p/4573787" onclick="toggleMemo(this)">🔖 メモ</button>
           </div>
         </div>
       </article>
@@ -586,26 +586,26 @@
           <div class="card-meta">
             <span class="badge badge-ms">MS小ネタ</span>
           </div>
-          <h3 class="radar-title">iOS/iPadOSのBYOD向けに「Webベースのデバイス登録」が推奨</h3>
-          <p class="radar-body">個人所有端末（BYOD）をIntuneに登録する際、専用アプリを必須としないWebベースの登録方法が推奨化。ユーザーのプライバシー配慮と管理負荷軽減を両立。導入企業のセットアップ手順に影響を与える。</p>
-          <div class="radar-why"><strong>なぜ今話題？：</strong>リモートワークや柔軟な働き方において、BYODのセキュリティ担保手法が変化しているため。</div>
+          <h3 class="radar-title">Microsoft Edge for Businessが企業向けブラウザーのシェア拡大</h3>
+          <p class="radar-body">Ignite 2026において、Microsoft Edge for Businessが世界で最も利用されている企業向けブラウザーになったことが発表されました。セキュリティと個人用プロファイルの分離をはじめとする企業向け管理機能が評価されています。今後も組織の安全なWebアクセス基盤として存在感が増していく見込みです。</p>
+          <div class="radar-why"><strong>なぜ今話題？：</strong>Ignite 2026のタイミングで最新のエンタープライズ向け機能と利用実績がアピールされたため。</div>
         </div>
 
         <textarea hidden id="ai-prompt-qr-2">以下のトピックについて、もう少し詳しく教えてください。
 
-【タイトル】iOS/iPadOSのBYOD向けに「Webベースのデバイス登録」が推奨
+【タイトル】Microsoft Edge for Businessが企業向けブラウザーのシェア拡大
 【カテゴリ】MS小ネタ
-【概要】個人所有端末（BYOD）をIntuneに登録する際、専用アプリを必須としないWebベースの登録方法が推奨化。ユーザーのプライバシー配慮と管理負荷軽減を両立。導入企業のセットアップ手順に影響を与える。
-【なぜ今話題か】リモートワークや柔軟な働き方において、BYODのセキュリティ担保手法が変化しているため。
-【元記事URL】https://techcommunity.microsoft.com/t5/intune-customer-success/use-web-based-device-enrollment-for-byod-enrollment-on-ios/ba-p/4576027
+【概要】Ignite 2026において、Microsoft Edge for Businessが世界で最も利用されている企業向けブラウザーになったことが発表されました。セキュリティと個人用プロファイルの分離をはじめとする企業向け管理機能が評価されています。今後も組織の安全なWebアクセス基盤として存在感が増していく見込みです。
+【なぜ今話題か】Ignite 2026のタイミングで最新のエンタープライズ向け機能と利用実績がアピールされたため。
+【元記事URL】https://news.google.com/rss/articles/CBMijgFBVV95cUxNU1I4R3ByZDg0bm0td1Q1WVgxTHY3X1pfNnpPUTBXYU42RDRDQkJJQTZSRzhVSDZudDZ2cU1RRGVNcUgzbE1xb2pSa3ZqU09qdzVISk5kTzBDa05naTA4VGY4VnJLdHZMdzhFWnpURmdySmFOUm1fTWFJX3VtWDBZRDVFWmxEVWJ6dWVQRXdB?oc=5
 
 前提知識がなくてもわかるように背景を整理したうえで、今後注目すべきポイントを3点挙げてください。</textarea>
 
         <div class="card-footer">
-          <a href="https://techcommunity.microsoft.com/t5/intune-customer-success/use-web-based-device-enrollment-for-byod-enrollment-on-ios/ba-p/4576027" target="_blank" rel="noopener">元記事 ↗</a>
+          <a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxNU1I4R3ByZDg0bm0td1Q1WVgxTHY3X1pfNnpPUTBXYU42RDRDQkJJQTZSRzhVSDZudDZ2cU1RRGVNcUgzbE1xb2pSa3ZqU09qdzVISk5kTzBDa05naTA4VGY4VnJLdHZMdzhFWnpURmdySmFOUm1fTWFJX3VtWDBZRDVFWmxEVWJ6dWVQRXdB?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
           <div class="footer-actions">
             <button class="ai-btn" onclick="openDeepDive('ai-prompt-qr-2')">🤖 深掘り</button>
-            <button class="memo-btn" data-title="iOS/iPadOSのBYOD向けに「Webベースのデバイス登録」が推奨" data-url="https://techcommunity.microsoft.com/t5/intune-customer-success/use-web-based-device-enrollment-for-byod-enrollment-on-ios/ba-p/4576027" onclick="toggleMemo(this)">🔖 メモ</button>
+            <button class="memo-btn" data-title="Microsoft Edge for Businessが企業向けブラウザーのシェア拡大" data-url="https://news.google.com/rss/articles/CBMijgFBVV95cUxNU1I4R3ByZDg0bm0td1Q1WVgxTHY3X1pfNnpPUTBXYU42RDRDQkJJQTZSRzhVSDZudDZ2cU1RRGVNcUgzbE1xb2pSa3ZqU09qdzVISk5kTzBDa05naTA4VGY4VnJLdHZMdzhFWnpURmdySmFOUm1fTWFJX3VtWDBZRDVFWmxEVWJ6dWVQRXdB?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
           </div>
         </div>
       </article>
@@ -615,8 +615,8 @@
 
     <div class="section-label">Cross Analysis — 編集長コラム</div>
     <section class="column-card">
-      <h2 class="article-title">クラウド管理の高度化とAIエージェントの融合がもたらす新しいIT運用の形</h2>
-      <p style="margin:0;">本日はIntuneによるサーバー管理やExchangeのセキュリティ強化といった堅実な基盤アップデートと、Ignite 2026で発表されたCopilotの新機能というモダンワークの進化が同時に報じられました。一見すると別々の領域に見えますが、これらは「インフラのクラウド集約」と「AIによる業務の自動化」という1つの大きなトレンドで繋がっています。管理者はセキュリティとガバナンスをしっかりと担保しつつ、最先端のAIエージェントを現場に定着させる二刀流のスキルが求められています。</p>
+      <h2 class="article-title">エンドポイント統制からAI協働へ：マイクロソフトが描く次世代の仕事環境</h2>
+      <p style="margin:0;">本日のトピックでは、IntuneによるローカルAIのガバナンス統制といった足回りのセキュリティ強化と、Copilotの1画面統合やWorkspacesといった最先端のAI協働機能が同時に動いていることがわかります。管理者はデバイスやメール送信の安全性を確実に担保しつつ、現場では「仕事の新しいOS」としてのAIをいかに取り入れるかという両面のアプローチが求められています。セキュリティと生産性の向上を矛盾させずに同時並行で進めることが、今のIT運用における最大のテーマとなっています。</p>
     </section>
   </main>
 
@@ -689,7 +689,7 @@
     }
 
     function copyMemos() {
-      const lines = ["**📌 気になったトピック (2026/11/28 (Sat))**"];
+      const lines = ["**📌 気になったトピック (2026/11/29 (Sun))**"];
       for (const [title, url] of savedMemos.entries()) {
         lines.push(`- ${title}\n  ${url}`);
       }
