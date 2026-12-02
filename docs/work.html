@@ -347,7 +347,7 @@
     <div class="header-inner">
       <div class="brand">
         <span class="brand-title">DAILY SIGNAL — MS WORK EDITION</span>
-        <span class="brand-sub">2026/12/02 (Wed) 発行</span>
+        <span class="brand-sub">2026/12/03 (Thu) 発行</span>
       </div>
       <div class="nav-group">
         <a class="tab-link active" href="./work.html">💼 MS仕事用</a>
@@ -366,23 +366,23 @@
       <div class="card-meta">
         <span class="badge badge-ms">Microsoft 基盤・セキュリティ</span>
         
-        <span class="tag">#Intune</span>
+        <span class="tag">#Exchange Online</span>
         
-        <span class="tag">#BYOD</span>
+        <span class="tag">#Direct Send</span>
         
-        <span class="tag">#iOS</span>
+        <span class="tag">#セキュリティ</span>
         
       </div>
-      <h2 class="article-title">IntuneのiOS向け「Webベースデバイス登録」でBYOD管理をよりスムーズに</h2>
+      <h2 class="article-title">Exchange Onlineの「Direct Send」廃止が一般提供へ、なりすまし対策の徹底</h2>
 
       <div class="block">
         <div class="block-title">📖 これまでのあらすじ・前提</div>
-        <p>スマートフォンなどの私物端末を業務利用するBYOD環境において、これまでは専用のポータルアプリの導入や細かなプロファイル設定がエンドユーザーにとってのハードルとなっていました。特にiOS/iPadOSデバイスでは、Apple特有の厳格なセキュリティ要件と利便性のバランスを取る必要があり、管理者側でも導入手順の簡略化が求められていました。こうした背景から、Microsoft Intuneではブラウザを主軸とした新しい登録方式の展開が進められています。</p>
+        <p>これまで多くの企業で複合機や社内アプリから認証なしでメールを送るためにDirect Sendが使われてきた。しかし、フィッシング攻撃やスパム送信の踏み台にされるリスクが指摘され続けていた。セキュリティ強化の一環として、Microsoftはこの機能の見直しを進めてきた。</p>
       </div>
 
       <div class="block">
         <div class="block-title">🔍 何が起きたか・構造の解説</div>
-        <p>今回注目されている「Webベースデバイス登録」は、専用アプリを介さずに一般的なWebブラウザ上で認証と登録プロセスを完結させる仕組みです。ユーザーは案内されたURLにアクセスし、組織のアカウントでサインインするだけで、最小限の手間でデバイス管理下への組み込みが可能になります。これにより、初期セットアップにかかる時間が大幅に短縮され、特に短期間で入れ替わるスタッフや非IT系の従業員が多い現場での展開負荷が劇的に軽減されます。</p>
+        <p>2025年4月に発表されたDirect Sendの制限機能がついに一般提供（GA）を開始した。これにより、事前の認証なしにExchange Onlineを経由して外部や内部へメールを送信する仕組みが厳しく制限される。今後は適切なSMTP AUTHやアプリケーション連携による認証を強制される形になる。</p>
       </div>
 
       <div class="block">
@@ -391,17 +391,17 @@
           
           <div class="flow-step">
             <span class="flow-num">STEP 1</span>
-            専用アプリのインストールや初期キッティングのステップが不要になる
+            Direct Sendの脆弱性や悪用リスクが表面化する
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 2</span>
-            ユーザーがブラウザ経由で直接サインインし、スムーズにデバイス登録を完了できる
+            Microsoftが制限機能の導入と仕様の段階的廃止を進める
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 3</span>
-            管理者側のサポート工数が削減され、BYOD導入のハードルが大きく下がる
+            管理者側で従来の安易なメール送信経路の改修が必須となる
           </div>
           
         </div>
@@ -410,35 +410,35 @@
       
       <div class="glossary">
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-1-1')">📘 BYOD</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-1-1')">📘 Direct Send</button>
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-1-2')">📘 Intune</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-1-2')">📘 一般提供 (GA)</button>
         
       </div>
       
       <div id="g-1-1" class="glossary-box">
-        <strong>BYOD：</strong>Bring Your Own Deviceの略。従業員が私物のスマートフォンやPCを持ち込んで業務に活用すること。
+        <strong>Direct Send：</strong>認証情報なしでExchange Onlineを経由してメールを送信する仕組み。設定が簡易な反面、セキュリティ上のリスクが大きい。
       </div>
       
       <div id="g-1-2" class="glossary-box">
-        <strong>Intune：</strong>マイクロソフトが提供するクラウドベースのエンドポイント管理（MDM/MAM）サービス。
+        <strong>一般提供 (GA)：</strong>プレビュー版から正式版となり、全ての商用テナントで本番運用が推奨される状態のこと。
       </div>
       
       
 
       <div class="contrarian">
         <div class="block-title">⚡ 逆張り・リスク・実務上の注意点</div>
-        <p>手軽に登録できる一方で、ユーザー側の操作ミスによる不完全な設定や、セキュリティポリシーが適切に適用されていない端末が野良デバイスとして放置されるリスクがあります。導入時は条件付きアクセスなどと組み合わせて、ガバナンスが確実に効く状態を事前に担保することが不可欠です。</p>
+        <p>社内の古い複合機やレガシーな自社製システムでDirect Sendに依存している場合、この変更の適用によって突如メール送信が停止する障害が発生するリスクがある。事前に影響範囲を洗い出し、セキュアな送信方法への移行計画を急ぐ必要がある。</p>
       </div>
 
       <textarea hidden id="ai-prompt-dd-1">以下のニュースについて深掘りして壁打ちしたいです。
 
-【タイトル】IntuneのiOS向け「Webベースデバイス登録」でBYOD管理をよりスムーズに
+【タイトル】Exchange Onlineの「Direct Send」廃止が一般提供へ、なりすまし対策の徹底
 【カテゴリ】Microsoft 基盤・セキュリティ
-【前提・あらすじ】スマートフォンなどの私物端末を業務利用するBYOD環境において、これまでは専用のポータルアプリの導入や細かなプロファイル設定がエンドユーザーにとってのハードルとなっていました。特にiOS/iPadOSデバイスでは、Apple特有の厳格なセキュリティ要件と利便性のバランスを取る必要があり、管理者側でも導入手順の簡略化が求められていました。こうした背景から、Microsoft Intuneではブラウザを主軸とした新しい登録方式の展開が進められています。
-【構造・要点】今回注目されている「Webベースデバイス登録」は、専用アプリを介さずに一般的なWebブラウザ上で認証と登録プロセスを完結させる仕組みです。ユーザーは案内されたURLにアクセスし、組織のアカウントでサインインするだけで、最小限の手間でデバイス管理下への組み込みが可能になります。これにより、初期セットアップにかかる時間が大幅に短縮され、特に短期間で入れ替わるスタッフや非IT系の従業員が多い現場での展開負荷が劇的に軽減されます。
-【注意点・逆張り視点】手軽に登録できる一方で、ユーザー側の操作ミスによる不完全な設定や、セキュリティポリシーが適切に適用されていない端末が野良デバイスとして放置されるリスクがあります。導入時は条件付きアクセスなどと組み合わせて、ガバナンスが確実に効く状態を事前に担保することが不可欠です。
-【元記事URL】https://techcommunity.microsoft.com/t5/intune-customer-success/use-web-based-device-enrollment-for-byod-enrollment-on-ios/ba-p/4576027
+【前提・あらすじ】これまで多くの企業で複合機や社内アプリから認証なしでメールを送るためにDirect Sendが使われてきた。しかし、フィッシング攻撃やスパム送信の踏み台にされるリスクが指摘され続けていた。セキュリティ強化の一環として、Microsoftはこの機能の見直しを進めてきた。
+【構造・要点】2025年4月に発表されたDirect Sendの制限機能がついに一般提供（GA）を開始した。これにより、事前の認証なしにExchange Onlineを経由して外部や内部へメールを送信する仕組みが厳しく制限される。今後は適切なSMTP AUTHやアプリケーション連携による認証を強制される形になる。
+【注意点・逆張り視点】社内の古い複合機やレガシーな自社製システムでDirect Sendに依存している場合、この変更の適用によって突如メール送信が停止する障害が発生するリスクがある。事前に影響範囲を洗い出し、セキュアな送信方法への移行計画を急ぐ必要がある。
+【元記事URL】https://techcommunity.microsoft.com/t5/exchange-team-blog/reject-direct-send-now-generally-available-in-exchange-online/ba-p/4573787
 
 上記を踏まえて、以下の観点でさらに踏み込んで解説してください。
 1. エンタープライズ環境（Microsoft 365 / Azure / Intune / Entra ID等）の実務・設計への具体的な影響
@@ -446,10 +446,10 @@
 3. 次に私が深掘り・確認すべき論点（3つ）</textarea>
 
       <div class="card-footer">
-        <a href="https://techcommunity.microsoft.com/t5/intune-customer-success/use-web-based-device-enrollment-for-byod-enrollment-on-ios/ba-p/4576027" target="_blank" rel="noopener">元記事を読む ↗</a>
+        <a href="https://techcommunity.microsoft.com/t5/exchange-team-blog/reject-direct-send-now-generally-available-in-exchange-online/ba-p/4573787" target="_blank" rel="noopener">元記事を読む ↗</a>
         <div class="footer-actions">
           <button class="ai-btn" onclick="openDeepDive('ai-prompt-dd-1')">🤖 AIで深掘り</button>
-          <button class="memo-btn" data-title="IntuneのiOS向け「Webベースデバイス登録」でBYOD管理をよりスムーズに" data-url="https://techcommunity.microsoft.com/t5/intune-customer-success/use-web-based-device-enrollment-for-byod-enrollment-on-ios/ba-p/4576027" onclick="toggleMemo(this)">🔖 メモに追加</button>
+          <button class="memo-btn" data-title="Exchange Onlineの「Direct Send」廃止が一般提供へ、なりすまし対策の徹底" data-url="https://techcommunity.microsoft.com/t5/exchange-team-blog/reject-direct-send-now-generally-available-in-exchange-online/ba-p/4573787" onclick="toggleMemo(this)">🔖 メモに追加</button>
         </div>
       </div>
     </article>
@@ -457,25 +457,25 @@
     
     <article class="card">
       <div class="card-meta">
-        <span class="badge badge-ms">Microsoft AI・クラウド</span>
+        <span class="badge badge-ms">Microsoft AI・クラウド・モダンワーク</span>
         
         <span class="tag">#Copilot</span>
         
-        <span class="tag">#Excel</span>
+        <span class="tag">#M365</span>
         
-        <span class="tag">#スキル</span>
+        <span class="tag">#ライセンス</span>
         
       </div>
-      <h2 class="article-title">進むCopilotのカスタマイズとExcel・Word連携：業務効率化の最前線</h2>
+      <h2 class="article-title">Microsoft 365必須要件を撤廃、法人向けCopilot単体販売の狙いと実務への影響</h2>
 
       <div class="block">
         <div class="block-title">📖 これまでのあらすじ・前提</div>
-        <p>Microsoft 365 Copilotは単なる質問応答ボットから、個別の業務フローやデータを深く理解して実行する「AIエージェント」へと急速に進化しています。特にビジネス現場で頻繁に利用されるExcelやWordなどのOfficeアプリとの統合が進んでおり、これまでは手作業で行っていたデータ集計やドキュメント作成の自動化に大きな期待が寄せられています。一方で、環境ごとの機能差や仕様の変更に対するキャッチアップが実務上の課題となっていました。</p>
+        <p>これまでの企業向けCopilot導入には、Microsoft 365の特定プランのライセンスが前提条件として課されていた。これが導入障壁となり、一部のユーザー層や別基盤をメインとする企業では展開が足踏みする要因となっていた。</p>
       </div>
 
       <div class="block">
         <div class="block-title">🔍 何が起きたか・構造の解説</div>
-        <p>最近のアップデートにより、カスタムスキルの保存やワークフローの再利用といった機能が拡充され、組織ごとの定型業務をCopilotに直接組み込めるようになってきました。デスクトップ版とWeb版での機能の差異はあるものの、ユーザーは日々のルーティンワークを対話形式で自動化し、分析から提案までを一気通貫で行うことが可能です。外部データ連携やエンタープライズ向けのデータ統合も進み、企業の基幹データとAIがシームレスにつながる土壌が整いつつあります。</p>
+        <p>Microsoftはこの必須要件を正式に撤廃し、法人向けにCopilotを単体シートとして販売することを決定した。これにより、ベースとなるM365プランの縛りを気にせず、必要な部署や限られた担当者にのみCopilotのライセンスをピンポイントで割り当てられるようになる。</p>
       </div>
 
       <div class="block">
@@ -484,17 +484,17 @@
           
           <div class="flow-step">
             <span class="flow-num">STEP 1</span>
-            カスタムスキルやエージェント機能により、Copilotで定型ワークフローの保存と再利用が可能になる
+            M365とのセット販売による高い導入障壁が問題視される
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 2</span>
-            ExcelやWordなどのアプリ上で直接高度な処理や編集が行えるようになる
+            Microsoftが必須要件を撤廃しCopilotの単体シート販売に踏み切る
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 3</span>
-            「なんとなく集計する作業」から脱却し、根拠のある提案をスピーディーに作成できるようになる
+            企業ごとの柔軟なライセンス設計とスモールスタートが可能になる
           </div>
           
         </div>
@@ -503,35 +503,29 @@
       
       <div class="glossary">
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-2-1')">📘 カスタムスキル</button>
-        
-        <button class="chip" onclick="toggleGlossary(this, 'g-2-2')">📘 AIエージェント</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-2-1')">📘 単体シート販売</button>
         
       </div>
       
       <div id="g-2-1" class="glossary-box">
-        <strong>カスタムスキル：</strong>特定の業務手順やプロンプトの組み合わせを保存し、Copilotに独自の役割を持たせる機能。
-      </div>
-      
-      <div id="g-2-2" class="glossary-box">
-        <strong>AIエージェント：</strong>人間の指示に基づいて自律的にタスクの判断や実行を行う高度なAIシステム。
+        <strong>単体シート販売：</strong>特定の前提ライセンスを契約していなくても、対象のサービス単体で追加購入して利用できるライセンス形態。
       </div>
       
       
 
       <div class="contrarian">
         <div class="block-title">⚡ 逆張り・リスク・実務上の注意点</div>
-        <p>AIの提案精度や機能アップデートのスピードが速すぎるあまり、現場のユーザーが仕様変更についていけず、かえって混乱を招くケースがあります。実務に導入する際は、全社一斉展開の前に一部の部署で小さな成功事例を作り、社内ガイドラインを整えながら段階的に浸透させるアプローチが安全です。</p>
+        <p>導入コストのハードルが下がる一方で、全社的なガバナンスやデータ活用のポリシーが未整備なまま現場主導で単体導入が進むと、野良AIの発生や情報漏洩リスクを高める原因になりかねない。IT部門による事前の利用ガイドライン策定が不可欠である。</p>
       </div>
 
       <textarea hidden id="ai-prompt-dd-2">以下のニュースについて深掘りして壁打ちしたいです。
 
-【タイトル】進むCopilotのカスタマイズとExcel・Word連携：業務効率化の最前線
-【カテゴリ】Microsoft AI・クラウド
-【前提・あらすじ】Microsoft 365 Copilotは単なる質問応答ボットから、個別の業務フローやデータを深く理解して実行する「AIエージェント」へと急速に進化しています。特にビジネス現場で頻繁に利用されるExcelやWordなどのOfficeアプリとの統合が進んでおり、これまでは手作業で行っていたデータ集計やドキュメント作成の自動化に大きな期待が寄せられています。一方で、環境ごとの機能差や仕様の変更に対するキャッチアップが実務上の課題となっていました。
-【構造・要点】最近のアップデートにより、カスタムスキルの保存やワークフローの再利用といった機能が拡充され、組織ごとの定型業務をCopilotに直接組み込めるようになってきました。デスクトップ版とWeb版での機能の差異はあるものの、ユーザーは日々のルーティンワークを対話形式で自動化し、分析から提案までを一気通貫で行うことが可能です。外部データ連携やエンタープライズ向けのデータ統合も進み、企業の基幹データとAIがシームレスにつながる土壌が整いつつあります。
-【注意点・逆張り視点】AIの提案精度や機能アップデートのスピードが速すぎるあまり、現場のユーザーが仕様変更についていけず、かえって混乱を招くケースがあります。実務に導入する際は、全社一斉展開の前に一部の部署で小さな成功事例を作り、社内ガイドラインを整えながら段階的に浸透させるアプローチが安全です。
-【元記事URL】https://techcommunity.microsoft.com/t5/microsoft-365-copilot/no-skills-in-excel-copilot-quot-manage-plugins-quot/m-p/4578390#M7054
+【タイトル】Microsoft 365必須要件を撤廃、法人向けCopilot単体販売の狙いと実務への影響
+【カテゴリ】Microsoft AI・クラウド・モダンワーク
+【前提・あらすじ】これまでの企業向けCopilot導入には、Microsoft 365の特定プランのライセンスが前提条件として課されていた。これが導入障壁となり、一部のユーザー層や別基盤をメインとする企業では展開が足踏みする要因となっていた。
+【構造・要点】Microsoftはこの必須要件を正式に撤廃し、法人向けにCopilotを単体シートとして販売することを決定した。これにより、ベースとなるM365プランの縛りを気にせず、必要な部署や限られた担当者にのみCopilotのライセンスをピンポイントで割り当てられるようになる。
+【注意点・逆張り視点】導入コストのハードルが下がる一方で、全社的なガバナンスやデータ活用のポリシーが未整備なまま現場主導で単体導入が進むと、野良AIの発生や情報漏洩リスクを高める原因になりかねない。IT部門による事前の利用ガイドライン策定が不可欠である。
+【元記事URL】https://news.google.com/rss/articles/CBMidEFVX3lxTE1FS1pYOGNzeGxiWUNGY000bjBsVk8tSGxuNFdyRUx6bUxUMElCN2JVMWR1aW9QV0VuSC14cFFGVXdOcWU2NzgyMXVXOElUYnU3cndDdWtJWHFGRzNYN2hiVnJCa1ZlNVdEWklqX1ctZld3Tnh0?oc=5
 
 上記を踏まえて、以下の観点でさらに踏み込んで解説してください。
 1. エンタープライズ環境（Microsoft 365 / Azure / Intune / Entra ID等）の実務・設計への具体的な影響
@@ -539,10 +533,10 @@
 3. 次に私が深掘り・確認すべき論点（3つ）</textarea>
 
       <div class="card-footer">
-        <a href="https://techcommunity.microsoft.com/t5/microsoft-365-copilot/no-skills-in-excel-copilot-quot-manage-plugins-quot/m-p/4578390#M7054" target="_blank" rel="noopener">元記事を読む ↗</a>
+        <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE1FS1pYOGNzeGxiWUNGY000bjBsVk8tSGxuNFdyRUx6bUxUMElCN2JVMWR1aW9QV0VuSC14cFFGVXdOcWU2NzgyMXVXOElUYnU3cndDdWtJWHFGRzNYN2hiVnJCa1ZlNVdEWklqX1ctZld3Tnh0?oc=5" target="_blank" rel="noopener">元記事を読む ↗</a>
         <div class="footer-actions">
           <button class="ai-btn" onclick="openDeepDive('ai-prompt-dd-2')">🤖 AIで深掘り</button>
-          <button class="memo-btn" data-title="進むCopilotのカスタマイズとExcel・Word連携：業務効率化の最前線" data-url="https://techcommunity.microsoft.com/t5/microsoft-365-copilot/no-skills-in-excel-copilot-quot-manage-plugins-quot/m-p/4578390#M7054" onclick="toggleMemo(this)">🔖 メモに追加</button>
+          <button class="memo-btn" data-title="Microsoft 365必須要件を撤廃、法人向けCopilot単体販売の狙いと実務への影響" data-url="https://news.google.com/rss/articles/CBMidEFVX3lxTE1FS1pYOGNzeGxiWUNGY000bjBsVk8tSGxuNFdyRUx6bUxUMElCN2JVMWR1aW9QV0VuSC14cFFGVXdOcWU2NzgyMXVXOElUYnU3cndDdWtJWHFGRzNYN2hiVnJCa1ZlNVdEWklqX1ctZld3Tnh0?oc=5" onclick="toggleMemo(this)">🔖 メモに追加</button>
         </div>
       </div>
     </article>
@@ -557,26 +551,26 @@
           <div class="card-meta">
             <span class="badge badge-ms">MS小ネタ</span>
           </div>
-          <h3 class="radar-title">Exchange Onlineの「Direct Send」拒否機能が一般提供へ</h3>
-          <p class="radar-body">社内製プリンターやアプリから直接メールを送信する「Direct Send」の悪用を防ぐため、リジェクト機能が正式に一般提供（GA）開始されました。認証なしでの送信を制限し、セキュリティを強化するための重要な変更です。</p>
-          <div class="radar-why"><strong>なぜ今話題？：</strong>セキュリティインシデントの温床になりやすい古いメール送信方式を強制的に排除し、テナントの安全性を底上げするため今すぐ確認が必要です。</div>
+          <h3 class="radar-title">Microsoft Entra IDに自動不正対策のCAPTCHAチェックが導入</h3>
+          <p class="radar-body">悪意あるボットによるサインインやブルートフォース攻撃を防ぐため、Entra IDの認証プロセスにCAPTCHAによる自動チェック機能が組み込まれました。管理者が追加の設定をしなくとも、不審な挙動を検知した際に自動で人間確認が要求されるようになります。</p>
+          <div class="radar-why"><strong>なぜ今話題？：</strong>認証情報の不正取得や自動化されたサイバー攻撃が急増している背景から、テナント標準のセキュリティ底上げが急務となっているため。</div>
         </div>
 
         <textarea hidden id="ai-prompt-qr-1">以下のトピックについて、もう少し詳しく教えてください。
 
-【タイトル】Exchange Onlineの「Direct Send」拒否機能が一般提供へ
+【タイトル】Microsoft Entra IDに自動不正対策のCAPTCHAチェックが導入
 【カテゴリ】MS小ネタ
-【概要】社内製プリンターやアプリから直接メールを送信する「Direct Send」の悪用を防ぐため、リジェクト機能が正式に一般提供（GA）開始されました。認証なしでの送信を制限し、セキュリティを強化するための重要な変更です。
-【なぜ今話題か】セキュリティインシデントの温床になりやすい古いメール送信方式を強制的に排除し、テナントの安全性を底上げするため今すぐ確認が必要です。
-【元記事URL】https://techcommunity.microsoft.com/t5/exchange-team-blog/reject-direct-send-now-generally-available-in-exchange-online/ba-p/4573787
+【概要】悪意あるボットによるサインインやブルートフォース攻撃を防ぐため、Entra IDの認証プロセスにCAPTCHAによる自動チェック機能が組み込まれました。管理者が追加の設定をしなくとも、不審な挙動を検知した際に自動で人間確認が要求されるようになります。
+【なぜ今話題か】認証情報の不正取得や自動化されたサイバー攻撃が急増している背景から、テナント標準のセキュリティ底上げが急務となっているため。
+【元記事URL】https://news.google.com/rss/articles/CBMinAFBVV95cUxPUmhTd0hZRTJWRlRqdlExZkszQ2VoSWJLRmFLYkR2dWEyalAzU3Bvcjl2Y1Z0Q2Nyc181Mnk2ZzhzeGZzeUswc2d3WFNZRlllWnpwcDVkZmhiZnR1UF9sV3lHaVpvSnlvUF9OLWd2MndrZmpRYlhhcy1DeEd3bHl5ejRXc3Y2aEpieFVhY1J6YTRkdzFPQkJNWTExUGI?oc=5
 
 前提知識がなくてもわかるように背景を整理したうえで、今後注目すべきポイントを3点挙げてください。</textarea>
 
         <div class="card-footer">
-          <a href="https://techcommunity.microsoft.com/t5/exchange-team-blog/reject-direct-send-now-generally-available-in-exchange-online/ba-p/4573787" target="_blank" rel="noopener">元記事 ↗</a>
+          <a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxPUmhTd0hZRTJWRlRqdlExZkszQ2VoSWJLRmFLYkR2dWEyalAzU3Bvcjl2Y1Z0Q2Nyc181Mnk2ZzhzeGZzeUswc2d3WFNZRlllWnpwcDVkZmhiZnR1UF9sV3lHaVpvSnlvUF9OLWd2MndrZmpRYlhhcy1DeEd3bHl5ejRXc3Y2aEpieFVhY1J6YTRkdzFPQkJNWTExUGI?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
           <div class="footer-actions">
             <button class="ai-btn" onclick="openDeepDive('ai-prompt-qr-1')">🤖 深掘り</button>
-            <button class="memo-btn" data-title="Exchange Onlineの「Direct Send」拒否機能が一般提供へ" data-url="https://techcommunity.microsoft.com/t5/exchange-team-blog/reject-direct-send-now-generally-available-in-exchange-online/ba-p/4573787" onclick="toggleMemo(this)">🔖 メモ</button>
+            <button class="memo-btn" data-title="Microsoft Entra IDに自動不正対策のCAPTCHAチェックが導入" data-url="https://news.google.com/rss/articles/CBMinAFBVV95cUxPUmhTd0hZRTJWRlRqdlExZkszQ2VoSWJLRmFLYkR2dWEyalAzU3Bvcjl2Y1Z0Q2Nyc181Mnk2ZzhzeGZzeUswc2d3WFNZRlllWnpwcDVkZmhiZnR1UF9sV3lHaVpvSnlvUF9OLWd2MndrZmpRYlhhcy1DeEd3bHl5ejRXc3Y2aEpieFVhY1J6YTRkdzFPQkJNWTExUGI?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
           </div>
         </div>
       </article>
@@ -586,26 +580,26 @@
           <div class="card-meta">
             <span class="badge badge-ms">MS小ネタ</span>
           </div>
-          <h3 class="radar-title">TeamsでAdobe AcrobatによるPDF共同レビューが可能に</h3>
-          <p class="radar-body">Microsoft Teamsのチャットや会議中にAdobe Acrobatの機能を追加し、PDFファイルに対して直接コメントや修正指示を書き込んで共同レビューできるようになりました。</p>
-          <div class="radar-why"><strong>なぜ今話題？：</strong>リモートワークや複数人でのドキュメント確認作業において、アプリを切り替える手間を省きレビューのスピードを加速させるためです。</div>
+          <h3 class="radar-title">Microsoft IntuneによるWindows Serverの統合管理機能</h3>
+          <p class="radar-body">これまでクライアントPCの管理が中心だったMicrosoft Intuneで、Windows Serverをワークステーション用途などを含めて直接管理できるようになりました。クラウド経由での一元管理の対象がサーバー領域へも着実に拡大しています。</p>
+          <div class="radar-why"><strong>なぜ今話題？：</strong>ハイブリッドワークやクラウドファーストの推進に伴い、管理対象サーバーも含めてエンドポイント管理ツールで運用を一本化したいという現場の強い要望に応えるため。</div>
         </div>
 
         <textarea hidden id="ai-prompt-qr-2">以下のトピックについて、もう少し詳しく教えてください。
 
-【タイトル】TeamsでAdobe AcrobatによるPDF共同レビューが可能に
+【タイトル】Microsoft IntuneによるWindows Serverの統合管理機能
 【カテゴリ】MS小ネタ
-【概要】Microsoft Teamsのチャットや会議中にAdobe Acrobatの機能を追加し、PDFファイルに対して直接コメントや修正指示を書き込んで共同レビューできるようになりました。
-【なぜ今話題か】リモートワークや複数人でのドキュメント確認作業において、アプリを切り替える手間を省きレビューのスピードを加速させるためです。
-【元記事URL】https://news.google.com/rss/articles/CBMibEFVX3lxTE9lZGV5bm9WSGQtczgtcDlDMVFUeElxTDZTd3RnajBxZjIxcWxjdHZDTnpQZ0RSNmgyZUtJbTZXZHU3YWxSMzJYZ0VJTVFSRUFMVDRYWGdNemg0RThVaHdKWWFsbjkzVjdaU3NRRA?oc=5
+【概要】これまでクライアントPCの管理が中心だったMicrosoft Intuneで、Windows Serverをワークステーション用途などを含めて直接管理できるようになりました。クラウド経由での一元管理の対象がサーバー領域へも着実に拡大しています。
+【なぜ今話題か】ハイブリッドワークやクラウドファーストの推進に伴い、管理対象サーバーも含めてエンドポイント管理ツールで運用を一本化したいという現場の強い要望に応えるため。
+【元記事URL】https://techcommunity.microsoft.com/t5/intune-customer-success/manage-windows-servers-alongside-pcs-with-microsoft-intune/ba-p/4572643
 
 前提知識がなくてもわかるように背景を整理したうえで、今後注目すべきポイントを3点挙げてください。</textarea>
 
         <div class="card-footer">
-          <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE9lZGV5bm9WSGQtczgtcDlDMVFUeElxTDZTd3RnajBxZjIxcWxjdHZDTnpQZ0RSNmgyZUtJbTZXZHU3YWxSMzJYZ0VJTVFSRUFMVDRYWGdNemg0RThVaHdKWWFsbjkzVjdaU3NRRA?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
+          <a href="https://techcommunity.microsoft.com/t5/intune-customer-success/manage-windows-servers-alongside-pcs-with-microsoft-intune/ba-p/4572643" target="_blank" rel="noopener">元記事 ↗</a>
           <div class="footer-actions">
             <button class="ai-btn" onclick="openDeepDive('ai-prompt-qr-2')">🤖 深掘り</button>
-            <button class="memo-btn" data-title="TeamsでAdobe AcrobatによるPDF共同レビューが可能に" data-url="https://news.google.com/rss/articles/CBMibEFVX3lxTE9lZGV5bm9WSGQtczgtcDlDMVFUeElxTDZTd3RnajBxZjIxcWxjdHZDTnpQZ0RSNmgyZUtJbTZXZHU3YWxSMzJYZ0VJTVFSRUFMVDRYWGdNemg0RThVaHdKWWFsbjkzVjdaU3NRRA?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
+            <button class="memo-btn" data-title="Microsoft IntuneによるWindows Serverの統合管理機能" data-url="https://techcommunity.microsoft.com/t5/intune-customer-success/manage-windows-servers-alongside-pcs-with-microsoft-intune/ba-p/4572643" onclick="toggleMemo(this)">🔖 メモ</button>
           </div>
         </div>
       </article>
@@ -615,8 +609,8 @@
 
     <div class="section-label">Cross Analysis — 編集長コラム</div>
     <section class="column-card">
-      <h2 class="article-title">エンドポイント管理の自動化とAI活用の両輪で進める、これからのITインフラ運用</h2>
-      <p style="margin:0;">本日はIntuneによるデバイス登録の効率化やExchangeのセキュリティ強化といった堅実な基盤管理の話題と、Copilotによる業務プロセスの自動化という最先端のAI活用の双方が大きく動いています。端末やメールの安全性を担保するセキュアな基盤があってこそ、従業員は安心してAIエージェントやクラウドの恩恵をフルに受けることができます。管理者は単なる「守り」の運用にとどまらず、新しいツールを実務に定着させる「攻め」の視点も持ち合わせたトータルな設計が求められています。</p>
+      <h2 class="article-title">クラウド移行とライセンス柔軟化がもたらす新しいIT管理のカタチ</h2>
+      <p style="margin:0;">今回のニュースでは、Exchange Onlineの厳格化によるセキュリティ担保と、Copilotの単体販売という柔軟なライセンス展開が同時に進行しています。一見すると方向性が違うように見えますが、どちらも『企業が自社のペースとセキュリティ基準に合わせてクラウドサービスを最適に選ぶ』ためのものです。サーバー管理のIntune統合も含め、管理者がコントロールすべき境界線はクラウド側へシフトし続けています。日々の仕様変更に受動的に追従するだけでなく、こうした柔軟性をどう自社の運用メリットに繋げるかが重要です。</p>
     </section>
   </main>
 
@@ -689,7 +683,7 @@
     }
 
     function copyMemos() {
-      const lines = ["**📌 気になったトピック (2026/12/02 (Wed))**"];
+      const lines = ["**📌 気になったトピック (2026/12/03 (Thu))**"];
       for (const [title, url] of savedMemos.entries()) {
         lines.push(`- ${title}\n  ${url}`);
       }
