@@ -347,7 +347,7 @@
     <div class="header-inner">
       <div class="brand">
         <span class="brand-title">DAILY SIGNAL — MS WORK EDITION</span>
-        <span class="brand-sub">2026/12/04 (Fri) 発行</span>
+        <span class="brand-sub">2026/12/05 (Sat) 発行</span>
       </div>
       <div class="nav-group">
         <a class="tab-link active" href="./work.html">💼 MS仕事用</a>
@@ -368,21 +368,21 @@
         
         <span class="tag">#Intune</span>
         
-        <span class="tag">#Windows 11</span>
+        <span class="tag">#Windows Server</span>
         
-        <span class="tag">#デバイス管理</span>
+        <span class="tag">#クラウド管理</span>
         
       </div>
-      <h2 class="article-title">Windows 11のビルド末尾5桁化に伴うIntuneの非準拠リスクと対策</h2>
+      <h2 class="article-title">Microsoft IntuneによるWindows Serverのクラウド一元管理：PCと同等のモダン管理へ移行する意義</h2>
 
       <div class="block">
         <div class="block-title">📖 これまでのあらすじ・前提</div>
-        <p>近年のWindows 11のアップデートにおいて、OSのビルド番号の末尾が5桁で表現されるケースが登場しています。企業の情シス部門では、Microsoft Intuneを活用してデバイスのコンプライアンス（準拠性）ポリシーを厳格に管理しています。しかし、このビルド表記の仕様変化に伴い、予期せぬトラブルが発生し始めています。管理者が意図したバージョン判定と実際の端末状態に乖離が生じているのが現状です。</p>
+        <p>これまでWindows Serverの管理はActive Directoryやグループポリシー（GPO）、あるいは各社独自のオンプレミス運用管理ツールに依存していました。しかしクラウドシフトが進む中、サーバーワークロードもクラウドで一元的に制御したいというニーズが高まっています。マイクロソフトはIntuneを通じて、PCだけでなくサーバーも同一のコンソールで扱うための機能拡張を続けています。</p>
       </div>
 
       <div class="block">
         <div class="block-title">🔍 何が起きたか・構造の解説</div>
-        <p>原因は、Intune側のOSバージョン上限・下限の設定ロジックが、新しい5桁のビルド表記を正しく解釈できていない点にあります。ポリシー内で旧来の4桁基準で上限値が厳しく設定されていると、正常に最新パッチを適用したPCであっても「要件を満たしていない」と判定されてしまいます。結果として、安全なはずの更新済みPCが次々と非準拠扱いになり、Conditional Access（条件付きアクセス）によって社内リソースへのアクセスがブロックされる連鎖障害が起きています。</p>
+        <p>本機能により、ワークステーション用途や特定の役割を持つWindows Serverを、通常のクライアントPCと同様にMicrosoft Intuneの管理下へ置くことが可能になります。従来のグループポリシーによる複雑な設定から脱却し、クラウドベースのセキュリティベースラインやコンプライアンスポリシーをシームレスに適用できるようになります。インフラ管理者にとっては、管理コンソールの分断を解消し、エンドポイントとサーバーのセキュリティポスチャを統合的に把握できるというメリットがあります。</p>
       </div>
 
       <div class="block">
@@ -391,17 +391,17 @@
           
           <div class="flow-step">
             <span class="flow-num">STEP 1</span>
-            Windows 11の一部環境でビルド末尾が5桁の表記に変更される
+            Windows ServerをMicrosoft Intuneに登録しクラウド管理の対象にする
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 2</span>
-            Intuneの既存コンプライアンスポリシーがこのバージョンを想定外と誤認する
+            PCと同等のセキュリティポリシーや構成プロファイルをサーバー側にも適用する
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 3</span>
-            更新済みの安全なPCが非準拠となり、業務アプリへのアクセスが遮断される
+            オンプレミスとクラウドの管理工数が削減され、全社的なセキュリティ統制が強化される
           </div>
           
         </div>
@@ -410,35 +410,35 @@
       
       <div class="glossary">
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-1-1')">📘 Intuneコンプライアンスポリシー</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-1-1')">📘 Microsoft Intune</button>
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-1-2')">📘 条件付きアクセス</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-1-2')">📘 グループポリシー (GPO)</button>
         
       </div>
       
       <div id="g-1-1" class="glossary-box">
-        <strong>Intuneコンプライアンスポリシー：</strong>社内規定のセキュリティ基準を満たしているかを端末ごとに自動判定する仕組み。
+        <strong>Microsoft Intune：</strong>クラウドベースのエンドポイント管理（MDM/MAM）サービス。PCやモバイルデバイスを一元管理する
       </div>
       
       <div id="g-1-2" class="glossary-box">
-        <strong>条件付きアクセス：</strong>デバイスの安全性を確認した上で、Microsoft 365などのリソースへの接続を許可・制限する機能。
+        <strong>グループポリシー (GPO)：</strong>Active Directory環境でWindowsの動作やセキュリティ設定をまとめて管理するための仕組み
       </div>
       
       
 
       <div class="contrarian">
         <div class="block-title">⚡ 逆張り・リスク・実務上の注意点</div>
-        <p>「セキュリティのためにより新しいOSバージョンを強制する」という方針自体は正しいものの、OS側のマイナーな採番ルールの変更によって業務が突如止まるリスクが常に存在します。管理者はOSのアップデート情報だけでなく、管理ツールのバージョン評価ロジックの変更にも目を光らせ、厳しすぎる条件設定をあらかじめ緩和しておく運用上の防衛策が不可欠です。</p>
+        <p>すべてのWindows Serverを直ちにIntune管理へ移行できるわけではありません。レガシーなスクリプトやオンプレミス特有の前提条件に依存しているシステムでは、クラウド管理への移行がかえってトラブルの原因になるリスクがあるため、対象ワークロードの選定には慎重な検証が必要です。</p>
       </div>
 
       <textarea hidden id="ai-prompt-dd-1">以下のニュースについて深掘りして壁打ちしたいです。
 
-【タイトル】Windows 11のビルド末尾5桁化に伴うIntuneの非準拠リスクと対策
+【タイトル】Microsoft IntuneによるWindows Serverのクラウド一元管理：PCと同等のモダン管理へ移行する意義
 【カテゴリ】Microsoft 基盤・セキュリティ
-【前提・あらすじ】近年のWindows 11のアップデートにおいて、OSのビルド番号の末尾が5桁で表現されるケースが登場しています。企業の情シス部門では、Microsoft Intuneを活用してデバイスのコンプライアンス（準拠性）ポリシーを厳格に管理しています。しかし、このビルド表記の仕様変化に伴い、予期せぬトラブルが発生し始めています。管理者が意図したバージョン判定と実際の端末状態に乖離が生じているのが現状です。
-【構造・要点】原因は、Intune側のOSバージョン上限・下限の設定ロジックが、新しい5桁のビルド表記を正しく解釈できていない点にあります。ポリシー内で旧来の4桁基準で上限値が厳しく設定されていると、正常に最新パッチを適用したPCであっても「要件を満たしていない」と判定されてしまいます。結果として、安全なはずの更新済みPCが次々と非準拠扱いになり、Conditional Access（条件付きアクセス）によって社内リソースへのアクセスがブロックされる連鎖障害が起きています。
-【注意点・逆張り視点】「セキュリティのためにより新しいOSバージョンを強制する」という方針自体は正しいものの、OS側のマイナーな採番ルールの変更によって業務が突如止まるリスクが常に存在します。管理者はOSのアップデート情報だけでなく、管理ツールのバージョン評価ロジックの変更にも目を光らせ、厳しすぎる条件設定をあらかじめ緩和しておく運用上の防衛策が不可欠です。
-【元記事URL】https://news.google.com/rss/articles/CBMiO0FVX3lxTE9PanBlN0RlU2UwQzB1TEpaV3Y5ODZnS1BkTEp0clJjYzl6RkZGb0xES3ZzQ3M1YnJselJv?oc=5
+【前提・あらすじ】これまでWindows Serverの管理はActive Directoryやグループポリシー（GPO）、あるいは各社独自のオンプレミス運用管理ツールに依存していました。しかしクラウドシフトが進む中、サーバーワークロードもクラウドで一元的に制御したいというニーズが高まっています。マイクロソフトはIntuneを通じて、PCだけでなくサーバーも同一のコンソールで扱うための機能拡張を続けています。
+【構造・要点】本機能により、ワークステーション用途や特定の役割を持つWindows Serverを、通常のクライアントPCと同様にMicrosoft Intuneの管理下へ置くことが可能になります。従来のグループポリシーによる複雑な設定から脱却し、クラウドベースのセキュリティベースラインやコンプライアンスポリシーをシームレスに適用できるようになります。インフラ管理者にとっては、管理コンソールの分断を解消し、エンドポイントとサーバーのセキュリティポスチャを統合的に把握できるというメリットがあります。
+【注意点・逆張り視点】すべてのWindows Serverを直ちにIntune管理へ移行できるわけではありません。レガシーなスクリプトやオンプレミス特有の前提条件に依存しているシステムでは、クラウド管理への移行がかえってトラブルの原因になるリスクがあるため、対象ワークロードの選定には慎重な検証が必要です。
+【元記事URL】https://techcommunity.microsoft.com/t5/intune-customer-success/manage-windows-servers-alongside-pcs-with-microsoft-intune/ba-p/4572643
 
 上記を踏まえて、以下の観点でさらに踏み込んで解説してください。
 1. エンタープライズ環境（Microsoft 365 / Azure / Intune / Entra ID等）の実務・設計への具体的な影響
@@ -446,10 +446,10 @@
 3. 次に私が深掘り・確認すべき論点（3つ）</textarea>
 
       <div class="card-footer">
-        <a href="https://news.google.com/rss/articles/CBMiO0FVX3lxTE9PanBlN0RlU2UwQzB1TEpaV3Y5ODZnS1BkTEp0clJjYzl6RkZGb0xES3ZzQ3M1YnJselJv?oc=5" target="_blank" rel="noopener">元記事を読む ↗</a>
+        <a href="https://techcommunity.microsoft.com/t5/intune-customer-success/manage-windows-servers-alongside-pcs-with-microsoft-intune/ba-p/4572643" target="_blank" rel="noopener">元記事を読む ↗</a>
         <div class="footer-actions">
           <button class="ai-btn" onclick="openDeepDive('ai-prompt-dd-1')">🤖 AIで深掘り</button>
-          <button class="memo-btn" data-title="Windows 11のビルド末尾5桁化に伴うIntuneの非準拠リスクと対策" data-url="https://news.google.com/rss/articles/CBMiO0FVX3lxTE9PanBlN0RlU2UwQzB1TEpaV3Y5ODZnS1BkTEp0clJjYzl6RkZGb0xES3ZzQ3M1YnJselJv?oc=5" onclick="toggleMemo(this)">🔖 メモに追加</button>
+          <button class="memo-btn" data-title="Microsoft IntuneによるWindows Serverのクラウド一元管理：PCと同等のモダン管理へ移行する意義" data-url="https://techcommunity.microsoft.com/t5/intune-customer-success/manage-windows-servers-alongside-pcs-with-microsoft-intune/ba-p/4572643" onclick="toggleMemo(this)">🔖 メモに追加</button>
         </div>
       </div>
     </article>
@@ -457,25 +457,25 @@
     
     <article class="card">
       <div class="card-meta">
-        <span class="badge badge-ms">Microsoft AI・クラウド</span>
+        <span class="badge badge-ms">Microsoft AI・クラウド・モダンワーク</span>
         
         <span class="tag">#Copilot</span>
         
-        <span class="tag">#Excel</span>
+        <span class="tag">#セキュリティ</span>
         
-        <span class="tag">#モダンワーク</span>
+        <span class="tag">#脆弱性</span>
         
       </div>
-      <h2 class="article-title">Excelに新データモデル「エンティティとドット関数」が導入、Copilot連携も強化</h2>
+      <h2 class="article-title">Microsoft 365 Copilotに潜む「ReLeak」の脅威：ゼロクリック情報流出リスクと管理者が取るべき対策</h2>
 
       <div class="block">
         <div class="block-title">📖 これまでのあらすじ・前提</div>
-        <p>Microsoftは長年にわたり表計算ソフトの王道としてExcelを君臨させてきましたが、昨今のAIや複雑化するデータ構造の波に対応するため、大きなパラダイムシフトを進めています。単なる「セルへの数値や文字列の入力」から脱却し、リッチなオブジェクト（モノ）を直接扱える基盤への刷新が図られてきました。今回のアップデートでは、Excelのデータ構造そのものを根本から変える新機能が一般公開され、大きな注目を集めています。</p>
+        <p>Microsoft 365 Copilotなどの生成AIアシスタントは、社内の膨大なドキュメントやメールを横断して検索・要約できる強力なツールとして普及しています。一方で、AI特有のデータ処理の仕組みや拡張機能の挙動を突いた新たな攻撃手法の研究が進められており、セキュリティ面の懸念が指摘され始めています。</p>
       </div>
 
       <div class="block">
         <div class="block-title">🔍 何が起きたか・構造の解説</div>
-        <p>最大の目玉は、数式で「モノ」を直接扱える新しいデータモデルと、独自の「エンティティ型」「ドット関数」の搭載です。これにより、単なるテキストではなく意味を持った構造化データをセル内に保持し、「.（ドット）」でプロパティを簡単に呼び出して計算や集計が行えるようになります。さらに、この進化に合わせてMicrosoft 365 Copilot側の機能も大幅に強化されており、AIがこれら複雑なエンティティ構造を理解してデータの抽出や分析を自動で行うことが可能になっています。</p>
+        <p>今回実証された「ReLeak」は、Copilotのデータ処理における複数の攻撃経路を悪用し、ユーザーに意識させることなく（ゼロクリックで）機密情報が外部に漏洩する可能性を示すものです。AIがユーザーの指示に基づいて外部コンテンツを読み込む際や、プラグインを経由する際の挙動に起因する脆弱性が突かれました。マイクロソフト側はすでに修正パッチや対策を適用済みですが、企業のエンドポイント管理者やAI導入担当者にとっては、AIがアクセスできるデータ範囲のガバナンスを改めて見直す契機となります。</p>
       </div>
 
       <div class="block">
@@ -484,17 +484,17 @@
           
           <div class="flow-step">
             <span class="flow-num">STEP 1</span>
-            Excelにオブジェクト的な構造を持つ新しいデータモデルが実装される
+            生成AIの機能やプラグインの仕様を悪用した攻撃経路（ReLeak）が発覚する
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 2</span>
-            エンティティ型とドット関数により、複雑なリレーションを持つデータも数式で簡潔に扱えるようになる
+            ユーザーの操作を介さずに機密データが窃取されるリスクが実証される
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 3</span>
-            Copilotがこの新データ構造を深く理解し、高度な分析や抽出を対話形式で迅速に実行できるようになる
+            ベンダーによる修正対応と同時に、企業側での厳格なアクセス権管理・監査が急務となる
           </div>
           
         </div>
@@ -503,35 +503,35 @@
       
       <div class="glossary">
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-2-1')">📘 エンティティ型</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-2-1')">📘 ゼロクリック</button>
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-2-2')">📘 ドット関数</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-2-2')">📘 Microsoft 365 Copilot</button>
         
       </div>
       
       <div id="g-2-1" class="glossary-box">
-        <strong>エンティティ型：</strong>単なる文字や数値ではなく、属性や関連性を持った複合的なデータのかたまり。
+        <strong>ゼロクリック：</strong>ユーザーがリンクのクリックやファイルの開封といった特別な操作を行わなくても成立してしまう攻撃手法
       </div>
       
       <div id="g-2-2" class="glossary-box">
-        <strong>ドット関数：</strong>オブジェクトの階層構造やプロパティを「.」で繋いで直感的に呼び出す記述方式。
+        <strong>Microsoft 365 Copilot：</strong>M365アプリに統合された生成AIアシスタント。社内データに基づいた高度な支援を行う
       </div>
       
       
 
       <div class="contrarian">
         <div class="block-title">⚡ 逆張り・リスク・実務上の注意点</div>
-        <p>強力なデータ分析が可能になる一方で、現場の一般ユーザーにとっては「これまでのVLOOKUPやXLOOKUPの常識が通じない複雑な仕様」になり、学習コストが跳ね上がる懸念があります。すべての社員が高度なエンティティを使いこなせるわけではないため、まずは一部のデータアナリストやキーストーン的な部署からスモールスタートで導入し、段階的に展開するアプローチが現実的です。</p>
+        <p>プラットフォーム側で脆弱性が修正されたとしても、組織内のアクセス権限（Over-sharing）が適切に整理されていなければ、Copilot経由での情報漏洩リスクは根本的に解決しません。単にAIの機能制限をかけるのではなく、SharePointやTeamsの共有範囲を棚卸しする運用面の対策が不可欠です。</p>
       </div>
 
       <textarea hidden id="ai-prompt-dd-2">以下のニュースについて深掘りして壁打ちしたいです。
 
-【タイトル】Excelに新データモデル「エンティティとドット関数」が導入、Copilot連携も強化
-【カテゴリ】Microsoft AI・クラウド
-【前提・あらすじ】Microsoftは長年にわたり表計算ソフトの王道としてExcelを君臨させてきましたが、昨今のAIや複雑化するデータ構造の波に対応するため、大きなパラダイムシフトを進めています。単なる「セルへの数値や文字列の入力」から脱却し、リッチなオブジェクト（モノ）を直接扱える基盤への刷新が図られてきました。今回のアップデートでは、Excelのデータ構造そのものを根本から変える新機能が一般公開され、大きな注目を集めています。
-【構造・要点】最大の目玉は、数式で「モノ」を直接扱える新しいデータモデルと、独自の「エンティティ型」「ドット関数」の搭載です。これにより、単なるテキストではなく意味を持った構造化データをセル内に保持し、「.（ドット）」でプロパティを簡単に呼び出して計算や集計が行えるようになります。さらに、この進化に合わせてMicrosoft 365 Copilot側の機能も大幅に強化されており、AIがこれら複雑なエンティティ構造を理解してデータの抽出や分析を自動で行うことが可能になっています。
-【注意点・逆張り視点】強力なデータ分析が可能になる一方で、現場の一般ユーザーにとっては「これまでのVLOOKUPやXLOOKUPの常識が通じない複雑な仕様」になり、学習コストが跳ね上がる懸念があります。すべての社員が高度なエンティティを使いこなせるわけではないため、まずは一部のデータアナリストやキーストーン的な部署からスモールスタートで導入し、段階的に展開するアプローチが現実的です。
-【元記事URL】https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WUmFVRzdYT3BVNDZPYm93aVBuZW1BSFpkVTAzdndYQlFILWxONWpnV0xWUm9reXk1UFpPYmFOVWwyVU93a3JQZzFZS1VjR3lMZTZpTERmamwzR053S21DNFVPeVVEc0ha?oc=5
+【タイトル】Microsoft 365 Copilotに潜む「ReLeak」の脅威：ゼロクリック情報流出リスクと管理者が取るべき対策
+【カテゴリ】Microsoft AI・クラウド・モダンワーク
+【前提・あらすじ】Microsoft 365 Copilotなどの生成AIアシスタントは、社内の膨大なドキュメントやメールを横断して検索・要約できる強力なツールとして普及しています。一方で、AI特有のデータ処理の仕組みや拡張機能の挙動を突いた新たな攻撃手法の研究が進められており、セキュリティ面の懸念が指摘され始めています。
+【構造・要点】今回実証された「ReLeak」は、Copilotのデータ処理における複数の攻撃経路を悪用し、ユーザーに意識させることなく（ゼロクリックで）機密情報が外部に漏洩する可能性を示すものです。AIがユーザーの指示に基づいて外部コンテンツを読み込む際や、プラグインを経由する際の挙動に起因する脆弱性が突かれました。マイクロソフト側はすでに修正パッチや対策を適用済みですが、企業のエンドポイント管理者やAI導入担当者にとっては、AIがアクセスできるデータ範囲のガバナンスを改めて見直す契機となります。
+【注意点・逆張り視点】プラットフォーム側で脆弱性が修正されたとしても、組織内のアクセス権限（Over-sharing）が適切に整理されていなければ、Copilot経由での情報漏洩リスクは根本的に解決しません。単にAIの機能制限をかけるのではなく、SharePointやTeamsの共有範囲を棚卸しする運用面の対策が不可欠です。
+【元記事URL】https://news.google.com/rss/articles/CBMisAFBVV95cUxOcDlKUjhBaGFubWNqTi01Q0VyaXdsR0Zzejk2Q0hGYzNhdWppY1lGUFp4NkVvS01vT1IzWGpTMVd3X2pqQ01hX0RqMkhjNHFXdTc1YXI1U3R5TUFqVW51UUpzUzRNRGZ2YXZEbU41d2FJMEdscnc0eFJ2OTNUMXY3UG41VTg2dmk0c2djMXEzck5ycm9QRktOcVVsODJ6MmdLNURkbDNQTFgtQTRXRnlncw?oc=5
 
 上記を踏まえて、以下の観点でさらに踏み込んで解説してください。
 1. エンタープライズ環境（Microsoft 365 / Azure / Intune / Entra ID等）の実務・設計への具体的な影響
@@ -539,10 +539,10 @@
 3. 次に私が深掘り・確認すべき論点（3つ）</textarea>
 
       <div class="card-footer">
-        <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WUmFVRzdYT3BVNDZPYm93aVBuZW1BSFpkVTAzdndYQlFILWxONWpnV0xWUm9reXk1UFpPYmFOVWwyVU93a3JQZzFZS1VjR3lMZTZpTERmamwzR053S21DNFVPeVVEc0ha?oc=5" target="_blank" rel="noopener">元記事を読む ↗</a>
+        <a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxOcDlKUjhBaGFubWNqTi01Q0VyaXdsR0Zzejk2Q0hGYzNhdWppY1lGUFp4NkVvS01vT1IzWGpTMVd3X2pqQ01hX0RqMkhjNHFXdTc1YXI1U3R5TUFqVW51UUpzUzRNRGZ2YXZEbU41d2FJMEdscnc0eFJ2OTNUMXY3UG41VTg2dmk0c2djMXEzck5ycm9QRktOcVVsODJ6MmdLNURkbDNQTFgtQTRXRnlncw?oc=5" target="_blank" rel="noopener">元記事を読む ↗</a>
         <div class="footer-actions">
           <button class="ai-btn" onclick="openDeepDive('ai-prompt-dd-2')">🤖 AIで深掘り</button>
-          <button class="memo-btn" data-title="Excelに新データモデル「エンティティとドット関数」が導入、Copilot連携も強化" data-url="https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WUmFVRzdYT3BVNDZPYm93aVBuZW1BSFpkVTAzdndYQlFILWxONWpnV0xWUm9reXk1UFpPYmFOVWwyVU93a3JQZzFZS1VjR3lMZTZpTERmamwzR053S21DNFVPeVVEc0ha?oc=5" onclick="toggleMemo(this)">🔖 メモに追加</button>
+          <button class="memo-btn" data-title="Microsoft 365 Copilotに潜む「ReLeak」の脅威：ゼロクリック情報流出リスクと管理者が取るべき対策" data-url="https://news.google.com/rss/articles/CBMisAFBVV95cUxOcDlKUjhBaGFubWNqTi01Q0VyaXdsR0Zzejk2Q0hGYzNhdWppY1lGUFp4NkVvS01vT1IzWGpTMVd3X2pqQ01hX0RqMkhjNHFXdTc1YXI1U3R5TUFqVW51UUpzUzRNRGZ2YXZEbU41d2FJMEdscnc0eFJ2OTNUMXY3UG41VTg2dmk0c2djMXEzck5ycm9QRktOcVVsODJ6MmdLNURkbDNQTFgtQTRXRnlncw?oc=5" onclick="toggleMemo(this)">🔖 メモに追加</button>
         </div>
       </div>
     </article>
@@ -555,28 +555,28 @@
       <article class="radar-card">
         <div>
           <div class="card-meta">
-            <span class="badge badge-ms">Microsoft 小ネタ</span>
+            <span class="badge badge-ms">Microsoft小ネタ</span>
           </div>
-          <h3 class="radar-title">Microsoft、法人向けCopilotのM365必須要件を撤廃して単体販売を開始</h3>
-          <p class="radar-body">これまでMicrosoft 365の特定プラン契約が必須だった法人向けCopilotが、単体シートとして購入可能になりました。ライセンスの縛りが緩和されたことで、導入ハードルが大きく下がっています。既存のメールやOffice環境に縛られず、AIだけをピンポイントで導入したい企業にとって朗報です。</p>
-          <div class="radar-why"><strong>なぜ今話題？：</strong>全社的なM365移行を待たずに生成AIの導入を進めたい企業ニーズに応えるため、Microsoftが販売戦略を柔軟に舵を切ったため。</div>
+          <h3 class="radar-title">Exchange Onlineで「ダイレクトセンドの拒否」が一般提供開始</h3>
+          <p class="radar-body">プリンターや社内アプリから認証なしでメールを直接送信する「ダイレクトセンド」をブロックする機能が正式に利用可能になりました。スパムやなりすまし送信のリスクを低減するため、管理者は自社システムの送信経路を確認する必要があります。</p>
+          <div class="radar-why"><strong>なぜ今話題？：</strong>セキュリティ強化の一環として、認証の甘い古いメール送信方式の廃止が急務となっているため。</div>
         </div>
 
         <textarea hidden id="ai-prompt-qr-1">以下のトピックについて、もう少し詳しく教えてください。
 
-【タイトル】Microsoft、法人向けCopilotのM365必須要件を撤廃して単体販売を開始
-【カテゴリ】Microsoft 小ネタ
-【概要】これまでMicrosoft 365の特定プラン契約が必須だった法人向けCopilotが、単体シートとして購入可能になりました。ライセンスの縛りが緩和されたことで、導入ハードルが大きく下がっています。既存のメールやOffice環境に縛られず、AIだけをピンポイントで導入したい企業にとって朗報です。
-【なぜ今話題か】全社的なM365移行を待たずに生成AIの導入を進めたい企業ニーズに応えるため、Microsoftが販売戦略を柔軟に舵を切ったため。
-【元記事URL】https://news.google.com/rss/articles/CBMidEFVX3lxTE1FS1pYOGNzeGxiWUNGY000bjBsVk8tSGxuNFdyRUx6bUxUMElCN2JVMWR1aW9QV0VuSC14cFFGVXdOcWU2NzgyMXVXOElUYnU3cndDdWtJWHFGRzNYN2hiVnJCa1ZlNVdEWklqX1ctZld3Tnh0?oc=5
+【タイトル】Exchange Onlineで「ダイレクトセンドの拒否」が一般提供開始
+【カテゴリ】Microsoft小ネタ
+【概要】プリンターや社内アプリから認証なしでメールを直接送信する「ダイレクトセンド」をブロックする機能が正式に利用可能になりました。スパムやなりすまし送信のリスクを低減するため、管理者は自社システムの送信経路を確認する必要があります。
+【なぜ今話題か】セキュリティ強化の一環として、認証の甘い古いメール送信方式の廃止が急務となっているため。
+【元記事URL】https://techcommunity.microsoft.com/t5/exchange-team-blog/reject-direct-send-now-generally-available-in-exchange-online/ba-p/4573787
 
 前提知識がなくてもわかるように背景を整理したうえで、今後注目すべきポイントを3点挙げてください。</textarea>
 
         <div class="card-footer">
-          <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE1FS1pYOGNzeGxiWUNGY000bjBsVk8tSGxuNFdyRUx6bUxUMElCN2JVMWR1aW9QV0VuSC14cFFGVXdOcWU2NzgyMXVXOElUYnU3cndDdWtJWHFGRzNYN2hiVnJCa1ZlNVdEWklqX1ctZld3Tnh0?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
+          <a href="https://techcommunity.microsoft.com/t5/exchange-team-blog/reject-direct-send-now-generally-available-in-exchange-online/ba-p/4573787" target="_blank" rel="noopener">元記事 ↗</a>
           <div class="footer-actions">
             <button class="ai-btn" onclick="openDeepDive('ai-prompt-qr-1')">🤖 深掘り</button>
-            <button class="memo-btn" data-title="Microsoft、法人向けCopilotのM365必須要件を撤廃して単体販売を開始" data-url="https://news.google.com/rss/articles/CBMidEFVX3lxTE1FS1pYOGNzeGxiWUNGY000bjBsVk8tSGxuNFdyRUx6bUxUMElCN2JVMWR1aW9QV0VuSC14cFFGVXdOcWU2NzgyMXVXOElUYnU3cndDdWtJWHFGRzNYN2hiVnJCa1ZlNVdEWklqX1ctZld3Tnh0?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
+            <button class="memo-btn" data-title="Exchange Onlineで「ダイレクトセンドの拒否」が一般提供開始" data-url="https://techcommunity.microsoft.com/t5/exchange-team-blog/reject-direct-send-now-generally-available-in-exchange-online/ba-p/4573787" onclick="toggleMemo(this)">🔖 メモ</button>
           </div>
         </div>
       </article>
@@ -584,19 +584,19 @@
       <article class="radar-card">
         <div>
           <div class="card-meta">
-            <span class="badge badge-ms">Microsoft セキュリティ</span>
+            <span class="badge badge-ms">Microsoft小ネタ</span>
           </div>
           <h3 class="radar-title">Microsoft Teamsにディープフェイクのなりすましを見抜く新機能が登場</h3>
-          <p class="radar-body">オンライン会議の普及に伴い深刻化している、AIを用いた音声や映像の偽装（ディープフェイク）に対抗するため、Teamsに新機能が追加されました。リアルタイムで通信相手の不自然な改ざんやなりすましを検知し、セキュリティリスクを警告します。ビジネス上の重要会議における詐欺や情報漏洩を防ぎます。</p>
-          <div class="radar-why"><strong>なぜ今話題？：</strong>生成AIの悪用による巧妙なビジネスメール詐欺や音声偽装を用いたサイバー攻撃が急増しており、コラボレーションツールの安全性確保が急務であるため。</div>
+          <p class="radar-body">オンライン会議におけるビデオや音声の偽装（ディープフェイク）を検知し、参加者に警告を発する新機能がTeamsに導入されます。リモートワークの常態化に伴う、巧妙なソーシャルエンジニアリング攻撃への対策として注目されます。</p>
+          <div class="radar-why"><strong>なぜ今話題？：</strong>AI技術の悪用による高度な詐欺や不正アクセスが現実の脅威として増加しているため。</div>
         </div>
 
         <textarea hidden id="ai-prompt-qr-2">以下のトピックについて、もう少し詳しく教えてください。
 
 【タイトル】Microsoft Teamsにディープフェイクのなりすましを見抜く新機能が登場
-【カテゴリ】Microsoft セキュリティ
-【概要】オンライン会議の普及に伴い深刻化している、AIを用いた音声や映像の偽装（ディープフェイク）に対抗するため、Teamsに新機能が追加されました。リアルタイムで通信相手の不自然な改ざんやなりすましを検知し、セキュリティリスクを警告します。ビジネス上の重要会議における詐欺や情報漏洩を防ぎます。
-【なぜ今話題か】生成AIの悪用による巧妙なビジネスメール詐欺や音声偽装を用いたサイバー攻撃が急増しており、コラボレーションツールの安全性確保が急務であるため。
+【カテゴリ】Microsoft小ネタ
+【概要】オンライン会議におけるビデオや音声の偽装（ディープフェイク）を検知し、参加者に警告を発する新機能がTeamsに導入されます。リモートワークの常態化に伴う、巧妙なソーシャルエンジニアリング攻撃への対策として注目されます。
+【なぜ今話題か】AI技術の悪用による高度な詐欺や不正アクセスが現実の脅威として増加しているため。
 【元記事URL】https://news.google.com/rss/articles/CBMiogFBVV95cUxPamtpR3RlSkc4VXpJQVo4MWZKS3RhRU1VX2dic19UUlFrRHRQd3h5QlFIUFZ1WTk4ZHRTZ3JLOHVkQVI2NzRUdGxTWkVhWVJJMXdMdzQ5LU9EdzNTeFliZjhSNHQ2UzJjTl9aWXQxNmtXbUxEZ2x2c0hvd010WFl1cDkwcHpqY3VadkwzcmNHM3Z1VmlZNVJ3dUdFMGRhNUpSU1E?oc=5
 
 前提知識がなくてもわかるように背景を整理したうえで、今後注目すべきポイントを3点挙げてください。</textarea>
@@ -615,8 +615,8 @@
 
     <div class="section-label">Cross Analysis — 編集長コラム</div>
     <section class="column-card">
-      <h2 class="article-title">モダナイゼーションの加速：厳格化する管理基盤と柔軟化するAI・ライセンス戦略の交点</h2>
-      <p style="margin:0;">本日のニュースを俯瞰すると、Microsoftエコシステムは「管理の厳格化」と「導入の柔軟化」という一見矛盾する二つの方向に同時に進んでいることがわかります。Intuneを巡るビルド表記のトラブルやセキュリティ要件のタイト化は、企業のIT基盤を守るための必然的な統制強化です。その一方で、Excelの新データモデルやCopilotの単体販売、機能拡張は、現場のビジネスパーソンがより手軽に高度なAIや新技術を使い倒せるための大きな緩和策となっています。IT管理者にとっては、セキュリティの安全性を死守しつつ、変化の早いAI機能をどうスムーズに現場へ浸透させるかという両立のバランス感覚がこれまで以上に問われる時代になっています。</p>
+      <h2 class="article-title">クラウド管理の高度化とAI時代のセキュリティ要件：管理者が直面するパラダイムシフト</h2>
+      <p style="margin:0;">今回のニュースでは、Windows ServerのIntune統合による基盤管理のクラウド化と、Copilot周辺に現れた脆弱性リスクが同時にクローズアップされました。インフラの管理手法がオンプレミスからクラウドへ移行する一方で、AIという新しいレイヤーがシステムに組み込まれることで、セキュリティ担当者が考慮すべき攻撃面も急速に広がっています。単にツールをクラウドに載せ替えるだけでなく、アクセス権限の最小化やAI特有の挙動に対するガバナンス設計が、今後のIT運用の成否を分けるカギとなります。</p>
     </section>
   </main>
 
@@ -689,7 +689,7 @@
     }
 
     function copyMemos() {
-      const lines = ["**📌 気になったトピック (2026/12/04 (Fri))**"];
+      const lines = ["**📌 気になったトピック (2026/12/05 (Sat))**"];
       for (const [title, url] of savedMemos.entries()) {
         lines.push(`- ${title}\n  ${url}`);
       }
