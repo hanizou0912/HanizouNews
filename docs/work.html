@@ -347,7 +347,7 @@
     <div class="header-inner">
       <div class="brand">
         <span class="brand-title">DAILY SIGNAL — MS WORK EDITION</span>
-        <span class="brand-sub">2026/12/06 (Sun) 発行</span>
+        <span class="brand-sub">2026/12/07 (Mon) 発行</span>
       </div>
       <div class="nav-group">
         <a class="tab-link active" href="./work.html">💼 MS仕事用</a>
@@ -368,21 +368,21 @@
         
         <span class="tag">#Intune</span>
         
-        <span class="tag">#WindowsServer</span>
+        <span class="tag">#Windows Server</span>
         
-        <span class="tag">#デバイス管理</span>
+        <span class="tag">#クラウド移行</span>
         
       </div>
-      <h2 class="article-title">Microsoft IntuneによるWindows ServerのPC混在管理と、実務で使える新機能群の全貌</h2>
+      <h2 class="article-title">Microsoft IntuneによるWindows Serverのクラウド管理：ワークステーション用途を見据えた新たな管理パス</h2>
 
       <div class="block">
         <div class="block-title">📖 これまでのあらすじ・前提</div>
-        <p>これまでMicrosoft Intuneは主にクライアントOSであるWindows 10/11やモバイル端末の管理を主軸としてきましたが、企業のクラウド移行が進むにつれてサーバーワークロードの統合管理ニーズが高まっていました。特にワークステーション用途など、PCと同様のポリシー適用が求められるWindows Server環境への対応が現場の課題となっていました。こうした背景を受け、Intuneを活用してWindows Serverを通常のPCと同等に一元管理するアプローチが実用段階に入っています。</p>
+        <p>これまでMicrosoft Intuneは主にクライアントOSであるWindows PCやモバイル端末の管理を主軸として展開してきました。一方で、企業内の多くのシステムを支えるWindows Serverは、グループポリシー（GPO）やオンプレミス環境のActive Directoryを主体とした管理が長年の主流でした。しかし、ワークステーション用途として利用されるサーバーなど、一部の特殊なサーバーワークロードにおいてもクラウド統合管理のニーズが高まってきています。こうした背景から、Microsoftは管理のサイロ化を解消し、クラウド側から統合的にガバナンスを効かせるための新たなアプローチを模索し始めています。</p>
       </div>
 
       <div class="block">
         <div class="block-title">🔍 何が起きたか・構造の解説</div>
-        <p>今回のアップデートやガイド群では、Intuneを用いたWindows ServerとPCのシームレスな統合管理手法が詳細に示されています。単にOSを登録するだけでなく、デプロイリングごとのドライバー推奨値の差異に関するサポート情報や、Remote Helpにおける診断データレポートの強化など、管理者の運用負荷を軽減する機能が網羅されています。さらに、ローカルAIエージェントのガバナンス統制といった新しいセキュリティ課題に対しても、Intuneを起点としたポリシー制御の仕組みが整備されつつあります。</p>
+        <p>今回のアップデートおよび移行パスでは、従来のPC向け管理基盤であったIntuneを拡張し、一部のWindows Serverに対してもクライアントPCと同様のポリシー適用やライフサイクル管理を行える仕組みが提供されています。これにより、管理者はオンプレミスの管理サーバーに依存することなく、Intuneのダッシュボード上から混在するデバイスとサーバー群を一元的に監視・制御できるようになります。クラウドファーストのインフラ戦略を進める企業にとって、管理工数の削減とセキュリティの均一化を同時に図るための現実的な選択肢となり得ます。</p>
       </div>
 
       <div class="block">
@@ -391,17 +391,17 @@
           
           <div class="flow-step">
             <span class="flow-num">STEP 1</span>
-            クラウドシフトの加速に伴い、サーバーとクライアントを分断せずクラウドから統合管理する要求が強まる
+            Windows Serverのワークロードの一部をクラウド統合管理の対象として定義
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 2</span>
-            IntuneによるWindows Server管理や詳細なドライバー制御機能が実用化され、管理工数が削減される
+            Microsoft Intuneを用いてPCとサーバーを同一のコンソールで運用開始
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 3</span>
-            一方でローカルAIエージェント等の新技術が登場し、IT管理者はエンドポイント全体での高度なガバナンス設計を迫られる
+            オンプレミス管理サーバーの運用コスト削減とセキュリティポリシーの統一を実現
           </div>
           
         </div>
@@ -412,32 +412,32 @@
         
         <button class="chip" onclick="toggleGlossary(this, 'g-1-1')">📘 Microsoft Intune</button>
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-1-2')">📘 デプロイリング</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-1-2')">📘 ワークロード</button>
         
       </div>
       
       <div id="g-1-1" class="glossary-box">
-        <strong>Microsoft Intune：</strong>クラウドベースでPCやモバイル端末、サーバー等のデバイスを一元管理し、セキュリティポリシーを適用するサービス
+        <strong>Microsoft Intune：</strong>クラウドベースのエンドポイント管理サービス。PCやモバイル端末の構成、アプリ、セキュリティを一元管理できる。
       </div>
       
       <div id="g-1-2" class="glossary-box">
-        <strong>デプロイリング：</strong>アップデートやパッチを段階的に適用するためにグループ分けした環境のこと
+        <strong>ワークロード：</strong>コンピューターシステム上で実行される処理やタスク、またはそれらを処理するサーバーなどの役割のこと。
       </div>
       
       
 
       <div class="contrarian">
         <div class="block-title">⚡ 逆張り・リスク・実務上の注意点</div>
-        <p>クラウドによる一元管理は魅力的ですが、既存のオンプレミス向けグループポリシー（GPO）からの移行コストや、サーバー特有の稼働要件とのコンフリクトに注意が必要です。安易にPCと同じポリシーを適用すると業務システムに影響が出るため、検証リングでの入念なテストが不可欠となります。</p>
+        <p>すべてのWindows ServerをIntuneに移行できるわけではなく、ドメインコントローラーや高負荷な基幹系サーバーなどは従来通りのオンプレミス管理や専用のツールが必要です。一元化のメリットだけに目を奪われず、サーバーの役割に応じた適切な管理境界の見極めが不可欠となります。</p>
       </div>
 
       <textarea hidden id="ai-prompt-dd-1">以下のニュースについて深掘りして壁打ちしたいです。
 
-【タイトル】Microsoft IntuneによるWindows ServerのPC混在管理と、実務で使える新機能群の全貌
+【タイトル】Microsoft IntuneによるWindows Serverのクラウド管理：ワークステーション用途を見据えた新たな管理パス
 【カテゴリ】Microsoft 基盤・セキュリティ
-【前提・あらすじ】これまでMicrosoft Intuneは主にクライアントOSであるWindows 10/11やモバイル端末の管理を主軸としてきましたが、企業のクラウド移行が進むにつれてサーバーワークロードの統合管理ニーズが高まっていました。特にワークステーション用途など、PCと同様のポリシー適用が求められるWindows Server環境への対応が現場の課題となっていました。こうした背景を受け、Intuneを活用してWindows Serverを通常のPCと同等に一元管理するアプローチが実用段階に入っています。
-【構造・要点】今回のアップデートやガイド群では、Intuneを用いたWindows ServerとPCのシームレスな統合管理手法が詳細に示されています。単にOSを登録するだけでなく、デプロイリングごとのドライバー推奨値の差異に関するサポート情報や、Remote Helpにおける診断データレポートの強化など、管理者の運用負荷を軽減する機能が網羅されています。さらに、ローカルAIエージェントのガバナンス統制といった新しいセキュリティ課題に対しても、Intuneを起点としたポリシー制御の仕組みが整備されつつあります。
-【注意点・逆張り視点】クラウドによる一元管理は魅力的ですが、既存のオンプレミス向けグループポリシー（GPO）からの移行コストや、サーバー特有の稼働要件とのコンフリクトに注意が必要です。安易にPCと同じポリシーを適用すると業務システムに影響が出るため、検証リングでの入念なテストが不可欠となります。
+【前提・あらすじ】これまでMicrosoft Intuneは主にクライアントOSであるWindows PCやモバイル端末の管理を主軸として展開してきました。一方で、企業内の多くのシステムを支えるWindows Serverは、グループポリシー（GPO）やオンプレミス環境のActive Directoryを主体とした管理が長年の主流でした。しかし、ワークステーション用途として利用されるサーバーなど、一部の特殊なサーバーワークロードにおいてもクラウド統合管理のニーズが高まってきています。こうした背景から、Microsoftは管理のサイロ化を解消し、クラウド側から統合的にガバナンスを効かせるための新たなアプローチを模索し始めています。
+【構造・要点】今回のアップデートおよび移行パスでは、従来のPC向け管理基盤であったIntuneを拡張し、一部のWindows Serverに対してもクライアントPCと同様のポリシー適用やライフサイクル管理を行える仕組みが提供されています。これにより、管理者はオンプレミスの管理サーバーに依存することなく、Intuneのダッシュボード上から混在するデバイスとサーバー群を一元的に監視・制御できるようになります。クラウドファーストのインフラ戦略を進める企業にとって、管理工数の削減とセキュリティの均一化を同時に図るための現実的な選択肢となり得ます。
+【注意点・逆張り視点】すべてのWindows ServerをIntuneに移行できるわけではなく、ドメインコントローラーや高負荷な基幹系サーバーなどは従来通りのオンプレミス管理や専用のツールが必要です。一元化のメリットだけに目を奪われず、サーバーの役割に応じた適切な管理境界の見極めが不可欠となります。
 【元記事URL】https://techcommunity.microsoft.com/t5/intune-customer-success/manage-windows-servers-alongside-pcs-with-microsoft-intune/ba-p/4572643
 
 上記を踏まえて、以下の観点でさらに踏み込んで解説してください。
@@ -449,7 +449,7 @@
         <a href="https://techcommunity.microsoft.com/t5/intune-customer-success/manage-windows-servers-alongside-pcs-with-microsoft-intune/ba-p/4572643" target="_blank" rel="noopener">元記事を読む ↗</a>
         <div class="footer-actions">
           <button class="ai-btn" onclick="openDeepDive('ai-prompt-dd-1')">🤖 AIで深掘り</button>
-          <button class="memo-btn" data-title="Microsoft IntuneによるWindows ServerのPC混在管理と、実務で使える新機能群の全貌" data-url="https://techcommunity.microsoft.com/t5/intune-customer-success/manage-windows-servers-alongside-pcs-with-microsoft-intune/ba-p/4572643" onclick="toggleMemo(this)">🔖 メモに追加</button>
+          <button class="memo-btn" data-title="Microsoft IntuneによるWindows Serverのクラウド管理：ワークステーション用途を見据えた新たな管理パス" data-url="https://techcommunity.microsoft.com/t5/intune-customer-success/manage-windows-servers-alongside-pcs-with-microsoft-intune/ba-p/4572643" onclick="toggleMemo(this)">🔖 メモに追加</button>
         </div>
       </div>
     </article>
@@ -461,21 +461,21 @@
         
         <span class="tag">#Copilot</span>
         
-        <span class="tag">#M365</span>
+        <span class="tag">#Agent Builder</span>
         
-        <span class="tag">#アプリ連携</span>
+        <span class="tag">#Outlook</span>
         
       </div>
-      <h2 class="article-title">アプリ切り替えが不要に：Microsoft 365 Copilotに搭載された強力なドキュメント編集・連携新機能</h2>
+      <h2 class="article-title">Microsoft 365 Copilot Agent Builderにおける新Outlook連携：期待される動作と実務での活用ポイント</h2>
 
       <div class="block">
         <div class="block-title">📖 これまでのあらすじ・前提</div>
-        <p>Microsoft 365 Copilotはこれまで、チャットを通じた情報検索やドラフト作成のサポートが中心であり、ユーザーは最終的な成果物を作るために個別のデスクトップアプリを行き来する必要がありました。しかし、生成AIの活用が日常化するにつれて、ユーザーは「単なる検索アシスタント」以上の、実務に直結する生産性向上を強く求めるようになっていました。</p>
+        <p>Microsoft 365 Copilotの「Agent Builder」機能は、ユーザーがノーコード・ローコードで独自のAIエージェントを作成し、業務の自動化や情報検索を効率化するための強力なツールとして注目を集めています。最近のアップデートにより、Outlookの新しいアクションがAgent Builder内で利用できるようになり、メール送受信や予定調整といった日常的なメール業務をAIエージェントに組み込めるようになりました。しかし、新機能のロールアウトに伴い、実際の挙動やプレビュー環境での仕様差異戸惑うユーザーの声も上がっています。</p>
       </div>
 
       <div class="block">
         <div class="block-title">🔍 何が起きたか・構造の解説</div>
-        <p>今回のアップデートにより、Microsoft 365 Copilot上でアプリを細かく切り替えることなく、Word、Excel、PowerPointの主要な編集作業を行える新機能が一般提供に向けて動き出しています。ユーザーはチャットインターフェースの文脈を維持したままシームレスに各種ドキュメントの調整やデータ整理が可能になり、作業の分断を防ぎます。また、ランディングページの刷新やモデル選択に関する仕様変更も行われており、より個人のワークスタイルに合わせたパーソナルな活用基盤へと進化しています。</p>
+        <p>この機能拡張の本質は、Copilot単体の受動的な検索アシスタントから、ユーザーの意図を汲み取って能動的にメールやスケジュールへアクションを起こす「自律型エージェント」への進化にあります。Agent Builderを通じてOutlookの特定機能をエージェントに紐付けることで、例えば「特定の条件を満たすメールを受信した際に下書きを作成する」といったワークフローを構築可能になります。管理者は、エンドユーザーが勝手に作成するAIエージェントが意図しないメール操作を行わないよう、適切な権限管理とガバナンスを意識しながら検証を進める必要があります。</p>
       </div>
 
       <div class="block">
@@ -484,17 +484,17 @@
           
           <div class="flow-step">
             <span class="flow-num">STEP 1</span>
-            ユーザーの間でAIツールを単なる検索ではなく実務の中核として使いたいという要望が高まる
+            Agent Builderへの新Outlookアクションの追加により連携範囲が拡大
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 2</span>
-            Copilot内で直接主要Officeアプリの編集機能が統合され、アプリ間の行き来が不要になる
+            ユーザー独自のAIエージェントがメール・予定データの処理やアクションを実行可能に
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 3</span>
-            業務フローの断絶が解消され、ドキュメント作成からデータ分析までのスピードが劇的に向上する
+            定型的なメール業務の自動化が進む一方で、予期せぬ動作への監視とガバナンスが重要化
           </div>
           
         </div>
@@ -503,35 +503,35 @@
       
       <div class="glossary">
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-2-1')">📘 Microsoft 365 Copilot</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-2-1')">📘 Agent Builder</button>
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-2-2')">📘 ランディングページ</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-2-2')">📘 ロールアウト</button>
         
       </div>
       
       <div id="g-2-1" class="glossary-box">
-        <strong>Microsoft 365 Copilot：</strong>WordやExcel、TeamsなどのM365アプリに統合された高度なAIアシスタント機能
+        <strong>Agent Builder：</strong>Microsoft 365 Copilot上でカスタムAIエージェントを簡単に対話形式や設定画面から作成できる機能。
       </div>
       
       <div id="g-2-2" class="glossary-box">
-        <strong>ランディングページ：</strong>Copilotを起動した際に最初に表示され、ノートブックやプロジェクト等のコンテンツブロックを俯瞰できる画面
+        <strong>ロールアウト：</strong>新しいソフトウェアや機能、サービスをユーザーや環境に向けて順次展開・公開していくこと。
       </div>
       
       
 
       <div class="contrarian">
         <div class="block-title">⚡ 逆張り・リスク・実務上の注意点</div>
-        <p>利便性が向上する一方で、AIが裏側で自動的にドキュメントを書き換える範囲が広がるため、意図しないデータの改変や誤情報の混入に気づきにくくなるリスクがあります。特に重要な経営資料や外部提出書類では、人間の管理者による厳密な最終チェックのプロセスを省かないよう運用ルールを定める必要があります。</p>
+        <p>非常に魅力的な自動化機能である一方、プレビュー段階やテナントの設定状況によっては予期せぬ挙動や機能制限に直面することがあります。実業務への本格導入にあたっては、誤動作によるメールの誤送信や情報漏洩のリスクを十分にテストしてから展開することが求められます。</p>
       </div>
 
       <textarea hidden id="ai-prompt-dd-2">以下のニュースについて深掘りして壁打ちしたいです。
 
-【タイトル】アプリ切り替えが不要に：Microsoft 365 Copilotに搭載された強力なドキュメント編集・連携新機能
+【タイトル】Microsoft 365 Copilot Agent Builderにおける新Outlook連携：期待される動作と実務での活用ポイント
 【カテゴリ】Microsoft AI・クラウド・モダンワーク
-【前提・あらすじ】Microsoft 365 Copilotはこれまで、チャットを通じた情報検索やドラフト作成のサポートが中心であり、ユーザーは最終的な成果物を作るために個別のデスクトップアプリを行き来する必要がありました。しかし、生成AIの活用が日常化するにつれて、ユーザーは「単なる検索アシスタント」以上の、実務に直結する生産性向上を強く求めるようになっていました。
-【構造・要点】今回のアップデートにより、Microsoft 365 Copilot上でアプリを細かく切り替えることなく、Word、Excel、PowerPointの主要な編集作業を行える新機能が一般提供に向けて動き出しています。ユーザーはチャットインターフェースの文脈を維持したままシームレスに各種ドキュメントの調整やデータ整理が可能になり、作業の分断を防ぎます。また、ランディングページの刷新やモデル選択に関する仕様変更も行われており、より個人のワークスタイルに合わせたパーソナルな活用基盤へと進化しています。
-【注意点・逆張り視点】利便性が向上する一方で、AIが裏側で自動的にドキュメントを書き換える範囲が広がるため、意図しないデータの改変や誤情報の混入に気づきにくくなるリスクがあります。特に重要な経営資料や外部提出書類では、人間の管理者による厳密な最終チェックのプロセスを省かないよう運用ルールを定める必要があります。
-【元記事URL】https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nMnhyZmN3V0ZWODlpQWYtYUp5Y2t2Z21kdnE4RXpUR0RMcHlESEdBMDVUa19ZWHNCclE3a3djcDRIbWJmbmQ5cFBQMmxmQ045WlJBcjBCMWVLQ0hKbURMQkxiVE5uc3NZ?oc=5
+【前提・あらすじ】Microsoft 365 Copilotの「Agent Builder」機能は、ユーザーがノーコード・ローコードで独自のAIエージェントを作成し、業務の自動化や情報検索を効率化するための強力なツールとして注目を集めています。最近のアップデートにより、Outlookの新しいアクションがAgent Builder内で利用できるようになり、メール送受信や予定調整といった日常的なメール業務をAIエージェントに組み込めるようになりました。しかし、新機能のロールアウトに伴い、実際の挙動やプレビュー環境での仕様差異戸惑うユーザーの声も上がっています。
+【構造・要点】この機能拡張の本質は、Copilot単体の受動的な検索アシスタントから、ユーザーの意図を汲み取って能動的にメールやスケジュールへアクションを起こす「自律型エージェント」への進化にあります。Agent Builderを通じてOutlookの特定機能をエージェントに紐付けることで、例えば「特定の条件を満たすメールを受信した際に下書きを作成する」といったワークフローを構築可能になります。管理者は、エンドユーザーが勝手に作成するAIエージェントが意図しないメール操作を行わないよう、適切な権限管理とガバナンスを意識しながら検証を進める必要があります。
+【注意点・逆張り視点】非常に魅力的な自動化機能である一方、プレビュー段階やテナントの設定状況によっては予期せぬ挙動や機能制限に直面することがあります。実業務への本格導入にあたっては、誤動作によるメールの誤送信や情報漏洩のリスクを十分にテストしてから展開することが求められます。
+【元記事URL】https://techcommunity.microsoft.com/t5/microsoft-365-copilot/new-outlook-actions-in-agent-builder-expected-behavior-for/m-p/4579443#M7057
 
 上記を踏まえて、以下の観点でさらに踏み込んで解説してください。
 1. エンタープライズ環境（Microsoft 365 / Azure / Intune / Entra ID等）の実務・設計への具体的な影響
@@ -539,10 +539,10 @@
 3. 次に私が深掘り・確認すべき論点（3つ）</textarea>
 
       <div class="card-footer">
-        <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nMnhyZmN3V0ZWODlpQWYtYUp5Y2t2Z21kdnE4RXpUR0RMcHlESEdBMDVUa19ZWHNCclE3a3djcDRIbWJmbmQ5cFBQMmxmQ045WlJBcjBCMWVLQ0hKbURMQkxiVE5uc3NZ?oc=5" target="_blank" rel="noopener">元記事を読む ↗</a>
+        <a href="https://techcommunity.microsoft.com/t5/microsoft-365-copilot/new-outlook-actions-in-agent-builder-expected-behavior-for/m-p/4579443#M7057" target="_blank" rel="noopener">元記事を読む ↗</a>
         <div class="footer-actions">
           <button class="ai-btn" onclick="openDeepDive('ai-prompt-dd-2')">🤖 AIで深掘り</button>
-          <button class="memo-btn" data-title="アプリ切り替えが不要に：Microsoft 365 Copilotに搭載された強力なドキュメント編集・連携新機能" data-url="https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nMnhyZmN3V0ZWODlpQWYtYUp5Y2t2Z21kdnE4RXpUR0RMcHlESEdBMDVUa19ZWHNCclE3a3djcDRIbWJmbmQ5cFBQMmxmQ045WlJBcjBCMWVLQ0hKbURMQkxiVE5uc3NZ?oc=5" onclick="toggleMemo(this)">🔖 メモに追加</button>
+          <button class="memo-btn" data-title="Microsoft 365 Copilot Agent Builderにおける新Outlook連携：期待される動作と実務での活用ポイント" data-url="https://techcommunity.microsoft.com/t5/microsoft-365-copilot/new-outlook-actions-in-agent-builder-expected-behavior-for/m-p/4579443#M7057" onclick="toggleMemo(this)">🔖 メモに追加</button>
         </div>
       </div>
     </article>
@@ -557,46 +557,17 @@
           <div class="card-meta">
             <span class="badge badge-ms">Microsoft小ネタ</span>
           </div>
-          <h3 class="radar-title">Exchange Onlineで「Reject Direct Send」が正式に一般提供開始</h3>
-          <p class="radar-body">ダイレクトセンドを利用した偽装メールの送信リスクを防ぐため、Exchange Onlineで「Reject Direct Send」機能が正式に一般提供（GA）されました。これにより、適切な認証を経ずに組織外へ送信される不審なメールをより強固にブロックできるようになります。</p>
-          <div class="radar-why"><strong>なぜ今話題？：</strong>企業のメールセキュリティ対策において、なりすましメールや脆弱な社内デバイスからの不正送信を防ぐガバナンス強化が急務となっているため。</div>
+          <h3 class="radar-title">Microsoft Teamsにディープフェイクのなりすましを見抜く新機能が登場</h3>
+          <p class="radar-body">AI技術の悪用による音声・映像の偽造（ディープフェイク）が増加する中、Teams会議でのなりすましを検知する新機能が発表されました。会議中の不審な音声や映像の揺らぎを分析し、セキュリティリスクをリアルタイムで警告します。リモートワークにおけるセキュリティインシデントの未然防止に貢献します。</p>
+          <div class="radar-why"><strong>なぜ今話題？：</strong>オンライン会議が日常化した現代において、巧妙化するAI詐欺や不正アクセスへの対策が急務となっているため。</div>
         </div>
 
         <textarea hidden id="ai-prompt-qr-1">以下のトピックについて、もう少し詳しく教えてください。
 
-【タイトル】Exchange Onlineで「Reject Direct Send」が正式に一般提供開始
-【カテゴリ】Microsoft小ネタ
-【概要】ダイレクトセンドを利用した偽装メールの送信リスクを防ぐため、Exchange Onlineで「Reject Direct Send」機能が正式に一般提供（GA）されました。これにより、適切な認証を経ずに組織外へ送信される不審なメールをより強固にブロックできるようになります。
-【なぜ今話題か】企業のメールセキュリティ対策において、なりすましメールや脆弱な社内デバイスからの不正送信を防ぐガバナンス強化が急務となっているため。
-【元記事URL】https://techcommunity.microsoft.com/t5/exchange-team-blog/reject-direct-send-now-generally-available-in-exchange-online/ba-p/4573787
-
-前提知識がなくてもわかるように背景を整理したうえで、今後注目すべきポイントを3点挙げてください。</textarea>
-
-        <div class="card-footer">
-          <a href="https://techcommunity.microsoft.com/t5/exchange-team-blog/reject-direct-send-now-generally-available-in-exchange-online/ba-p/4573787" target="_blank" rel="noopener">元記事 ↗</a>
-          <div class="footer-actions">
-            <button class="ai-btn" onclick="openDeepDive('ai-prompt-qr-1')">🤖 深掘り</button>
-            <button class="memo-btn" data-title="Exchange Onlineで「Reject Direct Send」が正式に一般提供開始" data-url="https://techcommunity.microsoft.com/t5/exchange-team-blog/reject-direct-send-now-generally-available-in-exchange-online/ba-p/4573787" onclick="toggleMemo(this)">🔖 メモ</button>
-          </div>
-        </div>
-      </article>
-      
-      <article class="radar-card">
-        <div>
-          <div class="card-meta">
-            <span class="badge badge-ms">世間の話題</span>
-          </div>
-          <h3 class="radar-title">Microsoft Teamsにディープフェイクのなりすましを見抜く新機能が登場</h3>
-          <p class="radar-body">AI技術の悪用によるビデオ会議での音声や映像の偽造（ディープフェイク）に対抗するため、Microsoft Teamsに偽装を検知する最新のセキュリティ機能が追加されました。オンライン会議の信頼性を担保し、巧妙なビジネス詐欺を未然に防ぎます。</p>
-          <div class="radar-why"><strong>なぜ今話題？：</strong>リモートワークの定着と生成AIの急激な進化に伴い、ビジネス上のコミュニケーションツールを狙った高度な詐欺リスクが社会問題化しているため。</div>
-        </div>
-
-        <textarea hidden id="ai-prompt-qr-2">以下のトピックについて、もう少し詳しく教えてください。
-
 【タイトル】Microsoft Teamsにディープフェイクのなりすましを見抜く新機能が登場
-【カテゴリ】世間の話題
-【概要】AI技術の悪用によるビデオ会議での音声や映像の偽造（ディープフェイク）に対抗するため、Microsoft Teamsに偽装を検知する最新のセキュリティ機能が追加されました。オンライン会議の信頼性を担保し、巧妙なビジネス詐欺を未然に防ぎます。
-【なぜ今話題か】リモートワークの定着と生成AIの急激な進化に伴い、ビジネス上のコミュニケーションツールを狙った高度な詐欺リスクが社会問題化しているため。
+【カテゴリ】Microsoft小ネタ
+【概要】AI技術の悪用による音声・映像の偽造（ディープフェイク）が増加する中、Teams会議でのなりすましを検知する新機能が発表されました。会議中の不審な音声や映像の揺らぎを分析し、セキュリティリスクをリアルタイムで警告します。リモートワークにおけるセキュリティインシデントの未然防止に貢献します。
+【なぜ今話題か】オンライン会議が日常化した現代において、巧妙化するAI詐欺や不正アクセスへの対策が急務となっているため。
 【元記事URL】https://news.google.com/rss/articles/CBMiogFBVV95cUxPamtpR3RlSkc4VXpJQVo4MWZKS3RhRU1VX2dic19UUlFrRHRQd3h5QlFIUFZ1WTk4ZHRTZ3JLOHVkQVI2NzRUdGxTWkVhWVJJMXdMdzQ5LU9EdzNTeFliZjhSNHQ2UzJjTl9aWXQxNmtXbUxEZ2x2c0hvd010WFl1cDkwcHpqY3VadkwzcmNHM3Z1VmlZNVJ3dUdFMGRhNUpSU1E?oc=5
 
 前提知識がなくてもわかるように背景を整理したうえで、今後注目すべきポイントを3点挙げてください。</textarea>
@@ -604,8 +575,37 @@
         <div class="card-footer">
           <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxPamtpR3RlSkc4VXpJQVo4MWZKS3RhRU1VX2dic19UUlFrRHRQd3h5QlFIUFZ1WTk4ZHRTZ3JLOHVkQVI2NzRUdGxTWkVhWVJJMXdMdzQ5LU9EdzNTeFliZjhSNHQ2UzJjTl9aWXQxNmtXbUxEZ2x2c0hvd010WFl1cDkwcHpqY3VadkwzcmNHM3Z1VmlZNVJ3dUdFMGRhNUpSU1E?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
           <div class="footer-actions">
-            <button class="ai-btn" onclick="openDeepDive('ai-prompt-qr-2')">🤖 深掘り</button>
+            <button class="ai-btn" onclick="openDeepDive('ai-prompt-qr-1')">🤖 深掘り</button>
             <button class="memo-btn" data-title="Microsoft Teamsにディープフェイクのなりすましを見抜く新機能が登場" data-url="https://news.google.com/rss/articles/CBMiogFBVV95cUxPamtpR3RlSkc4VXpJQVo4MWZKS3RhRU1VX2dic19UUlFrRHRQd3h5QlFIUFZ1WTk4ZHRTZ3JLOHVkQVI2NzRUdGxTWkVhWVJJMXdMdzQ5LU9EdzNTeFliZjhSNHQ2UzJjTl9aWXQxNmtXbUxEZ2x2c0hvd010WFl1cDkwcHpqY3VadkwzcmNHM3Z1VmlZNVJ3dUdFMGRhNUpSU1E?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
+          </div>
+        </div>
+      </article>
+      
+      <article class="radar-card">
+        <div>
+          <div class="card-meta">
+            <span class="badge badge-ms">Microsoft小ネタ</span>
+          </div>
+          <h3 class="radar-title">Windows Insider向けに「Copilot Code」のプレビュー提供が開始</h3>
+          <p class="radar-body">開発者向けの新たなAI支援機能として、「Copilot Code」のプレビュー版がWindows Insiderプログラム向けにリリースされました。コーディングの効率化だけでなく、ローカル環境でのソースコード解析やデバッグ作業をAIが強力にサポートします。開発現場の生産性向上が期待されます。</p>
+          <div class="radar-why"><strong>なぜ今話題？：</strong>開発者エコシステム全体でAIコーディング支援の統合が進んでおり、Windows環境での利便性がさらに高まる重要なマイルストーンだから。</div>
+        </div>
+
+        <textarea hidden id="ai-prompt-qr-2">以下のトピックについて、もう少し詳しく教えてください。
+
+【タイトル】Windows Insider向けに「Copilot Code」のプレビュー提供が開始
+【カテゴリ】Microsoft小ネタ
+【概要】開発者向けの新たなAI支援機能として、「Copilot Code」のプレビュー版がWindows Insiderプログラム向けにリリースされました。コーディングの効率化だけでなく、ローカル環境でのソースコード解析やデバッグ作業をAIが強力にサポートします。開発現場の生産性向上が期待されます。
+【なぜ今話題か】開発者エコシステム全体でAIコーディング支援の統合が進んでおり、Windows環境での利便性がさらに高まる重要なマイルストーンだから。
+【元記事URL】https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xMEhCTUlzUDRhWkF3OUJpRWlGWlVubUlXUkZiOHFfQXlKc2JoaHRQQ0tXb290OXZCb285YXFNdndET3VRMUwwcW92TWkwUUliRElJc1I1UURncVFfX01sWHlPQWpmcmhQ?oc=5
+
+前提知識がなくてもわかるように背景を整理したうえで、今後注目すべきポイントを3点挙げてください。</textarea>
+
+        <div class="card-footer">
+          <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xMEhCTUlzUDRhWkF3OUJpRWlGWlVubUlXUkZiOHFfQXlKc2JoaHRQQ0tXb290OXZCb285YXFNdndET3VRMUwwcW92TWkwUUliRElJc1I1UURncVFfX01sWHlPQWpmcmhQ?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
+          <div class="footer-actions">
+            <button class="ai-btn" onclick="openDeepDive('ai-prompt-qr-2')">🤖 深掘り</button>
+            <button class="memo-btn" data-title="Windows Insider向けに「Copilot Code」のプレビュー提供が開始" data-url="https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xMEhCTUlzUDRhWkF3OUJpRWlGWlVubUlXUkZiOHFfQXlKc2JoaHRQQ0tXb290OXZCb285YXFNdndET3VRMUwwcW92TWkwUUliRElJc1I1UURncVFfX01sWHlPQWpmcmhQ?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
           </div>
         </div>
       </article>
@@ -615,8 +615,8 @@
 
     <div class="section-label">Cross Analysis — 編集長コラム</div>
     <section class="column-card">
-      <h2 class="article-title">エンドポイントの強靭化とAIネイティブ運用の交差点</h2>
-      <p style="margin:0;">本日のニュースでは、Intuneによるサーバー・端末の統合管理やExchangeのセキュリティ強化といった堅実な「守りの基盤」と、Copilotによるアプリ横断編集やディープフェイク対策といった「AI時代の新たな攻めと守り」が同時に展開されています。IT管理者にとって重要なのは、デバイス管理とAI活用の境界が急速になくなっている点です。AIエージェントや高度なコラボレーションツールが日常業務に入り込むほど、エンドポイントやIDのセキュアな統制が組織の生死を分ける鍵となります。単なるパッチ適用を超えた、全方位的なモダン管理へのシフトが求められています。</p>
+      <h2 class="article-title">管理の高度化とAIの現場浸透がもたらす、IT管理者の新たな役割</h2>
+      <p style="margin:0;">本日のニュースでは、Intuneを活用したWindows Serverのクラウド管理や、Agent BuilderによるOutlook連携といった、インフラ管理とAI活用双方の進化が浮き彫りになりました。単にデバイスやサーバーを守るだけでなく、CopilotやAIエージェントといった新しいワークロードが現場に持ち込まれる中、IT管理者は「セキュリティの担保」と「業務効率化の推進」の両立を迫られています。個別の機能アップデートを追うだけでなく、組織全体のガバナンスと自動化のバランスをどう取るかという大局的な視点が、今まさに求められています。</p>
     </section>
   </main>
 
@@ -689,7 +689,7 @@
     }
 
     function copyMemos() {
-      const lines = ["**📌 気になったトピック (2026/12/06 (Sun))**"];
+      const lines = ["**📌 気になったトピック (2026/12/07 (Mon))**"];
       for (const [title, url] of savedMemos.entries()) {
         lines.push(`- ${title}\n  ${url}`);
       }
