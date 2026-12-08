@@ -347,7 +347,7 @@
     <div class="header-inner">
       <div class="brand">
         <span class="brand-title">DAILY SIGNAL — MS WORK EDITION</span>
-        <span class="brand-sub">2026/12/08 (Tue) 発行</span>
+        <span class="brand-sub">2026/12/09 (Wed) 発行</span>
       </div>
       <div class="nav-group">
         <a class="tab-link active" href="./work.html">💼 MS仕事用</a>
@@ -368,21 +368,21 @@
         
         <span class="tag">#Intune</span>
         
-        <span class="tag">#BYOD</span>
+        <span class="tag">#Windows Server</span>
         
-        <span class="tag">#iOS</span>
+        <span class="tag">#クラウド管理</span>
         
       </div>
-      <h2 class="article-title">IntuneのiOS向け「Webベースデバイス登録」でBYOD運用はどう変わるか</h2>
+      <h2 class="article-title">Microsoft IntuneによるWindows Serverのクラウド管理：PCとサーバーの統合運用の実像</h2>
 
       <div class="block">
         <div class="block-title">📖 これまでのあらすじ・前提</div>
-        <p>従業員の私物端末を業務に活用するBYODシナリオにおいて、従来の管理手法は導入時のステップバイステップのセットアップやプロファイル設定が複雑になりがちだった。管理者にとってエンドユーザーの利便性を損なわずにセキュアな環境を構築することは長年の課題である。Microsoft Intuneでは、こうした現場の負担を軽減するための新しいアプローチとして機能拡張が進められている。</p>
+        <p>これまでActive Directoryやオンプレミスの管理ツールを中心に運用されてきたWindows Serverだが、クラウド移行の波に伴い管理手法の多様化が求められている。企業ごとのインフラ事情は様々で、ワークステーション用途など一部のサーバーにおいてはクライアントPCと同様の迅速な管理が必須となっている。こうした背景を受け、Microsoft Intuneを活用してWindows ServerをPC群と並行してクラウドから統合管理する手法に注目が集まっている。</p>
       </div>
 
       <div class="block">
         <div class="block-title">🔍 何が起きたか・構造の解説</div>
-        <p>今回新たに提供が開始された「Webベースデバイス登録」は、専用のエージェントアプリや複雑な事前構成を最小限にし、ブラウザを介したスムーズな登録を実現するものである。iOS/iPadOS端末特有の制限をクリアしつつ、組織のコンプライアンスポリシーを迅速に適用できるように設計されている。管理者はユーザーフレンドリーな導線を提供しながら、社内リソースへのアクセス制御を確実に行うことが可能になる。</p>
+        <p>Intuneを活用することで、従来のSCCMやグループポリシーに依存していたサーバー管理の一部をクラウド側へオフロードできる構造へと変化している。サーバー特有のロールやセキュリティ要件を考慮しつつ、通常のPCと同様のプロファイル適用や死活・更新管理を単一のコンソールで行えるのが特徴だ。これにより、ハイブリッド環境における管理者の負荷軽減と、セキュリティベースラインの均一化が同時に実現される仕組みとなっている。</p>
       </div>
 
       <div class="block">
@@ -391,17 +391,17 @@
           
           <div class="flow-step">
             <span class="flow-num">STEP 1</span>
-            Webベースの簡易な登録導線により、ユーザーのオンボーディング時間が大幅に短縮される
+            Intuneによるサーバーのクラウド管理適用が進む
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 2</span>
-            初期セットアップのハードルが下がることで、従業員のBYOD導入に対する心理的抵抗が軽減される
+            PCとサーバーの管理ポリシーが単一コンソールに集約される
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 3</span>
-            管理者は最小限の工数で組織全体の端末把握とセキュリティガバナンスの徹底を両立できる
+            オンプレ・クラウド混在環境における運用コストが大幅に削減される
           </div>
           
         </div>
@@ -410,35 +410,35 @@
       
       <div class="glossary">
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-1-1')">📘 BYOD</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-1-1')">📘 Microsoft Intune</button>
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-1-2')">📘 コンプライアンスポリシー</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-1-2')">📘 Windows Server</button>
         
       </div>
       
       <div id="g-1-1" class="glossary-box">
-        <strong>BYOD：</strong>Bring Your Own Deviceの略。従業員が私物のスマートフォンやPCを業務に持ち込んで使用すること。
+        <strong>Microsoft Intune：</strong>クラウドベースのエンドポイント管理サービス。PCやモバイルデバイスを一元管理する。
       </div>
       
       <div id="g-1-2" class="glossary-box">
-        <strong>コンプライアンスポリシー：</strong>組織が定めるセキュリティ基準を満たしているかを評価し、満たさない端末のアクセスを制限するルール。
+        <strong>Windows Server：</strong>企業向けのネットワークやデータ管理を担うマイクロソフトのサーバー用オペレーティングシステム。
       </div>
       
       
 
       <div class="contrarian">
         <div class="block-title">⚡ 逆張り・リスク・実務上の注意点</div>
-        <p>手軽に登録できる一方で、ユーザー側でブラウザ設定の誤りやプロファイルの削除といった操作ミスが発生するリスクも想定される。運用の際は、ヘルプデスク向けのマニュアル整備や、事後のインベントリ監視を怠らない体制づくりが不可欠である。</p>
+        <p>サーバーはPCに比べて稼働要件やサービス停止の影響範囲が極めて大きいため、すべてのワークロードを安易にクラウド管理へ移行すると予期せぬ構成競合を起こすリスクがある。</p>
       </div>
 
       <textarea hidden id="ai-prompt-dd-1">以下のニュースについて深掘りして壁打ちしたいです。
 
-【タイトル】IntuneのiOS向け「Webベースデバイス登録」でBYOD運用はどう変わるか
+【タイトル】Microsoft IntuneによるWindows Serverのクラウド管理：PCとサーバーの統合運用の実像
 【カテゴリ】Microsoft 基盤・セキュリティ
-【前提・あらすじ】従業員の私物端末を業務に活用するBYODシナリオにおいて、従来の管理手法は導入時のステップバイステップのセットアップやプロファイル設定が複雑になりがちだった。管理者にとってエンドユーザーの利便性を損なわずにセキュアな環境を構築することは長年の課題である。Microsoft Intuneでは、こうした現場の負担を軽減するための新しいアプローチとして機能拡張が進められている。
-【構造・要点】今回新たに提供が開始された「Webベースデバイス登録」は、専用のエージェントアプリや複雑な事前構成を最小限にし、ブラウザを介したスムーズな登録を実現するものである。iOS/iPadOS端末特有の制限をクリアしつつ、組織のコンプライアンスポリシーを迅速に適用できるように設計されている。管理者はユーザーフレンドリーな導線を提供しながら、社内リソースへのアクセス制御を確実に行うことが可能になる。
-【注意点・逆張り視点】手軽に登録できる一方で、ユーザー側でブラウザ設定の誤りやプロファイルの削除といった操作ミスが発生するリスクも想定される。運用の際は、ヘルプデスク向けのマニュアル整備や、事後のインベントリ監視を怠らない体制づくりが不可欠である。
-【元記事URL】https://techcommunity.microsoft.com/t5/intune-customer-success/use-web-based-device-enrollment-for-byod-enrollment-on-ios/ba-p/4576027
+【前提・あらすじ】これまでActive Directoryやオンプレミスの管理ツールを中心に運用されてきたWindows Serverだが、クラウド移行の波に伴い管理手法の多様化が求められている。企業ごとのインフラ事情は様々で、ワークステーション用途など一部のサーバーにおいてはクライアントPCと同様の迅速な管理が必須となっている。こうした背景を受け、Microsoft Intuneを活用してWindows ServerをPC群と並行してクラウドから統合管理する手法に注目が集まっている。
+【構造・要点】Intuneを活用することで、従来のSCCMやグループポリシーに依存していたサーバー管理の一部をクラウド側へオフロードできる構造へと変化している。サーバー特有のロールやセキュリティ要件を考慮しつつ、通常のPCと同様のプロファイル適用や死活・更新管理を単一のコンソールで行えるのが特徴だ。これにより、ハイブリッド環境における管理者の負荷軽減と、セキュリティベースラインの均一化が同時に実現される仕組みとなっている。
+【注意点・逆張り視点】サーバーはPCに比べて稼働要件やサービス停止の影響範囲が極めて大きいため、すべてのワークロードを安易にクラウド管理へ移行すると予期せぬ構成競合を起こすリスクがある。
+【元記事URL】https://techcommunity.microsoft.com/t5/intune-customer-success/manage-windows-servers-alongside-pcs-with-microsoft-intune/ba-p/4572643
 
 上記を踏まえて、以下の観点でさらに踏み込んで解説してください。
 1. エンタープライズ環境（Microsoft 365 / Azure / Intune / Entra ID等）の実務・設計への具体的な影響
@@ -446,10 +446,10 @@
 3. 次に私が深掘り・確認すべき論点（3つ）</textarea>
 
       <div class="card-footer">
-        <a href="https://techcommunity.microsoft.com/t5/intune-customer-success/use-web-based-device-enrollment-for-byod-enrollment-on-ios/ba-p/4576027" target="_blank" rel="noopener">元記事を読む ↗</a>
+        <a href="https://techcommunity.microsoft.com/t5/intune-customer-success/manage-windows-servers-alongside-pcs-with-microsoft-intune/ba-p/4572643" target="_blank" rel="noopener">元記事を読む ↗</a>
         <div class="footer-actions">
           <button class="ai-btn" onclick="openDeepDive('ai-prompt-dd-1')">🤖 AIで深掘り</button>
-          <button class="memo-btn" data-title="IntuneのiOS向け「Webベースデバイス登録」でBYOD運用はどう変わるか" data-url="https://techcommunity.microsoft.com/t5/intune-customer-success/use-web-based-device-enrollment-for-byod-enrollment-on-ios/ba-p/4576027" onclick="toggleMemo(this)">🔖 メモに追加</button>
+          <button class="memo-btn" data-title="Microsoft IntuneによるWindows Serverのクラウド管理：PCとサーバーの統合運用の実像" data-url="https://techcommunity.microsoft.com/t5/intune-customer-success/manage-windows-servers-alongside-pcs-with-microsoft-intune/ba-p/4572643" onclick="toggleMemo(this)">🔖 メモに追加</button>
         </div>
       </div>
     </article>
@@ -459,23 +459,23 @@
       <div class="card-meta">
         <span class="badge badge-ms">Microsoft AI・クラウド・モダンワーク</span>
         
-        <span class="tag">#Copilot Code</span>
+        <span class="tag">#Copilot</span>
         
-        <span class="tag">#生成AI</span>
+        <span class="tag">#AIエージェント</span>
         
-        <span class="tag">#開発効率化</span>
+        <span class="tag">#開発自動化</span>
         
       </div>
-      <h2 class="article-title">自然言語でアプリ生成を実現する「Copilot Code」のプレビュー開始と実務へのインパクト</h2>
+      <h2 class="article-title">Microsoft Copilotの最新進化：チャットと自律型AIエージェントの統合と「Copilot Code」プレビュー</h2>
 
       <div class="block">
         <div class="block-title">📖 これまでのあらすじ・前提</div>
-        <p>生成AIの普及に伴い、MicrosoftはM365やWindows環境全体へのAI統合を加速させている。特に開発や業務アプリの作成分野では、プログラミング言語の専門知識を持たないビジネスパーソンでも直感的にツールを作成できる仕組みの構築が急務となっていた。これまでのチャット型支援から一歩進み、アプリケーションそのものを生成する機能が求められていた。</p>
+        <p>生成AIの導入期が過ぎ、企業実務におけるAIは「単なるチャットでの質問応答」から「自律的にタスクを遂行するエージェント型」へと急速にシフトしつつある。Microsoftはこれまで提供してきたCopilotの機能拡張を進め、業務効率化だけでなくシステム開発やアプリ生成を自然言語で完結させる新機能の発表を相次いで行っている。特に開発者向けには、米国・カナダのInsiderを対象とした「Copilot Code」のプレビュー提供が開始され、大きな話題となっている。</p>
       </div>
 
       <div class="block">
         <div class="block-title">🔍 何が起きたか・構造の解説</div>
-        <p>米国のWindows Insider向けにプレビュー提供が開始された「Copilot Code」は、自然言語のプロンプトを入力するだけでアプリケーションを自動生成できる革新的な機能である。ユーザーが「こういう作業を自動化するアプリが欲しい」と指示を出すと、背後でAIがコードを組み立てて形にしてくれる。エンジニアの定型的なコーディング作業の効率化だけでなく、現場の業務担当者が自ら必要なツールを作る「市民開発」のハードルを劇的に下げる可能性を秘めている。</p>
+        <p>今回のアップデートの核心は、人間が指示を出して対話する従来のChat機能と、バックグラウンドで一連の業務を自律処理するAIエージェント機能のシームレスな統合にある。開発領域においては「Copilot Code」により、自然言語だけでアプリケーションの骨組みやコード生成を行える環境が整いつつある。これにより、開発・運用の初期コストを劇的に引き下げつつ、非エンジニア層も含めた全社的なDX推進を加速させる構造が狙われている。</p>
       </div>
 
       <div class="block">
@@ -484,17 +484,17 @@
           
           <div class="flow-step">
             <span class="flow-num">STEP 1</span>
-            自然言語による直感的な指示だけで、動作するアプリの原型が短時間で作成される
+            Chat機能と自律型AIエージェントの統合が進む
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 2</span>
-            現場の非エンジニア層でも業務課題を解決するカスタムツールを自製できるようになる
+            自然言語ベースの開発支援ツール「Copilot Code」が提供開始される
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 3</span>
-            IT部門はシャドーITを防ぎつつ、組織全体の生産性向上と開発の民主化を同時に推し進められる
+            開発および業務プロセスの自動化が進み、大幅なコスト削減と生産性向上がもたらされる
           </div>
           
         </div>
@@ -503,35 +503,35 @@
       
       <div class="glossary">
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-2-1')">📘 Windows Insider</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-2-1')">📘 AIエージェント</button>
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-2-2')">📘 市民開発</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-2-2')">📘 Copilot Code</button>
         
       </div>
       
       <div id="g-2-1" class="glossary-box">
-        <strong>Windows Insider：</strong>一般公開前の新機能を先行してテスト利用できるMicrosoftのプログラム参加者向けチャネル。
+        <strong>AIエージェント：</strong>人間の細かい指示を介さず、目的に向けて自律的に判断・タスク実行を行うAIシステム。
       </div>
       
       <div id="g-2-2" class="glossary-box">
-        <strong>市民開発：</strong>専門的なプログラミング知識がない一般の業務担当者が、ノーコード・ローコードツール等を用いてアプリを開発すること。
+        <strong>Copilot Code：</strong>自然言語の指示からアプリケーションのコードや構造を生成するマイクロソフトの最新開発支援機能。
       </div>
       
       
 
       <div class="contrarian">
         <div class="block-title">⚡ 逆張り・リスク・実務上の注意点</div>
-        <p>現時点では地域限定のプレビュー段階であり、生成されたコードのセキュリティ担保や品質管理、意図しない脆弱性の混入リスクには注意が必要である。実務への本格導入を見据える場合は、IT部門によるガバナンスとレビュープロセスの定義が前提となる。</p>
+        <p>AIによる開発自動化やエージェント活用は魅力的だが、生成されたコードの脆弱性チェックや、社内ガバナンスが効かない野良AIの乱立を生むセキュリティリスクを常に孕んでいる点に注意が必要だ。</p>
       </div>
 
       <textarea hidden id="ai-prompt-dd-2">以下のニュースについて深掘りして壁打ちしたいです。
 
-【タイトル】自然言語でアプリ生成を実現する「Copilot Code」のプレビュー開始と実務へのインパクト
+【タイトル】Microsoft Copilotの最新進化：チャットと自律型AIエージェントの統合と「Copilot Code」プレビュー
 【カテゴリ】Microsoft AI・クラウド・モダンワーク
-【前提・あらすじ】生成AIの普及に伴い、MicrosoftはM365やWindows環境全体へのAI統合を加速させている。特に開発や業務アプリの作成分野では、プログラミング言語の専門知識を持たないビジネスパーソンでも直感的にツールを作成できる仕組みの構築が急務となっていた。これまでのチャット型支援から一歩進み、アプリケーションそのものを生成する機能が求められていた。
-【構造・要点】米国のWindows Insider向けにプレビュー提供が開始された「Copilot Code」は、自然言語のプロンプトを入力するだけでアプリケーションを自動生成できる革新的な機能である。ユーザーが「こういう作業を自動化するアプリが欲しい」と指示を出すと、背後でAIがコードを組み立てて形にしてくれる。エンジニアの定型的なコーディング作業の効率化だけでなく、現場の業務担当者が自ら必要なツールを作る「市民開発」のハードルを劇的に下げる可能性を秘めている。
-【注意点・逆張り視点】現時点では地域限定のプレビュー段階であり、生成されたコードのセキュリティ担保や品質管理、意図しない脆弱性の混入リスクには注意が必要である。実務への本格導入を見据える場合は、IT部門によるガバナンスとレビュープロセスの定義が前提となる。
-【元記事URL】https://news.google.com/rss/articles/CBMif0FVX3lxTE9UVFNFX1dqd3BiUU45a2JCWlVYckhBcDI4ZlN6X3JrakFRNkZ0Q09jYUtYTGEteEdwZlVidUJpZU9lZUpBaWM4Um9NcmxfcEpPZFp3WnkyNlF1TE9paUQzUDEzZ1ZUdVJCVUdldDFQSUh0YUI5a3c3LWdUT19nXzQ?oc=5
+【前提・あらすじ】生成AIの導入期が過ぎ、企業実務におけるAIは「単なるチャットでの質問応答」から「自律的にタスクを遂行するエージェント型」へと急速にシフトしつつある。Microsoftはこれまで提供してきたCopilotの機能拡張を進め、業務効率化だけでなくシステム開発やアプリ生成を自然言語で完結させる新機能の発表を相次いで行っている。特に開発者向けには、米国・カナダのInsiderを対象とした「Copilot Code」のプレビュー提供が開始され、大きな話題となっている。
+【構造・要点】今回のアップデートの核心は、人間が指示を出して対話する従来のChat機能と、バックグラウンドで一連の業務を自律処理するAIエージェント機能のシームレスな統合にある。開発領域においては「Copilot Code」により、自然言語だけでアプリケーションの骨組みやコード生成を行える環境が整いつつある。これにより、開発・運用の初期コストを劇的に引き下げつつ、非エンジニア層も含めた全社的なDX推進を加速させる構造が狙われている。
+【注意点・逆張り視点】AIによる開発自動化やエージェント活用は魅力的だが、生成されたコードの脆弱性チェックや、社内ガバナンスが効かない野良AIの乱立を生むセキュリティリスクを常に孕んでいる点に注意が必要だ。
+【元記事URL】https://techcommunity.microsoft.com/t5/intune-customer-success/a-guide-to-governing-local-ai-agents-with-intune/ba-p/4573284
 
 上記を踏まえて、以下の観点でさらに踏み込んで解説してください。
 1. エンタープライズ環境（Microsoft 365 / Azure / Intune / Entra ID等）の実務・設計への具体的な影響
@@ -539,10 +539,10 @@
 3. 次に私が深掘り・確認すべき論点（3つ）</textarea>
 
       <div class="card-footer">
-        <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE9UVFNFX1dqd3BiUU45a2JCWlVYckhBcDI4ZlN6X3JrakFRNkZ0Q09jYUtYTGEteEdwZlVidUJpZU9lZUpBaWM4Um9NcmxfcEpPZFp3WnkyNlF1TE9paUQzUDEzZ1ZUdVJCVUdldDFQSUh0YUI5a3c3LWdUT19nXzQ?oc=5" target="_blank" rel="noopener">元記事を読む ↗</a>
+        <a href="https://techcommunity.microsoft.com/t5/intune-customer-success/a-guide-to-governing-local-ai-agents-with-intune/ba-p/4573284" target="_blank" rel="noopener">元記事を読む ↗</a>
         <div class="footer-actions">
           <button class="ai-btn" onclick="openDeepDive('ai-prompt-dd-2')">🤖 AIで深掘り</button>
-          <button class="memo-btn" data-title="自然言語でアプリ生成を実現する「Copilot Code」のプレビュー開始と実務へのインパクト" data-url="https://news.google.com/rss/articles/CBMif0FVX3lxTE9UVFNFX1dqd3BiUU45a2JCWlVYckhBcDI4ZlN6X3JrakFRNkZ0Q09jYUtYTGEteEdwZlVidUJpZU9lZUpBaWM4Um9NcmxfcEpPZFp3WnkyNlF1TE9paUQzUDEzZ1ZUdVJCVUdldDFQSUh0YUI5a3c3LWdUT19nXzQ?oc=5" onclick="toggleMemo(this)">🔖 メモに追加</button>
+          <button class="memo-btn" data-title="Microsoft Copilotの最新進化：チャットと自律型AIエージェントの統合と「Copilot Code」プレビュー" data-url="https://techcommunity.microsoft.com/t5/intune-customer-success/a-guide-to-governing-local-ai-agents-with-intune/ba-p/4573284" onclick="toggleMemo(this)">🔖 メモに追加</button>
         </div>
       </div>
     </article>
@@ -555,28 +555,28 @@
       <article class="radar-card">
         <div>
           <div class="card-meta">
-            <span class="badge badge-ms">MS小ネタ</span>
+            <span class="badge badge-ms">Microsoft 小ネタ</span>
           </div>
-          <h3 class="radar-title">Microsoft 365個人向けCopilot、12月31日までの新アプリ移行に注意</h3>
-          <p class="radar-body">個人向けCopilotの仕様変更に伴い、指定期日までに新アプリへサインインしてチャット履歴を移行しないと過去のデータが消去される。ユーザー自身での手動確認と対応が必要不可欠である。</p>
-          <div class="radar-why"><strong>なぜ今話題？：</strong>データ損失を防ぐための期限が年末に迫っており、事前の周知と確実な移行作業が急がれるため。</div>
+          <h3 class="radar-title">Exchange Onlineの「Reject Direct Send」がいよいよ一般提供（GA）開始</h3>
+          <p class="radar-body">Exchange Onlineにおいて、認証なしでメールを直接送信する「ダイレクトセンド」を拒否する機能が一般提供開始された。なりすましメール対策やセキュリティ強化の一環として、古い複合機や社内アプリからの送信設定の見直しが急務となっている。</p>
+          <div class="radar-why"><strong>なぜ今話題？：</strong>セキュリティインシデント対策としてメール認証の厳格化が世界的に進んでおり、管理者にとって早急な影響確認が必要な変更であるため。</div>
         </div>
 
         <textarea hidden id="ai-prompt-qr-1">以下のトピックについて、もう少し詳しく教えてください。
 
-【タイトル】Microsoft 365個人向けCopilot、12月31日までの新アプリ移行に注意
-【カテゴリ】MS小ネタ
-【概要】個人向けCopilotの仕様変更に伴い、指定期日までに新アプリへサインインしてチャット履歴を移行しないと過去のデータが消去される。ユーザー自身での手動確認と対応が必要不可欠である。
-【なぜ今話題か】データ損失を防ぐための期限が年末に迫っており、事前の周知と確実な移行作業が急がれるため。
-【元記事URL】https://news.google.com/rss/articles/CBMizAFBVV95cUxQTkY1MUEyT1ItakFNQ0FnNEd1OHMwREw1RzZhc1VTQndwYjNaazVFWWpxNzRMSjFrTmZ6dVYxRnRZdkdZVnp0SmdMRWtjQVY2SnAyNnh6djJLZ19KVHBqTlFrQS1ua0dPM2JURHp6TFJ5c1hFUXRVNDlGSjl0LXdzZjRWdWpZem1ZclppYTdxX0JiWVBiM1c2RGJSVk1NVWtKaHNjTFFQZHh2eFA2eXZmZzJ6RTBDaHEwWHJpb3pKcnlNN3luSFo1WG5LVzU?oc=5
+【タイトル】Exchange Onlineの「Reject Direct Send」がいよいよ一般提供（GA）開始
+【カテゴリ】Microsoft 小ネタ
+【概要】Exchange Onlineにおいて、認証なしでメールを直接送信する「ダイレクトセンド」を拒否する機能が一般提供開始された。なりすましメール対策やセキュリティ強化の一環として、古い複合機や社内アプリからの送信設定の見直しが急務となっている。
+【なぜ今話題か】セキュリティインシデント対策としてメール認証の厳格化が世界的に進んでおり、管理者にとって早急な影響確認が必要な変更であるため。
+【元記事URL】https://techcommunity.microsoft.com/t5/exchange-team-blog/reject-direct-send-now-generally-available-in-exchange-online/ba-p/4573787
 
 前提知識がなくてもわかるように背景を整理したうえで、今後注目すべきポイントを3点挙げてください。</textarea>
 
         <div class="card-footer">
-          <a href="https://news.google.com/rss/articles/CBMizAFBVV95cUxQTkY1MUEyT1ItakFNQ0FnNEd1OHMwREw1RzZhc1VTQndwYjNaazVFWWpxNzRMSjFrTmZ6dVYxRnRZdkdZVnp0SmdMRWtjQVY2SnAyNnh6djJLZ19KVHBqTlFrQS1ua0dPM2JURHp6TFJ5c1hFUXRVNDlGSjl0LXdzZjRWdWpZem1ZclppYTdxX0JiWVBiM1c2RGJSVk1NVWtKaHNjTFFQZHh2eFA2eXZmZzJ6RTBDaHEwWHJpb3pKcnlNN3luSFo1WG5LVzU?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
+          <a href="https://techcommunity.microsoft.com/t5/exchange-team-blog/reject-direct-send-now-generally-available-in-exchange-online/ba-p/4573787" target="_blank" rel="noopener">元記事 ↗</a>
           <div class="footer-actions">
             <button class="ai-btn" onclick="openDeepDive('ai-prompt-qr-1')">🤖 深掘り</button>
-            <button class="memo-btn" data-title="Microsoft 365個人向けCopilot、12月31日までの新アプリ移行に注意" data-url="https://news.google.com/rss/articles/CBMizAFBVV95cUxQTkY1MUEyT1ItakFNQ0FnNEd1OHMwREw1RzZhc1VTQndwYjNaazVFWWpxNzRMSjFrTmZ6dVYxRnRZdkdZVnp0SmdMRWtjQVY2SnAyNnh6djJLZ19KVHBqTlFrQS1ua0dPM2JURHp6TFJ5c1hFUXRVNDlGSjl0LXdzZjRWdWpZem1ZclppYTdxX0JiWVBiM1c2RGJSVk1NVWtKaHNjTFFQZHh2eFA2eXZmZzJ6RTBDaHEwWHJpb3pKcnlNN3luSFo1WG5LVzU?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
+            <button class="memo-btn" data-title="Exchange Onlineの「Reject Direct Send」がいよいよ一般提供（GA）開始" data-url="https://techcommunity.microsoft.com/t5/exchange-team-blog/reject-direct-send-now-generally-available-in-exchange-online/ba-p/4573787" onclick="toggleMemo(this)">🔖 メモ</button>
           </div>
         </div>
       </article>
@@ -584,28 +584,28 @@
       <article class="radar-card">
         <div>
           <div class="card-meta">
-            <span class="badge badge-ms">MS小ネタ</span>
+            <span class="badge badge-ms">Microsoft 小ネタ</span>
           </div>
-          <h3 class="radar-title">Azure API Managementの悪用事例と今朝の情シス注目ニュース</h3>
-          <p class="radar-body">クラウドインフラの要であるAzure API Managementが攻撃に悪用される事例が確認されている。情シス部門にとっては、クラウドサービスの適切なアクセス権設定と監視の重要性が改めて問われるトピックである。</p>
-          <div class="radar-why"><strong>なぜ今話題？：</strong>標的型攻撃やクラウドの脆弱性を突いたインシデントへの警戒感が国内外で高まっているため。</div>
+          <h3 class="radar-title">デバイスコードフィッシング攻撃が拡大、305組織に到達</h3>
+          <p class="radar-body">Microsoft 365環境を狙ったデバイスコード認証を悪用したフィッシングキャンペーンが確認され、すでに305組織に被害や攻撃の到達が確認されている。正規のログイン画面に類似させた巧妙な手口であり、条件付きアクセスの見直しが求められている。</p>
+          <div class="radar-why"><strong>なぜ今話題？：</strong>巧妙な認証バイパス手法を用いた攻撃が組織的に急増しており、テナントのセキュリティ設定を今すぐ点検する必要があるため。</div>
         </div>
 
         <textarea hidden id="ai-prompt-qr-2">以下のトピックについて、もう少し詳しく教えてください。
 
-【タイトル】Azure API Managementの悪用事例と今朝の情シス注目ニュース
-【カテゴリ】MS小ネタ
-【概要】クラウドインフラの要であるAzure API Managementが攻撃に悪用される事例が確認されている。情シス部門にとっては、クラウドサービスの適切なアクセス権設定と監視の重要性が改めて問われるトピックである。
-【なぜ今話題か】標的型攻撃やクラウドの脆弱性を突いたインシデントへの警戒感が国内外で高まっているため。
-【元記事URL】https://news.google.com/rss/articles/CBMicEFVX3lxTE5vSDVla2lteTFHY1oyS01DdjNlMzF2ZkQzUTVUaFYxMlVWUmNxMTVob0hkT0lvY2c1ZTNxaG5lWF80SXhfV0hGdF8zZ3RicWRlU0twV193cUo5NEFubi0zWHJXU0FVbzRFOFU3Wm5selY?oc=5
+【タイトル】デバイスコードフィッシング攻撃が拡大、305組織に到達
+【カテゴリ】Microsoft 小ネタ
+【概要】Microsoft 365環境を狙ったデバイスコード認証を悪用したフィッシングキャンペーンが確認され、すでに305組織に被害や攻撃の到達が確認されている。正規のログイン画面に類似させた巧妙な手口であり、条件付きアクセスの見直しが求められている。
+【なぜ今話題か】巧妙な認証バイパス手法を用いた攻撃が組織的に急増しており、テナントのセキュリティ設定を今すぐ点検する必要があるため。
+【元記事URL】https://news.google.com/rss/articles/CBMipwFBVV95cUxQUWFlbjZBSlU0WS0zckJrYjViTnUyRnRDSE45ckpWbzk2ZkY5cUxoN3NOcGFsRGRQbXFZaUNSUTFadVBkUThvTW1KNEo1VkFEcWxFUm9sbV9ZTkVQSkczdWZ3VGZITnBsZlhjZmNwazJJS2E5ZmU2aFlYbDFRUUFXLVdoaXgxZHNvdzMwV3ZlbGVwRU1WVWZkSWZzbzZwTzgxWXhJNVBwaw?oc=5
 
 前提知識がなくてもわかるように背景を整理したうえで、今後注目すべきポイントを3点挙げてください。</textarea>
 
         <div class="card-footer">
-          <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE5vSDVla2lteTFHY1oyS01DdjNlMzF2ZkQzUTVUaFYxMlVWUmNxMTVob0hkT0lvY2c1ZTNxaG5lWF80SXhfV0hGdF8zZ3RicWRlU0twV193cUo5NEFubi0zWHJXU0FVbzRFOFU3Wm5selY?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
+          <a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxQUWFlbjZBSlU0WS0zckJrYjViTnUyRnRDSE45ckpWbzk2ZkY5cUxoN3NOcGFsRGRQbXFZaUNSUTFadVBkUThvTW1KNEo1VkFEcWxFUm9sbV9ZTkVQSkczdWZ3VGZITnBsZlhjZmNwazJJS2E5ZmU2aFlYbDFRUUFXLVdoaXgxZHNvdzMwV3ZlbGVwRU1WVWZkSWZzbzZwTzgxWXhJNVBwaw?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
           <div class="footer-actions">
             <button class="ai-btn" onclick="openDeepDive('ai-prompt-qr-2')">🤖 深掘り</button>
-            <button class="memo-btn" data-title="Azure API Managementの悪用事例と今朝の情シス注目ニュース" data-url="https://news.google.com/rss/articles/CBMicEFVX3lxTE5vSDVla2lteTFHY1oyS01DdjNlMzF2ZkQzUTVUaFYxMlVWUmNxMTVob0hkT0lvY2c1ZTNxaG5lWF80SXhfV0hGdF8zZ3RicWRlU0twV193cUo5NEFubi0zWHJXU0FVbzRFOFU3Wm5selY?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
+            <button class="memo-btn" data-title="デバイスコードフィッシング攻撃が拡大、305組織に到達" data-url="https://news.google.com/rss/articles/CBMipwFBVV95cUxQUWFlbjZBSlU0WS0zckJrYjViTnUyRnRDSE45ckpWbzk2ZkY5cUxoN3NOcGFsRGRQbXFZaUNSUTFadVBkUThvTW1KNEo1VkFEcWxFUm9sbV9ZTkVQSkczdWZ3VGZITnBsZlhjZmNwazJJS2E5ZmU2aFlYbDFRUUFXLVdoaXgxZHNvdzMwV3ZlbGVwRU1WVWZkSWZzbzZwTzgxWXhJNVBwaw?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
           </div>
         </div>
       </article>
@@ -615,8 +615,8 @@
 
     <div class="section-label">Cross Analysis — 編集長コラム</div>
     <section class="column-card">
-      <h2 class="article-title">エンドポイント管理の高度化とAIツール普及がもたらすIT運用のパラダイムシフト</h2>
-      <p style="margin:0;">本日はIntuneを活用したBYODやiOSのモダンなデバイス管理手法と、Copilot Codeに代表されるAIによるアプリ自動生成という2つの大きなトピックが動いています。一見すると別々の領域に見えますが、これらは「多様化するデバイスや働き方をいかにセキュアかつ効率的に包摂するか」という共通の文脈で繋がっています。デバイス管理がクラウド前提の柔軟性を増す一方で、開発や運用の現場ではAIが新たな作業標準を形作ろうとしています。IT管理者やエンジニアは、単なるツールの導入に留まらず、セキュリティガバナンスと生産性向上のバランスをどう再定義するかという視点がますます重要になっています。</p>
+      <h2 class="article-title">クラウド管理の高度化とAI自律化がもたらすインフラ運用のパラダイムシフト</h2>
+      <p style="margin:0;">本日はIntuneによるサーバー管理やExchangeのセキュリティ強化といった堅実な基盤運用のニュースと、CopilotによるAIエージェント・コード生成の最前線が同時に動いている。管理者はインフラの安全性を担保するセキュリティ設定に追われる一方で、AIを活用した自動化の波を実務にどう取り込むかという二面的な対応を迫られている。これらをつなぐ共通の軸は「手動運用の排除とクラウド・AIによる一元化」であり、単なる機能アップデートの枠を超えた運用のあり方全体の変革期が来ていると言える。</p>
     </section>
   </main>
 
@@ -689,7 +689,7 @@
     }
 
     function copyMemos() {
-      const lines = ["**📌 気になったトピック (2026/12/08 (Tue))**"];
+      const lines = ["**📌 気になったトピック (2026/12/09 (Wed))**"];
       for (const [title, url] of savedMemos.entries()) {
         lines.push(`- ${title}\n  ${url}`);
       }
