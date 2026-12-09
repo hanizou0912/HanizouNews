@@ -347,7 +347,7 @@
     <div class="header-inner">
       <div class="brand">
         <span class="brand-title">DAILY SIGNAL — MS WORK EDITION</span>
-        <span class="brand-sub">2026/12/09 (Wed) 発行</span>
+        <span class="brand-sub">2026/12/10 (Thu) 発行</span>
       </div>
       <div class="nav-group">
         <a class="tab-link active" href="./work.html">💼 MS仕事用</a>
@@ -368,21 +368,21 @@
         
         <span class="tag">#Intune</span>
         
-        <span class="tag">#Windows Server</span>
+        <span class="tag">#AIエージェント</span>
         
-        <span class="tag">#クラウド管理</span>
+        <span class="tag">#エンドポイント管理</span>
         
       </div>
-      <h2 class="article-title">Microsoft IntuneによるWindows Serverのクラウド管理：PCとサーバーの統合運用の実像</h2>
+      <h2 class="article-title">Microsoft IntuneによるローカルAIエージェントのガバナンス管理とセキュリティ対策</h2>
 
       <div class="block">
         <div class="block-title">📖 これまでのあらすじ・前提</div>
-        <p>これまでActive Directoryやオンプレミスの管理ツールを中心に運用されてきたWindows Serverだが、クラウド移行の波に伴い管理手法の多様化が求められている。企業ごとのインフラ事情は様々で、ワークステーション用途など一部のサーバーにおいてはクライアントPCと同様の迅速な管理が必須となっている。こうした背景を受け、Microsoft Intuneを活用してWindows ServerをPC群と並行してクラウドから統合管理する手法に注目が集まっている。</p>
+        <p>従業員が日常業務でローカルAIエージェントを利用し、社内リポジトリへのアクセスやファイル分析、外部サービスとの連携を行う機会が急増しています。しかし、管理されていないAIツールの利用はシャドーITの温床となり、機密情報の流出や不正アクセスのリスクを飛躍的に高めています。IT部門としては、利便性を損なわずに組織全体のセキュリティ統制を効かせる新しいアプローチが急務となっています。</p>
       </div>
 
       <div class="block">
         <div class="block-title">🔍 何が起きたか・構造の解説</div>
-        <p>Intuneを活用することで、従来のSCCMやグループポリシーに依存していたサーバー管理の一部をクラウド側へオフロードできる構造へと変化している。サーバー特有のロールやセキュリティ要件を考慮しつつ、通常のPCと同様のプロファイル適用や死活・更新管理を単一のコンソールで行えるのが特徴だ。これにより、ハイブリッド環境における管理者の負荷軽減と、セキュリティベースラインの均一化が同時に実現される仕組みとなっている。</p>
+        <p>Microsoft Intuneを活用することで、マネージドデバイス上で稼働するローカルAIエージェントの挙動を可視化し、適切なポリシー適用とガバナンスを実現する仕組みが整いつつあります。AIが扱うデータ範囲の制限や、外部通信の監視、エンドポイントレベルでの権限管理を統合的に行うことが可能です。これにより、組織はセキュリティを担保しながら、社員によるAI活用のすそ野を安全に広げることができます。</p>
       </div>
 
       <div class="block">
@@ -391,17 +391,17 @@
           
           <div class="flow-step">
             <span class="flow-num">STEP 1</span>
-            Intuneによるサーバーのクラウド管理適用が進む
+            従業員の端末でローカルAIエージェントの利用が一般化し、管理リスクが顕在化する
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 2</span>
-            PCとサーバーの管理ポリシーが単一コンソールに集約される
+            IT部門がIntuneを用いてAIエージェントの動作ポリシーやアクセス権限を強制適用する
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 3</span>
-            オンプレ・クラウド混在環境における運用コストが大幅に削減される
+            セキュリティとガバナンスが確保された状態で、安全かつ効率的なAI活用基盤が定着する
           </div>
           
         </div>
@@ -410,127 +410,34 @@
       
       <div class="glossary">
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-1-1')">📘 Microsoft Intune</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-1-1')">📘 ローカルAIエージェント</button>
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-1-2')">📘 Windows Server</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-1-2')">📘 Intune</button>
         
       </div>
       
       <div id="g-1-1" class="glossary-box">
-        <strong>Microsoft Intune：</strong>クラウドベースのエンドポイント管理サービス。PCやモバイルデバイスを一元管理する。
+        <strong>ローカルAIエージェント：</strong>ユーザーの端末上でローカルに動作し、データの分析やタスクの自動化を行う自律型AIプログラムのこと。
       </div>
       
       <div id="g-1-2" class="glossary-box">
-        <strong>Windows Server：</strong>企業向けのネットワークやデータ管理を担うマイクロソフトのサーバー用オペレーティングシステム。
+        <strong>Intune：</strong>クラウドベースでPCやモバイル端末、各種アプリを一元管理・制御するためのMicrosoftのMDM/MAMサービス。
       </div>
       
       
 
       <div class="contrarian">
         <div class="block-title">⚡ 逆張り・リスク・実務上の注意点</div>
-        <p>サーバーはPCに比べて稼働要件やサービス停止の影響範囲が極めて大きいため、すべてのワークロードを安易にクラウド管理へ移行すると予期せぬ構成競合を起こすリスクがある。</p>
+        <p>AIの過度な制限は社員の業務効率低下や「シャドーAI」の利用を招くリスクがあります。セキュリティポリシーの厳格化だけでなく、業務特性に応じた例外措置や利用ガイドラインの並行整備が実務上不可欠です。</p>
       </div>
 
       <textarea hidden id="ai-prompt-dd-1">以下のニュースについて深掘りして壁打ちしたいです。
 
-【タイトル】Microsoft IntuneによるWindows Serverのクラウド管理：PCとサーバーの統合運用の実像
+【タイトル】Microsoft IntuneによるローカルAIエージェントのガバナンス管理とセキュリティ対策
 【カテゴリ】Microsoft 基盤・セキュリティ
-【前提・あらすじ】これまでActive Directoryやオンプレミスの管理ツールを中心に運用されてきたWindows Serverだが、クラウド移行の波に伴い管理手法の多様化が求められている。企業ごとのインフラ事情は様々で、ワークステーション用途など一部のサーバーにおいてはクライアントPCと同様の迅速な管理が必須となっている。こうした背景を受け、Microsoft Intuneを活用してWindows ServerをPC群と並行してクラウドから統合管理する手法に注目が集まっている。
-【構造・要点】Intuneを活用することで、従来のSCCMやグループポリシーに依存していたサーバー管理の一部をクラウド側へオフロードできる構造へと変化している。サーバー特有のロールやセキュリティ要件を考慮しつつ、通常のPCと同様のプロファイル適用や死活・更新管理を単一のコンソールで行えるのが特徴だ。これにより、ハイブリッド環境における管理者の負荷軽減と、セキュリティベースラインの均一化が同時に実現される仕組みとなっている。
-【注意点・逆張り視点】サーバーはPCに比べて稼働要件やサービス停止の影響範囲が極めて大きいため、すべてのワークロードを安易にクラウド管理へ移行すると予期せぬ構成競合を起こすリスクがある。
-【元記事URL】https://techcommunity.microsoft.com/t5/intune-customer-success/manage-windows-servers-alongside-pcs-with-microsoft-intune/ba-p/4572643
-
-上記を踏まえて、以下の観点でさらに踏み込んで解説してください。
-1. エンタープライズ環境（Microsoft 365 / Azure / Intune / Entra ID等）の実務・設計への具体的な影響
-2. 顧客提案や導入プロジェクトで押さえておくべき落とし穴・前提条件
-3. 次に私が深掘り・確認すべき論点（3つ）</textarea>
-
-      <div class="card-footer">
-        <a href="https://techcommunity.microsoft.com/t5/intune-customer-success/manage-windows-servers-alongside-pcs-with-microsoft-intune/ba-p/4572643" target="_blank" rel="noopener">元記事を読む ↗</a>
-        <div class="footer-actions">
-          <button class="ai-btn" onclick="openDeepDive('ai-prompt-dd-1')">🤖 AIで深掘り</button>
-          <button class="memo-btn" data-title="Microsoft IntuneによるWindows Serverのクラウド管理：PCとサーバーの統合運用の実像" data-url="https://techcommunity.microsoft.com/t5/intune-customer-success/manage-windows-servers-alongside-pcs-with-microsoft-intune/ba-p/4572643" onclick="toggleMemo(this)">🔖 メモに追加</button>
-        </div>
-      </div>
-    </article>
-    
-    
-    <article class="card">
-      <div class="card-meta">
-        <span class="badge badge-ms">Microsoft AI・クラウド・モダンワーク</span>
-        
-        <span class="tag">#Copilot</span>
-        
-        <span class="tag">#AIエージェント</span>
-        
-        <span class="tag">#開発自動化</span>
-        
-      </div>
-      <h2 class="article-title">Microsoft Copilotの最新進化：チャットと自律型AIエージェントの統合と「Copilot Code」プレビュー</h2>
-
-      <div class="block">
-        <div class="block-title">📖 これまでのあらすじ・前提</div>
-        <p>生成AIの導入期が過ぎ、企業実務におけるAIは「単なるチャットでの質問応答」から「自律的にタスクを遂行するエージェント型」へと急速にシフトしつつある。Microsoftはこれまで提供してきたCopilotの機能拡張を進め、業務効率化だけでなくシステム開発やアプリ生成を自然言語で完結させる新機能の発表を相次いで行っている。特に開発者向けには、米国・カナダのInsiderを対象とした「Copilot Code」のプレビュー提供が開始され、大きな話題となっている。</p>
-      </div>
-
-      <div class="block">
-        <div class="block-title">🔍 何が起きたか・構造の解説</div>
-        <p>今回のアップデートの核心は、人間が指示を出して対話する従来のChat機能と、バックグラウンドで一連の業務を自律処理するAIエージェント機能のシームレスな統合にある。開発領域においては「Copilot Code」により、自然言語だけでアプリケーションの骨組みやコード生成を行える環境が整いつつある。これにより、開発・運用の初期コストを劇的に引き下げつつ、非エンジニア層も含めた全社的なDX推進を加速させる構造が狙われている。</p>
-      </div>
-
-      <div class="block">
-        <div class="block-title">⛓️ 因果・影響の連鎖</div>
-        <div class="flow">
-          
-          <div class="flow-step">
-            <span class="flow-num">STEP 1</span>
-            Chat機能と自律型AIエージェントの統合が進む
-          </div>
-          
-          <div class="flow-step">
-            <span class="flow-num">STEP 2</span>
-            自然言語ベースの開発支援ツール「Copilot Code」が提供開始される
-          </div>
-          
-          <div class="flow-step">
-            <span class="flow-num">STEP 3</span>
-            開発および業務プロセスの自動化が進み、大幅なコスト削減と生産性向上がもたらされる
-          </div>
-          
-        </div>
-      </div>
-
-      
-      <div class="glossary">
-        
-        <button class="chip" onclick="toggleGlossary(this, 'g-2-1')">📘 AIエージェント</button>
-        
-        <button class="chip" onclick="toggleGlossary(this, 'g-2-2')">📘 Copilot Code</button>
-        
-      </div>
-      
-      <div id="g-2-1" class="glossary-box">
-        <strong>AIエージェント：</strong>人間の細かい指示を介さず、目的に向けて自律的に判断・タスク実行を行うAIシステム。
-      </div>
-      
-      <div id="g-2-2" class="glossary-box">
-        <strong>Copilot Code：</strong>自然言語の指示からアプリケーションのコードや構造を生成するマイクロソフトの最新開発支援機能。
-      </div>
-      
-      
-
-      <div class="contrarian">
-        <div class="block-title">⚡ 逆張り・リスク・実務上の注意点</div>
-        <p>AIによる開発自動化やエージェント活用は魅力的だが、生成されたコードの脆弱性チェックや、社内ガバナンスが効かない野良AIの乱立を生むセキュリティリスクを常に孕んでいる点に注意が必要だ。</p>
-      </div>
-
-      <textarea hidden id="ai-prompt-dd-2">以下のニュースについて深掘りして壁打ちしたいです。
-
-【タイトル】Microsoft Copilotの最新進化：チャットと自律型AIエージェントの統合と「Copilot Code」プレビュー
-【カテゴリ】Microsoft AI・クラウド・モダンワーク
-【前提・あらすじ】生成AIの導入期が過ぎ、企業実務におけるAIは「単なるチャットでの質問応答」から「自律的にタスクを遂行するエージェント型」へと急速にシフトしつつある。Microsoftはこれまで提供してきたCopilotの機能拡張を進め、業務効率化だけでなくシステム開発やアプリ生成を自然言語で完結させる新機能の発表を相次いで行っている。特に開発者向けには、米国・カナダのInsiderを対象とした「Copilot Code」のプレビュー提供が開始され、大きな話題となっている。
-【構造・要点】今回のアップデートの核心は、人間が指示を出して対話する従来のChat機能と、バックグラウンドで一連の業務を自律処理するAIエージェント機能のシームレスな統合にある。開発領域においては「Copilot Code」により、自然言語だけでアプリケーションの骨組みやコード生成を行える環境が整いつつある。これにより、開発・運用の初期コストを劇的に引き下げつつ、非エンジニア層も含めた全社的なDX推進を加速させる構造が狙われている。
-【注意点・逆張り視点】AIによる開発自動化やエージェント活用は魅力的だが、生成されたコードの脆弱性チェックや、社内ガバナンスが効かない野良AIの乱立を生むセキュリティリスクを常に孕んでいる点に注意が必要だ。
+【前提・あらすじ】従業員が日常業務でローカルAIエージェントを利用し、社内リポジトリへのアクセスやファイル分析、外部サービスとの連携を行う機会が急増しています。しかし、管理されていないAIツールの利用はシャドーITの温床となり、機密情報の流出や不正アクセスのリスクを飛躍的に高めています。IT部門としては、利便性を損なわずに組織全体のセキュリティ統制を効かせる新しいアプローチが急務となっています。
+【構造・要点】Microsoft Intuneを活用することで、マネージドデバイス上で稼働するローカルAIエージェントの挙動を可視化し、適切なポリシー適用とガバナンスを実現する仕組みが整いつつあります。AIが扱うデータ範囲の制限や、外部通信の監視、エンドポイントレベルでの権限管理を統合的に行うことが可能です。これにより、組織はセキュリティを担保しながら、社員によるAI活用のすそ野を安全に広げることができます。
+【注意点・逆張り視点】AIの過度な制限は社員の業務効率低下や「シャドーAI」の利用を招くリスクがあります。セキュリティポリシーの厳格化だけでなく、業務特性に応じた例外措置や利用ガイドラインの並行整備が実務上不可欠です。
 【元記事URL】https://techcommunity.microsoft.com/t5/intune-customer-success/a-guide-to-governing-local-ai-agents-with-intune/ba-p/4573284
 
 上記を踏まえて、以下の観点でさらに踏み込んで解説してください。
@@ -541,8 +448,101 @@
       <div class="card-footer">
         <a href="https://techcommunity.microsoft.com/t5/intune-customer-success/a-guide-to-governing-local-ai-agents-with-intune/ba-p/4573284" target="_blank" rel="noopener">元記事を読む ↗</a>
         <div class="footer-actions">
+          <button class="ai-btn" onclick="openDeepDive('ai-prompt-dd-1')">🤖 AIで深掘り</button>
+          <button class="memo-btn" data-title="Microsoft IntuneによるローカルAIエージェントのガバナンス管理とセキュリティ対策" data-url="https://techcommunity.microsoft.com/t5/intune-customer-success/a-guide-to-governing-local-ai-agents-with-intune/ba-p/4573284" onclick="toggleMemo(this)">🔖 メモに追加</button>
+        </div>
+      </div>
+    </article>
+    
+    
+    <article class="card">
+      <div class="card-meta">
+        <span class="badge badge-ms">Microsoft AI・クラウド</span>
+        
+        <span class="tag">#Copilot</span>
+        
+        <span class="tag">#自律型AI</span>
+        
+        <span class="tag">#コスト削減</span>
+        
+      </div>
+      <h2 class="article-title">Microsoft Copilot：チャットと自律型AIエージェントの統合と業務効率化の最前線</h2>
+
+      <div class="block">
+        <div class="block-title">📖 これまでのあらすじ・前提</div>
+        <p>生成AIの導入は単なるチャットボットによる質問応答のフェーズから、自律的に業務を遂行する「AIエージェント」の活用フェーズへと急速にシフトしています。Microsoftは、日々の業務アプリケーションに深く統合されたCopilotの新機能群を発表し、他社競合AIと比較して大幅なコスト削減と高い生産性向上を打ち出しています。企業のシステム担当者や提案営業にとって、これらの新機能をどう実務に落とし込むかが重要な関心事となっています。</p>
+      </div>
+
+      <div class="block">
+        <div class="block-title">🔍 何が起きたか・構造の解説</div>
+        <p>今回のアップデートでは、通常のチャット機能に加えて、複雑な一連のタスクをバックグラウンドで自律処理するAIエージェント機能が強力に統合されています。M365エコシステムやAzure基盤と密連携することで、企業の持つ内部データや業務プロセスに安全にアクセスし、高度な自動化を実現します。運用コストの大幅な圧縮を謳う一方で、実務での正確なプロンプト設計や適切な権限管理が導入成功の鍵となります。</p>
+      </div>
+
+      <div class="block">
+        <div class="block-title">⛓️ 因果・影響の連鎖</div>
+        <div class="flow">
+          
+          <div class="flow-step">
+            <span class="flow-num">STEP 1</span>
+            チャット機能主体の利用から、自律的に複数タスクをこなすAIエージェントへの移行が進む
+          </div>
+          
+          <div class="flow-step">
+            <span class="flow-num">STEP 2</span>
+            MicrosoftがCopilotの統合新機能を提供し、競合比でのコスト優位性と高い業務適合性をアピールする
+          </div>
+          
+          <div class="flow-step">
+            <span class="flow-num">STEP 3</span>
+            企業は既存の業務プロセスをAI前提に再設計し、大幅な効率化とコスト最適化を達成する
+          </div>
+          
+        </div>
+      </div>
+
+      
+      <div class="glossary">
+        
+        <button class="chip" onclick="toggleGlossary(this, 'g-2-1')">📘 自律型AIエージェント</button>
+        
+        <button class="chip" onclick="toggleGlossary(this, 'g-2-2')">📘 Microsoft Copilot</button>
+        
+      </div>
+      
+      <div id="g-2-1" class="glossary-box">
+        <strong>自律型AIエージェント：</strong>人間の細かい指示を逐一受けることなく、自らゴールを設定して複数のプロセスやツールを横断して実行するAIシステム。
+      </div>
+      
+      <div id="g-2-2" class="glossary-box">
+        <strong>Microsoft Copilot：</strong>OfficeアプリやWindowsなどに組み込まれ、ユーザーの文書作成やデータ分析、業務全般をサポートするAIアシスタント。
+      </div>
+      
+      
+
+      <div class="contrarian">
+        <div class="block-title">⚡ 逆張り・リスク・実務上の注意点</div>
+        <p>コスト削減や効率化の数値ばかりに目を奪われがちですが、AIが生成する情報のハルシネーション（誤情報）や、意図しないデータ閲覧権限の付与といったリスクを見落とすと、かえってトラブル対応のコストが増大する懸念があります。</p>
+      </div>
+
+      <textarea hidden id="ai-prompt-dd-2">以下のニュースについて深掘りして壁打ちしたいです。
+
+【タイトル】Microsoft Copilot：チャットと自律型AIエージェントの統合と業務効率化の最前線
+【カテゴリ】Microsoft AI・クラウド
+【前提・あらすじ】生成AIの導入は単なるチャットボットによる質問応答のフェーズから、自律的に業務を遂行する「AIエージェント」の活用フェーズへと急速にシフトしています。Microsoftは、日々の業務アプリケーションに深く統合されたCopilotの新機能群を発表し、他社競合AIと比較して大幅なコスト削減と高い生産性向上を打ち出しています。企業のシステム担当者や提案営業にとって、これらの新機能をどう実務に落とし込むかが重要な関心事となっています。
+【構造・要点】今回のアップデートでは、通常のチャット機能に加えて、複雑な一連のタスクをバックグラウンドで自律処理するAIエージェント機能が強力に統合されています。M365エコシステムやAzure基盤と密連携することで、企業の持つ内部データや業務プロセスに安全にアクセスし、高度な自動化を実現します。運用コストの大幅な圧縮を謳う一方で、実務での正確なプロンプト設計や適切な権限管理が導入成功の鍵となります。
+【注意点・逆張り視点】コスト削減や効率化の数値ばかりに目を奪われがちですが、AIが生成する情報のハルシネーション（誤情報）や、意図しないデータ閲覧権限の付与といったリスクを見落とすと、かえってトラブル対応のコストが増大する懸念があります。
+【元記事URL】https://news.google.com/rss/articles/CBMiTEFVX3lxTE5MdXRnVDhoNm9yTWZ4X0FUMEh4UDN2XzJyYVRaN00yWjU4M1doWTdoRFU0anV0WlFMbGZ6cFVXakhBOWYxMllwMlJSUDM?oc=5
+
+上記を踏まえて、以下の観点でさらに踏み込んで解説してください。
+1. エンタープライズ環境（Microsoft 365 / Azure / Intune / Entra ID等）の実務・設計への具体的な影響
+2. 顧客提案や導入プロジェクトで押さえておくべき落とし穴・前提条件
+3. 次に私が深掘り・確認すべき論点（3つ）</textarea>
+
+      <div class="card-footer">
+        <a href="https://news.google.com/rss/articles/CBMiTEFVX3lxTE5MdXRnVDhoNm9yTWZ4X0FUMEh4UDN2XzJyYVRaN00yWjU4M1doWTdoRFU0anV0WlFMbGZ6cFVXakhBOWYxMllwMlJSUDM?oc=5" target="_blank" rel="noopener">元記事を読む ↗</a>
+        <div class="footer-actions">
           <button class="ai-btn" onclick="openDeepDive('ai-prompt-dd-2')">🤖 AIで深掘り</button>
-          <button class="memo-btn" data-title="Microsoft Copilotの最新進化：チャットと自律型AIエージェントの統合と「Copilot Code」プレビュー" data-url="https://techcommunity.microsoft.com/t5/intune-customer-success/a-guide-to-governing-local-ai-agents-with-intune/ba-p/4573284" onclick="toggleMemo(this)">🔖 メモに追加</button>
+          <button class="memo-btn" data-title="Microsoft Copilot：チャットと自律型AIエージェントの統合と業務効率化の最前線" data-url="https://news.google.com/rss/articles/CBMiTEFVX3lxTE5MdXRnVDhoNm9yTWZ4X0FUMEh4UDN2XzJyYVRaN00yWjU4M1doWTdoRFU0anV0WlFMbGZ6cFVXakhBOWYxMllwMlJSUDM?oc=5" onclick="toggleMemo(this)">🔖 メモに追加</button>
         </div>
       </div>
     </article>
@@ -555,28 +555,28 @@
       <article class="radar-card">
         <div>
           <div class="card-meta">
-            <span class="badge badge-ms">Microsoft 小ネタ</span>
+            <span class="badge badge-ms">MS小ネタ</span>
           </div>
-          <h3 class="radar-title">Exchange Onlineの「Reject Direct Send」がいよいよ一般提供（GA）開始</h3>
-          <p class="radar-body">Exchange Onlineにおいて、認証なしでメールを直接送信する「ダイレクトセンド」を拒否する機能が一般提供開始された。なりすましメール対策やセキュリティ強化の一環として、古い複合機や社内アプリからの送信設定の見直しが急務となっている。</p>
-          <div class="radar-why"><strong>なぜ今話題？：</strong>セキュリティインシデント対策としてメール認証の厳格化が世界的に進んでおり、管理者にとって早急な影響確認が必要な変更であるため。</div>
+          <h3 class="radar-title">マイクロソフト12月月例更新：過去最多級の1300件超の脆弱性を修正</h3>
+          <p class="radar-body">12月の月例セキュリティ更新プログラムが配信開始され、CVEベースで1329件という過去最多級の脆弱性が修正されました。Exchange ServerやAzureなどにおいてすでに悪用が確認されている深刻な案件も含まれており、管理者の迅速なパッチ適用が急務となっています。</p>
+          <div class="radar-why"><strong>なぜ今話題？：</strong>悪用が確認された脆弱性が含まれており、インフラ管理者にとって今月最も優先度の高いセキュリティ対応事項だからです。</div>
         </div>
 
         <textarea hidden id="ai-prompt-qr-1">以下のトピックについて、もう少し詳しく教えてください。
 
-【タイトル】Exchange Onlineの「Reject Direct Send」がいよいよ一般提供（GA）開始
-【カテゴリ】Microsoft 小ネタ
-【概要】Exchange Onlineにおいて、認証なしでメールを直接送信する「ダイレクトセンド」を拒否する機能が一般提供開始された。なりすましメール対策やセキュリティ強化の一環として、古い複合機や社内アプリからの送信設定の見直しが急務となっている。
-【なぜ今話題か】セキュリティインシデント対策としてメール認証の厳格化が世界的に進んでおり、管理者にとって早急な影響確認が必要な変更であるため。
-【元記事URL】https://techcommunity.microsoft.com/t5/exchange-team-blog/reject-direct-send-now-generally-available-in-exchange-online/ba-p/4573787
+【タイトル】マイクロソフト12月月例更新：過去最多級の1300件超の脆弱性を修正
+【カテゴリ】MS小ネタ
+【概要】12月の月例セキュリティ更新プログラムが配信開始され、CVEベースで1329件という過去最多級の脆弱性が修正されました。Exchange ServerやAzureなどにおいてすでに悪用が確認されている深刻な案件も含まれており、管理者の迅速なパッチ適用が急務となっています。
+【なぜ今話題か】悪用が確認された脆弱性が含まれており、インフラ管理者にとって今月最も優先度の高いセキュリティ対応事項だからです。
+【元記事URL】https://news.google.com/rss/articles/CBMidEFVX3lxTE50ci1HMlhsRGtYUkJoRjF0WGdDS19DQlJKSlczZTNRT2FyZUpCeWFVTnRfenRyZVhXNVRkSWw0aGUtVTlEYUZqZkRERnJjbGZsRUoyMXM4SjMzcmtqRHdRQWZkNHppVkFpYUNjcTJwUWRzOERu?oc=5
 
 前提知識がなくてもわかるように背景を整理したうえで、今後注目すべきポイントを3点挙げてください。</textarea>
 
         <div class="card-footer">
-          <a href="https://techcommunity.microsoft.com/t5/exchange-team-blog/reject-direct-send-now-generally-available-in-exchange-online/ba-p/4573787" target="_blank" rel="noopener">元記事 ↗</a>
+          <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE50ci1HMlhsRGtYUkJoRjF0WGdDS19DQlJKSlczZTNRT2FyZUpCeWFVTnRfenRyZVhXNVRkSWw0aGUtVTlEYUZqZkRERnJjbGZsRUoyMXM4SjMzcmtqRHdRQWZkNHppVkFpYUNjcTJwUWRzOERu?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
           <div class="footer-actions">
             <button class="ai-btn" onclick="openDeepDive('ai-prompt-qr-1')">🤖 深掘り</button>
-            <button class="memo-btn" data-title="Exchange Onlineの「Reject Direct Send」がいよいよ一般提供（GA）開始" data-url="https://techcommunity.microsoft.com/t5/exchange-team-blog/reject-direct-send-now-generally-available-in-exchange-online/ba-p/4573787" onclick="toggleMemo(this)">🔖 メモ</button>
+            <button class="memo-btn" data-title="マイクロソフト12月月例更新：過去最多級の1300件超の脆弱性を修正" data-url="https://news.google.com/rss/articles/CBMidEFVX3lxTE50ci1HMlhsRGtYUkJoRjF0WGdDS19DQlJKSlczZTNRT2FyZUpCeWFVTnRfenRyZVhXNVRkSWw0aGUtVTlEYUZqZkRERnJjbGZsRUoyMXM4SjMzcmtqRHdRQWZkNHppVkFpYUNjcTJwUWRzOERu?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
           </div>
         </div>
       </article>
@@ -584,28 +584,28 @@
       <article class="radar-card">
         <div>
           <div class="card-meta">
-            <span class="badge badge-ms">Microsoft 小ネタ</span>
+            <span class="badge badge-ms">MS小ネタ</span>
           </div>
-          <h3 class="radar-title">デバイスコードフィッシング攻撃が拡大、305組織に到達</h3>
-          <p class="radar-body">Microsoft 365環境を狙ったデバイスコード認証を悪用したフィッシングキャンペーンが確認され、すでに305組織に被害や攻撃の到達が確認されている。正規のログイン画面に類似させた巧妙な手口であり、条件付きアクセスの見直しが求められている。</p>
-          <div class="radar-why"><strong>なぜ今話題？：</strong>巧妙な認証バイパス手法を用いた攻撃が組織的に急増しており、テナントのセキュリティ設定を今すぐ点検する必要があるため。</div>
+          <h3 class="radar-title">Excelに11種類の新関数が追加、1つのセルで複数の情報を扱えるように</h3>
+          <p class="radar-body">Excelの最新アップデートにより、1つのセル内で複数のデータを効率的に処理・参照できる11種類の新関数が導入されました。複雑な表計算やデータ集計のスマート化が図られ、日々の事務作業やデータ分析の効率が大幅に向上します。</p>
+          <div class="radar-why"><strong>なぜ今話題？：</strong>日常的にExcelを利用するすべてのビジネスパーソンの業務スピードや設計手法に直接影響を与える機能追加だからです。</div>
         </div>
 
         <textarea hidden id="ai-prompt-qr-2">以下のトピックについて、もう少し詳しく教えてください。
 
-【タイトル】デバイスコードフィッシング攻撃が拡大、305組織に到達
-【カテゴリ】Microsoft 小ネタ
-【概要】Microsoft 365環境を狙ったデバイスコード認証を悪用したフィッシングキャンペーンが確認され、すでに305組織に被害や攻撃の到達が確認されている。正規のログイン画面に類似させた巧妙な手口であり、条件付きアクセスの見直しが求められている。
-【なぜ今話題か】巧妙な認証バイパス手法を用いた攻撃が組織的に急増しており、テナントのセキュリティ設定を今すぐ点検する必要があるため。
-【元記事URL】https://news.google.com/rss/articles/CBMipwFBVV95cUxQUWFlbjZBSlU0WS0zckJrYjViTnUyRnRDSE45ckpWbzk2ZkY5cUxoN3NOcGFsRGRQbXFZaUNSUTFadVBkUThvTW1KNEo1VkFEcWxFUm9sbV9ZTkVQSkczdWZ3VGZITnBsZlhjZmNwazJJS2E5ZmU2aFlYbDFRUUFXLVdoaXgxZHNvdzMwV3ZlbGVwRU1WVWZkSWZzbzZwTzgxWXhJNVBwaw?oc=5
+【タイトル】Excelに11種類の新関数が追加、1つのセルで複数の情報を扱えるように
+【カテゴリ】MS小ネタ
+【概要】Excelの最新アップデートにより、1つのセル内で複数のデータを効率的に処理・参照できる11種類の新関数が導入されました。複雑な表計算やデータ集計のスマート化が図られ、日々の事務作業やデータ分析の効率が大幅に向上します。
+【なぜ今話題か】日常的にExcelを利用するすべてのビジネスパーソンの業務スピードや設計手法に直接影響を与える機能追加だからです。
+【元記事URL】https://news.google.com/rss/articles/CBMiaEFVX3lxTE96WTV2YUNWTTBHaFZDNUkzT01JdnpLSlVDOEE2WVZsbzRwd1Baai16X1poZE01dm1sclFFNGdpMnNIYkxNR1NGTzJOTFRuTk5hTF90VkNkUEpRSVNaN2ktczExTUpROTNa?oc=5
 
 前提知識がなくてもわかるように背景を整理したうえで、今後注目すべきポイントを3点挙げてください。</textarea>
 
         <div class="card-footer">
-          <a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxQUWFlbjZBSlU0WS0zckJrYjViTnUyRnRDSE45ckpWbzk2ZkY5cUxoN3NOcGFsRGRQbXFZaUNSUTFadVBkUThvTW1KNEo1VkFEcWxFUm9sbV9ZTkVQSkczdWZ3VGZITnBsZlhjZmNwazJJS2E5ZmU2aFlYbDFRUUFXLVdoaXgxZHNvdzMwV3ZlbGVwRU1WVWZkSWZzbzZwTzgxWXhJNVBwaw?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
+          <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE96WTV2YUNWTTBHaFZDNUkzT01JdnpLSlVDOEE2WVZsbzRwd1Baai16X1poZE01dm1sclFFNGdpMnNIYkxNR1NGTzJOTFRuTk5hTF90VkNkUEpRSVNaN2ktczExTUpROTNa?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
           <div class="footer-actions">
             <button class="ai-btn" onclick="openDeepDive('ai-prompt-qr-2')">🤖 深掘り</button>
-            <button class="memo-btn" data-title="デバイスコードフィッシング攻撃が拡大、305組織に到達" data-url="https://news.google.com/rss/articles/CBMipwFBVV95cUxQUWFlbjZBSlU0WS0zckJrYjViTnUyRnRDSE45ckpWbzk2ZkY5cUxoN3NOcGFsRGRQbXFZaUNSUTFadVBkUThvTW1KNEo1VkFEcWxFUm9sbV9ZTkVQSkczdWZ3VGZITnBsZlhjZmNwazJJS2E5ZmU2aFlYbDFRUUFXLVdoaXgxZHNvdzMwV3ZlbGVwRU1WVWZkSWZzbzZwTzgxWXhJNVBwaw?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
+            <button class="memo-btn" data-title="Excelに11種類の新関数が追加、1つのセルで複数の情報を扱えるように" data-url="https://news.google.com/rss/articles/CBMiaEFVX3lxTE96WTV2YUNWTTBHaFZDNUkzT01JdnpLSlVDOEE2WVZsbzRwd1Baai16X1poZE01dm1sclFFNGdpMnNIYkxNR1NGTzJOTFRuTk5hTF90VkNkUEpRSVNaN2ktczExTUpROTNa?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
           </div>
         </div>
       </article>
@@ -615,8 +615,8 @@
 
     <div class="section-label">Cross Analysis — 編集長コラム</div>
     <section class="column-card">
-      <h2 class="article-title">クラウド管理の高度化とAI自律化がもたらすインフラ運用のパラダイムシフト</h2>
-      <p style="margin:0;">本日はIntuneによるサーバー管理やExchangeのセキュリティ強化といった堅実な基盤運用のニュースと、CopilotによるAIエージェント・コード生成の最前線が同時に動いている。管理者はインフラの安全性を担保するセキュリティ設定に追われる一方で、AIを活用した自動化の波を実務にどう取り込むかという二面的な対応を迫られている。これらをつなぐ共通の軸は「手動運用の排除とクラウド・AIによる一元化」であり、単なる機能アップデートの枠を超えた運用のあり方全体の変革期が来ていると言える。</p>
+      <h2 class="article-title">「AIの自律化」と「インフラ管理の肥大化」にどう向き合うか</h2>
+      <p style="margin:0;">本日は、ローカルAIエージェントのガバナンス管理やCopilotの進化といったAI活用のトピックと、過去最多級となった1300件超の脆弱性修正という厳格なインフラ管理のニュースが同時に報じられています。組織へのAI導入が進むほど、エンドポイントやクラウド基盤のセキュリティ担保、アクセス権の統制といった管理者の負担は比例して増加します。新しいAIの利便性を享受するためには、Intuneなどのツールを活用した堅牢な基盤統制と、リスクを見据えた段階的なアプローチの両立がこれまで以上に求められています。</p>
     </section>
   </main>
 
@@ -689,7 +689,7 @@
     }
 
     function copyMemos() {
-      const lines = ["**📌 気になったトピック (2026/12/09 (Wed))**"];
+      const lines = ["**📌 気になったトピック (2026/12/10 (Thu))**"];
       for (const [title, url] of savedMemos.entries()) {
         lines.push(`- ${title}\n  ${url}`);
       }
