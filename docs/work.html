@@ -347,7 +347,7 @@
     <div class="header-inner">
       <div class="brand">
         <span class="brand-title">DAILY SIGNAL — MS WORK EDITION</span>
-        <span class="brand-sub">2026/12/10 (Thu) 発行</span>
+        <span class="brand-sub">2026/12/11 (Fri) 発行</span>
       </div>
       <div class="nav-group">
         <a class="tab-link active" href="./work.html">💼 MS仕事用</a>
@@ -366,23 +366,23 @@
       <div class="card-meta">
         <span class="badge badge-ms">Microsoft 基盤・セキュリティ</span>
         
-        <span class="tag">#Intune</span>
+        <span class="tag">#Exchange Online</span>
         
-        <span class="tag">#AIエージェント</span>
+        <span class="tag">#セキュリティ更新</span>
         
-        <span class="tag">#エンドポイント管理</span>
+        <span class="tag">#脆弱性</span>
         
       </div>
-      <h2 class="article-title">Microsoft IntuneによるローカルAIエージェントのガバナンス管理とセキュリティ対策</h2>
+      <h2 class="article-title">マイクロソフト12月月例更新：過去最多級の1,329件を公開、ExchangeとAzureで悪用確認</h2>
 
       <div class="block">
         <div class="block-title">📖 これまでのあらすじ・前提</div>
-        <p>従業員が日常業務でローカルAIエージェントを利用し、社内リポジトリへのアクセスやファイル分析、外部サービスとの連携を行う機会が急増しています。しかし、管理されていないAIツールの利用はシャドーITの温床となり、機密情報の流出や不正アクセスのリスクを飛躍的に高めています。IT部門としては、利便性を損なわずに組織全体のセキュリティ統制を効かせる新しいアプローチが急務となっています。</p>
+        <p>マイクロソフトは12月のセキュリティ更新プログラムを公開し、全製品合計で1,329件という過去最多級の脆弱性を修正した。その中で、Exchange ServerとAzureの領域において実際に悪用が確認されているゼロデイ脆弱性が含まれており、緊密な対応が求められている。インフラ管理者にとっては、年末の繁忙期における迅速なパッチ適用の有無が組織の安全性を左右する局面となっている。</p>
       </div>
 
       <div class="block">
         <div class="block-title">🔍 何が起きたか・構造の解説</div>
-        <p>Microsoft Intuneを活用することで、マネージドデバイス上で稼働するローカルAIエージェントの挙動を可視化し、適切なポリシー適用とガバナンスを実現する仕組みが整いつつあります。AIが扱うデータ範囲の制限や、外部通信の監視、エンドポイントレベルでの権限管理を統合的に行うことが可能です。これにより、組織はセキュリティを担保しながら、社員によるAI活用のすそ野を安全に広げることができます。</p>
+        <p>今回のパッチ群では、特にメール基盤やクラウド管理基盤の根幹を揺るがす深刻度の高いCVEが複数修正された。悪用が確認された項目については、攻撃者がすでにネットワーク内部への足がかりとして利用する手法が確立されている可能性が高いため、通常の脆弱性以上に警戒が必要である。また、Exchangeのオンプレミス環境およびハイブリッド環境の両方で修正プログラムの適用順序や前提条件の確認が不可欠となっている。</p>
       </div>
 
       <div class="block">
@@ -391,17 +391,17 @@
           
           <div class="flow-step">
             <span class="flow-num">STEP 1</span>
-            従業員の端末でローカルAIエージェントの利用が一般化し、管理リスクが顕在化する
+            過去最多となる1,329件の脆弱性およびExchange・Azureでの悪用事実が公表される
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 2</span>
-            IT部門がIntuneを用いてAIエージェントの動作ポリシーやアクセス権限を強制適用する
+            組織のIT管理者が緊急のパッチ適用スケジュール策定と影響範囲の評価に追われる
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 3</span>
-            セキュリティとガバナンスが確保された状態で、安全かつ効率的なAI活用基盤が定着する
+            未適用のまま放置されたサーバーが標的型攻撃や認証バイパスのリスクに晒される
           </div>
           
         </div>
@@ -410,35 +410,35 @@
       
       <div class="glossary">
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-1-1')">📘 ローカルAIエージェント</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-1-1')">📘 CVE</button>
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-1-2')">📘 Intune</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-1-2')">📘 ゼロデイ脆弱性</button>
         
       </div>
       
       <div id="g-1-1" class="glossary-box">
-        <strong>ローカルAIエージェント：</strong>ユーザーの端末上でローカルに動作し、データの分析やタスクの自動化を行う自律型AIプログラムのこと。
+        <strong>CVE：</strong>Common Vulnerabilities and Exposuresの略。個別システムに見つかった脆弱性を識別するために割り当てられる共通のID。
       </div>
       
       <div id="g-1-2" class="glossary-box">
-        <strong>Intune：</strong>クラウドベースでPCやモバイル端末、各種アプリを一元管理・制御するためのMicrosoftのMDM/MAMサービス。
+        <strong>ゼロデイ脆弱性：</strong>ベンダーから修正パッチが提供される前に、または公表直後に悪用される脆弱性のこと。対策が間に合いにくいため危険度が高い。
       </div>
       
       
 
       <div class="contrarian">
         <div class="block-title">⚡ 逆張り・リスク・実務上の注意点</div>
-        <p>AIの過度な制限は社員の業務効率低下や「シャドーAI」の利用を招くリスクがあります。セキュリティポリシーの厳格化だけでなく、業務特性に応じた例外措置や利用ガイドラインの並行整備が実務上不可欠です。</p>
+        <p>パッチの適用数が多いほど、検証不足によるシステムの予期せぬ不具合（ブルースクリーンやサービス停止）のリスクも高まる。単に急いで適用するだけでなく、自社の構成に影響する脆弱性を正しくトリアージする冷静な判断が求められる。</p>
       </div>
 
       <textarea hidden id="ai-prompt-dd-1">以下のニュースについて深掘りして壁打ちしたいです。
 
-【タイトル】Microsoft IntuneによるローカルAIエージェントのガバナンス管理とセキュリティ対策
+【タイトル】マイクロソフト12月月例更新：過去最多級の1,329件を公開、ExchangeとAzureで悪用確認
 【カテゴリ】Microsoft 基盤・セキュリティ
-【前提・あらすじ】従業員が日常業務でローカルAIエージェントを利用し、社内リポジトリへのアクセスやファイル分析、外部サービスとの連携を行う機会が急増しています。しかし、管理されていないAIツールの利用はシャドーITの温床となり、機密情報の流出や不正アクセスのリスクを飛躍的に高めています。IT部門としては、利便性を損なわずに組織全体のセキュリティ統制を効かせる新しいアプローチが急務となっています。
-【構造・要点】Microsoft Intuneを活用することで、マネージドデバイス上で稼働するローカルAIエージェントの挙動を可視化し、適切なポリシー適用とガバナンスを実現する仕組みが整いつつあります。AIが扱うデータ範囲の制限や、外部通信の監視、エンドポイントレベルでの権限管理を統合的に行うことが可能です。これにより、組織はセキュリティを担保しながら、社員によるAI活用のすそ野を安全に広げることができます。
-【注意点・逆張り視点】AIの過度な制限は社員の業務効率低下や「シャドーAI」の利用を招くリスクがあります。セキュリティポリシーの厳格化だけでなく、業務特性に応じた例外措置や利用ガイドラインの並行整備が実務上不可欠です。
-【元記事URL】https://techcommunity.microsoft.com/t5/intune-customer-success/a-guide-to-governing-local-ai-agents-with-intune/ba-p/4573284
+【前提・あらすじ】マイクロソフトは12月のセキュリティ更新プログラムを公開し、全製品合計で1,329件という過去最多級の脆弱性を修正した。その中で、Exchange ServerとAzureの領域において実際に悪用が確認されているゼロデイ脆弱性が含まれており、緊密な対応が求められている。インフラ管理者にとっては、年末の繁忙期における迅速なパッチ適用の有無が組織の安全性を左右する局面となっている。
+【構造・要点】今回のパッチ群では、特にメール基盤やクラウド管理基盤の根幹を揺るがす深刻度の高いCVEが複数修正された。悪用が確認された項目については、攻撃者がすでにネットワーク内部への足がかりとして利用する手法が確立されている可能性が高いため、通常の脆弱性以上に警戒が必要である。また、Exchangeのオンプレミス環境およびハイブリッド環境の両方で修正プログラムの適用順序や前提条件の確認が不可欠となっている。
+【注意点・逆張り視点】パッチの適用数が多いほど、検証不足によるシステムの予期せぬ不具合（ブルースクリーンやサービス停止）のリスクも高まる。単に急いで適用するだけでなく、自社の構成に影響する脆弱性を正しくトリアージする冷静な判断が求められる。
+【元記事URL】https://news.google.com/rss/articles/CBMidEFVX3lxTE50ci1HMlhsRGtYUkJoRjF0WGdDS19DQlJKSlczZTNRT2FyZUpCeWFVTnRfenRyZVhXNVRkSWw0aGUtVTlEYUZqZkRERnJjbGZsRUoyMXM4SjMzcmtqRHdRQWZkNHppVkFpYUNjcTJwUWRzOERu?oc=5
 
 上記を踏まえて、以下の観点でさらに踏み込んで解説してください。
 1. エンタープライズ環境（Microsoft 365 / Azure / Intune / Entra ID等）の実務・設計への具体的な影響
@@ -446,10 +446,10 @@
 3. 次に私が深掘り・確認すべき論点（3つ）</textarea>
 
       <div class="card-footer">
-        <a href="https://techcommunity.microsoft.com/t5/intune-customer-success/a-guide-to-governing-local-ai-agents-with-intune/ba-p/4573284" target="_blank" rel="noopener">元記事を読む ↗</a>
+        <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE50ci1HMlhsRGtYUkJoRjF0WGdDS19DQlJKSlczZTNRT2FyZUpCeWFVTnRfenRyZVhXNVRkSWw0aGUtVTlEYUZqZkRERnJjbGZsRUoyMXM4SjMzcmtqRHdRQWZkNHppVkFpYUNjcTJwUWRzOERu?oc=5" target="_blank" rel="noopener">元記事を読む ↗</a>
         <div class="footer-actions">
           <button class="ai-btn" onclick="openDeepDive('ai-prompt-dd-1')">🤖 AIで深掘り</button>
-          <button class="memo-btn" data-title="Microsoft IntuneによるローカルAIエージェントのガバナンス管理とセキュリティ対策" data-url="https://techcommunity.microsoft.com/t5/intune-customer-success/a-guide-to-governing-local-ai-agents-with-intune/ba-p/4573284" onclick="toggleMemo(this)">🔖 メモに追加</button>
+          <button class="memo-btn" data-title="マイクロソフト12月月例更新：過去最多級の1,329件を公開、ExchangeとAzureで悪用確認" data-url="https://news.google.com/rss/articles/CBMidEFVX3lxTE50ci1HMlhsRGtYUkJoRjF0WGdDS19DQlJKSlczZTNRT2FyZUpCeWFVTnRfenRyZVhXNVRkSWw0aGUtVTlEYUZqZkRERnJjbGZsRUoyMXM4SjMzcmtqRHdRQWZkNHppVkFpYUNjcTJwUWRzOERu?oc=5" onclick="toggleMemo(this)">🔖 メモに追加</button>
         </div>
       </div>
     </article>
@@ -457,25 +457,25 @@
     
     <article class="card">
       <div class="card-meta">
-        <span class="badge badge-ms">Microsoft AI・クラウド</span>
+        <span class="badge badge-ms">Microsoft AI・クラウド・モダンワーク</span>
         
-        <span class="tag">#Copilot</span>
+        <span class="tag">#Excel</span>
         
-        <span class="tag">#自律型AI</span>
+        <span class="tag">#AI</span>
         
-        <span class="tag">#コスト削減</span>
+        <span class="tag">#データクレンジング</span>
         
       </div>
-      <h2 class="article-title">Microsoft Copilot：チャットと自律型AIエージェントの統合と業務効率化の最前線</h2>
+      <h2 class="article-title">Excel向けデータクレンジングAIが全ユーザーに提供開始：業務効率化の裏にある実務上の注意点</h2>
 
       <div class="block">
         <div class="block-title">📖 これまでのあらすじ・前提</div>
-        <p>生成AIの導入は単なるチャットボットによる質問応答のフェーズから、自律的に業務を遂行する「AIエージェント」の活用フェーズへと急速にシフトしています。Microsoftは、日々の業務アプリケーションに深く統合されたCopilotの新機能群を発表し、他社競合AIと比較して大幅なコスト削減と高い生産性向上を打ち出しています。企業のシステム担当者や提案営業にとって、これらの新機能をどう実務に落とし込むかが重要な関心事となっています。</p>
+        <p>マイクロソフトは、Excelにおけるデータ整理やクレンジング作業を自動化する生成AI機能の全ユーザー向け提供を開始した。これまで手作業で行っていた煩雑なデータの整形やエラー検出をAIが代行するため、現場の業務効率化ツールとして大きな期待を集めている。一方で、AI特有のハルシネーションや誤認識のリスクに対する懸念も根強く残っている。</p>
       </div>
 
       <div class="block">
         <div class="block-title">🔍 何が起きたか・構造の解説</div>
-        <p>今回のアップデートでは、通常のチャット機能に加えて、複雑な一連のタスクをバックグラウンドで自律処理するAIエージェント機能が強力に統合されています。M365エコシステムやAzure基盤と密連携することで、企業の持つ内部データや業務プロセスに安全にアクセスし、高度な自動化を実現します。運用コストの大幅な圧縮を謳う一方で、実務での正確なプロンプト設計や適切な権限管理が導入成功の鍵となります。</p>
+        <p>この機能は、表計算ソフト内のテキストや数値の揺らぎを自動的に検出し、一括で修正・整形することを目的としている。ユーザーは自然言語の指示ベースでデータのクリーンアップを行えるため、マクロや高度な関数を知らない層でも活用しやすい。しかし、日付フォーマットの自動変換や数値の解釈においては依然として人間の目による最終確認が不可欠であり、過信によるデータ破損を防ぐためのルール作りが必要となる。</p>
       </div>
 
       <div class="block">
@@ -484,17 +484,17 @@
           
           <div class="flow-step">
             <span class="flow-num">STEP 1</span>
-            チャット機能主体の利用から、自律的に複数タスクをこなすAIエージェントへの移行が進む
+            ExcelにデータクレンジングAIが実装され、誰でも手軽に表の整形が可能になる
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 2</span>
-            MicrosoftがCopilotの統合新機能を提供し、競合比でのコスト優位性と高い業務適合性をアピールする
+            現場のデータ処理スピードが飛躍的に向上する一方で、自動処理による誤りが発生する
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 3</span>
-            企業は既存の業務プロセスをAI前提に再設計し、大幅な効率化とコスト最適化を達成する
+            AIの利便性を享受しつつも、重要データの前では必ず人間が日付や数値を再確認する運用が定着する
           </div>
           
         </div>
@@ -503,35 +503,35 @@
       
       <div class="glossary">
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-2-1')">📘 自律型AIエージェント</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-2-1')">📘 データクレンジング</button>
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-2-2')">📘 Microsoft Copilot</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-2-2')">📘 ハルシネーション</button>
         
       </div>
       
       <div id="g-2-1" class="glossary-box">
-        <strong>自律型AIエージェント：</strong>人間の細かい指示を逐一受けることなく、自らゴールを設定して複数のプロセスやツールを横断して実行するAIシステム。
+        <strong>データクレンジング：</strong>データに含まれる表記揺れ、重複、誤りなどを修正し、分析や集計に適したきれいな状態に整える作業のこと。
       </div>
       
       <div id="g-2-2" class="glossary-box">
-        <strong>Microsoft Copilot：</strong>OfficeアプリやWindowsなどに組み込まれ、ユーザーの文書作成やデータ分析、業務全般をサポートするAIアシスタント。
+        <strong>ハルシネーション：</strong>AIが事実とは異なる不正確な情報や、文脈にそぐわない出力を自信満々に入力・生成してしまう現象。
       </div>
       
       
 
       <div class="contrarian">
         <div class="block-title">⚡ 逆張り・リスク・実務上の注意点</div>
-        <p>コスト削減や効率化の数値ばかりに目を奪われがちですが、AIが生成する情報のハルシネーション（誤情報）や、意図しないデータ閲覧権限の付与といったリスクを見落とすと、かえってトラブル対応のコストが増大する懸念があります。</p>
+        <p>「全ユーザー向け提供開始」という言葉の響きだけで、ガバナンスを無視して重要財務データや機密情報に安易にAI適用を許可すると、予期せぬデータ破損やコンプライアンス上の重大なリスクを招くため、IT部門による利用ガイドラインの策定が急務である。</p>
       </div>
 
       <textarea hidden id="ai-prompt-dd-2">以下のニュースについて深掘りして壁打ちしたいです。
 
-【タイトル】Microsoft Copilot：チャットと自律型AIエージェントの統合と業務効率化の最前線
-【カテゴリ】Microsoft AI・クラウド
-【前提・あらすじ】生成AIの導入は単なるチャットボットによる質問応答のフェーズから、自律的に業務を遂行する「AIエージェント」の活用フェーズへと急速にシフトしています。Microsoftは、日々の業務アプリケーションに深く統合されたCopilotの新機能群を発表し、他社競合AIと比較して大幅なコスト削減と高い生産性向上を打ち出しています。企業のシステム担当者や提案営業にとって、これらの新機能をどう実務に落とし込むかが重要な関心事となっています。
-【構造・要点】今回のアップデートでは、通常のチャット機能に加えて、複雑な一連のタスクをバックグラウンドで自律処理するAIエージェント機能が強力に統合されています。M365エコシステムやAzure基盤と密連携することで、企業の持つ内部データや業務プロセスに安全にアクセスし、高度な自動化を実現します。運用コストの大幅な圧縮を謳う一方で、実務での正確なプロンプト設計や適切な権限管理が導入成功の鍵となります。
-【注意点・逆張り視点】コスト削減や効率化の数値ばかりに目を奪われがちですが、AIが生成する情報のハルシネーション（誤情報）や、意図しないデータ閲覧権限の付与といったリスクを見落とすと、かえってトラブル対応のコストが増大する懸念があります。
-【元記事URL】https://news.google.com/rss/articles/CBMiTEFVX3lxTE5MdXRnVDhoNm9yTWZ4X0FUMEh4UDN2XzJyYVRaN00yWjU4M1doWTdoRFU0anV0WlFMbGZ6cFVXakhBOWYxMllwMlJSUDM?oc=5
+【タイトル】Excel向けデータクレンジングAIが全ユーザーに提供開始：業務効率化の裏にある実務上の注意点
+【カテゴリ】Microsoft AI・クラウド・モダンワーク
+【前提・あらすじ】マイクロソフトは、Excelにおけるデータ整理やクレンジング作業を自動化する生成AI機能の全ユーザー向け提供を開始した。これまで手作業で行っていた煩雑なデータの整形やエラー検出をAIが代行するため、現場の業務効率化ツールとして大きな期待を集めている。一方で、AI特有のハルシネーションや誤認識のリスクに対する懸念も根強く残っている。
+【構造・要点】この機能は、表計算ソフト内のテキストや数値の揺らぎを自動的に検出し、一括で修正・整形することを目的としている。ユーザーは自然言語の指示ベースでデータのクリーンアップを行えるため、マクロや高度な関数を知らない層でも活用しやすい。しかし、日付フォーマットの自動変換や数値の解釈においては依然として人間の目による最終確認が不可欠であり、過信によるデータ破損を防ぐためのルール作りが必要となる。
+【注意点・逆張り視点】「全ユーザー向け提供開始」という言葉の響きだけで、ガバナンスを無視して重要財務データや機密情報に安易にAI適用を許可すると、予期せぬデータ破損やコンプライアンス上の重大なリスクを招くため、IT部門による利用ガイドラインの策定が急務である。
+【元記事URL】https://news.google.com/rss/articles/CBMidEFVX3lxTFBCNndjR0dhN19PUkFqMV9wQ3FHcFY5TmpsUWJwUHF4UDVSc1AxclVUR2VhZzVHNHdLdW5ocWtUbTloR2xZSnlYQTZJR19CUDlYV09uUEpkZGVrSzQxUG1lUmlIbGMwTWM5R004LUhiZUJzTkVQ?oc=5
 
 上記を踏まえて、以下の観点でさらに踏み込んで解説してください。
 1. エンタープライズ環境（Microsoft 365 / Azure / Intune / Entra ID等）の実務・設計への具体的な影響
@@ -539,10 +539,10 @@
 3. 次に私が深掘り・確認すべき論点（3つ）</textarea>
 
       <div class="card-footer">
-        <a href="https://news.google.com/rss/articles/CBMiTEFVX3lxTE5MdXRnVDhoNm9yTWZ4X0FUMEh4UDN2XzJyYVRaN00yWjU4M1doWTdoRFU0anV0WlFMbGZ6cFVXakhBOWYxMllwMlJSUDM?oc=5" target="_blank" rel="noopener">元記事を読む ↗</a>
+        <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTFBCNndjR0dhN19PUkFqMV9wQ3FHcFY5TmpsUWJwUHF4UDVSc1AxclVUR2VhZzVHNHdLdW5ocWtUbTloR2xZSnlYQTZJR19CUDlYV09uUEpkZGVrSzQxUG1lUmlIbGMwTWM5R004LUhiZUJzTkVQ?oc=5" target="_blank" rel="noopener">元記事を読む ↗</a>
         <div class="footer-actions">
           <button class="ai-btn" onclick="openDeepDive('ai-prompt-dd-2')">🤖 AIで深掘り</button>
-          <button class="memo-btn" data-title="Microsoft Copilot：チャットと自律型AIエージェントの統合と業務効率化の最前線" data-url="https://news.google.com/rss/articles/CBMiTEFVX3lxTE5MdXRnVDhoNm9yTWZ4X0FUMEh4UDN2XzJyYVRaN00yWjU4M1doWTdoRFU0anV0WlFMbGZ6cFVXakhBOWYxMllwMlJSUDM?oc=5" onclick="toggleMemo(this)">🔖 メモに追加</button>
+          <button class="memo-btn" data-title="Excel向けデータクレンジングAIが全ユーザーに提供開始：業務効率化の裏にある実務上の注意点" data-url="https://news.google.com/rss/articles/CBMidEFVX3lxTFBCNndjR0dhN19PUkFqMV9wQ3FHcFY5TmpsUWJwUHF4UDVSc1AxclVUR2VhZzVHNHdLdW5ocWtUbTloR2xZSnlYQTZJR19CUDlYV09uUEpkZGVrSzQxUG1lUmlIbGMwTWM5R004LUhiZUJzTkVQ?oc=5" onclick="toggleMemo(this)">🔖 メモに追加</button>
         </div>
       </div>
     </article>
@@ -557,26 +557,26 @@
           <div class="card-meta">
             <span class="badge badge-ms">MS小ネタ</span>
           </div>
-          <h3 class="radar-title">マイクロソフト12月月例更新：過去最多級の1300件超の脆弱性を修正</h3>
-          <p class="radar-body">12月の月例セキュリティ更新プログラムが配信開始され、CVEベースで1329件という過去最多級の脆弱性が修正されました。Exchange ServerやAzureなどにおいてすでに悪用が確認されている深刻な案件も含まれており、管理者の迅速なパッチ適用が急務となっています。</p>
-          <div class="radar-why"><strong>なぜ今話題？：</strong>悪用が確認された脆弱性が含まれており、インフラ管理者にとって今月最も優先度の高いセキュリティ対応事項だからです。</div>
+          <h3 class="radar-title">Windows 11の検索機能が刷新：Bingウェブ結果を抑えてUIをシンプルに改良</h3>
+          <p class="radar-body">Windows 11の標準検索UIがアップデートされ、Bingのウェブ検索結果の露出が控えめになった。これにより、OS内のローカルファイルやアプリを探す際の画面がすっきりと見やすくなった。過剰なオンライン広告や不要な情報の表示に悩まされていたユーザーにとって、日常の操作性が向上する実用的な変更となっている。</p>
+          <div class="radar-why"><strong>なぜ今話題？：</strong>PCのローカル検索スピードや操作の直感性を重視するビジネスパーソンにとって、日々の作業ストレスを直撃するUI改善であるため。</div>
         </div>
 
         <textarea hidden id="ai-prompt-qr-1">以下のトピックについて、もう少し詳しく教えてください。
 
-【タイトル】マイクロソフト12月月例更新：過去最多級の1300件超の脆弱性を修正
+【タイトル】Windows 11の検索機能が刷新：Bingウェブ結果を抑えてUIをシンプルに改良
 【カテゴリ】MS小ネタ
-【概要】12月の月例セキュリティ更新プログラムが配信開始され、CVEベースで1329件という過去最多級の脆弱性が修正されました。Exchange ServerやAzureなどにおいてすでに悪用が確認されている深刻な案件も含まれており、管理者の迅速なパッチ適用が急務となっています。
-【なぜ今話題か】悪用が確認された脆弱性が含まれており、インフラ管理者にとって今月最も優先度の高いセキュリティ対応事項だからです。
-【元記事URL】https://news.google.com/rss/articles/CBMidEFVX3lxTE50ci1HMlhsRGtYUkJoRjF0WGdDS19DQlJKSlczZTNRT2FyZUpCeWFVTnRfenRyZVhXNVRkSWw0aGUtVTlEYUZqZkRERnJjbGZsRUoyMXM4SjMzcmtqRHdRQWZkNHppVkFpYUNjcTJwUWRzOERu?oc=5
+【概要】Windows 11の標準検索UIがアップデートされ、Bingのウェブ検索結果の露出が控えめになった。これにより、OS内のローカルファイルやアプリを探す際の画面がすっきりと見やすくなった。過剰なオンライン広告や不要な情報の表示に悩まされていたユーザーにとって、日常の操作性が向上する実用的な変更となっている。
+【なぜ今話題か】PCのローカル検索スピードや操作の直感性を重視するビジネスパーソンにとって、日々の作業ストレスを直撃するUI改善であるため。
+【元記事URL】https://news.google.com/rss/articles/CBMiuAFBVV95cUxOalpCaU0tWTJwS05KNENWVGNNYnZlQUtnVFpqTFAtTlliZEZzaHB1Y2ltdzdVYVRpUnNHZjFDM1h2NkxKN284cUpWdFFzWnNySF8zMkMwdzFzSnpBOFBpbjlQU0hvSGVYNERkZ3N1Y053QnRaeGxKZXJTdjdqVnJTY3BJVFc1RzF6eUlqSlVaekpEV2U2ZmNpeWlYb3hDZkRENHR4S2pDeF8tYVBERmhhOGRza3hyUkVf?oc=5
 
 前提知識がなくてもわかるように背景を整理したうえで、今後注目すべきポイントを3点挙げてください。</textarea>
 
         <div class="card-footer">
-          <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE50ci1HMlhsRGtYUkJoRjF0WGdDS19DQlJKSlczZTNRT2FyZUpCeWFVTnRfenRyZVhXNVRkSWw0aGUtVTlEYUZqZkRERnJjbGZsRUoyMXM4SjMzcmtqRHdRQWZkNHppVkFpYUNjcTJwUWRzOERu?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
+          <a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxOalpCaU0tWTJwS05KNENWVGNNYnZlQUtnVFpqTFAtTlliZEZzaHB1Y2ltdzdVYVRpUnNHZjFDM1h2NkxKN284cUpWdFFzWnNySF8zMkMwdzFzSnpBOFBpbjlQU0hvSGVYNERkZ3N1Y053QnRaeGxKZXJTdjdqVnJTY3BJVFc1RzF6eUlqSlVaekpEV2U2ZmNpeWlYb3hDZkRENHR4S2pDeF8tYVBERmhhOGRza3hyUkVf?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
           <div class="footer-actions">
             <button class="ai-btn" onclick="openDeepDive('ai-prompt-qr-1')">🤖 深掘り</button>
-            <button class="memo-btn" data-title="マイクロソフト12月月例更新：過去最多級の1300件超の脆弱性を修正" data-url="https://news.google.com/rss/articles/CBMidEFVX3lxTE50ci1HMlhsRGtYUkJoRjF0WGdDS19DQlJKSlczZTNRT2FyZUpCeWFVTnRfenRyZVhXNVRkSWw0aGUtVTlEYUZqZkRERnJjbGZsRUoyMXM4SjMzcmtqRHdRQWZkNHppVkFpYUNjcTJwUWRzOERu?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
+            <button class="memo-btn" data-title="Windows 11の検索機能が刷新：Bingウェブ結果を抑えてUIをシンプルに改良" data-url="https://news.google.com/rss/articles/CBMiuAFBVV95cUxOalpCaU0tWTJwS05KNENWVGNNYnZlQUtnVFpqTFAtTlliZEZzaHB1Y2ltdzdVYVRpUnNHZjFDM1h2NkxKN284cUpWdFFzWnNySF8zMkMwdzFzSnpBOFBpbjlQU0hvSGVYNERkZ3N1Y053QnRaeGxKZXJTdjdqVnJTY3BJVFc1RzF6eUlqSlVaekpEV2U2ZmNpeWlYb3hDZkRENHR4S2pDeF8tYVBERmhhOGRza3hyUkVf?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
           </div>
         </div>
       </article>
@@ -586,26 +586,26 @@
           <div class="card-meta">
             <span class="badge badge-ms">MS小ネタ</span>
           </div>
-          <h3 class="radar-title">Excelに11種類の新関数が追加、1つのセルで複数の情報を扱えるように</h3>
-          <p class="radar-body">Excelの最新アップデートにより、1つのセル内で複数のデータを効率的に処理・参照できる11種類の新関数が導入されました。複雑な表計算やデータ集計のスマート化が図られ、日々の事務作業やデータ分析の効率が大幅に向上します。</p>
-          <div class="radar-why"><strong>なぜ今話題？：</strong>日常的にExcelを利用するすべてのビジネスパーソンの業務スピードや設計手法に直接影響を与える機能追加だからです。</div>
+          <h3 class="radar-title">電話で相談できるセキュリティ対策窓口が開設：無償アセスメントも提供開始</h3>
+          <p class="radar-body">日本マイクロソフトが、中小企業やIT担当者を対象にした電話によるセキュリティ相談窓口の開設と、無償のセキュリティアセスメントの提供を開始した。複雑化するサイバー攻撃に対し、専門的なリソースが不足しがちな組織に向けて実用的なサポートを提供する。自社のセキュリティ体制に不安を抱える現場にとって心強い選択肢となる。</p>
+          <div class="radar-why"><strong>なぜ今話題？：</strong>ランサムウェアなどの脅威が高度化・小規模組織への標的化を進める中、外部の専門サポートへの需要が急速に高まっているため。</div>
         </div>
 
         <textarea hidden id="ai-prompt-qr-2">以下のトピックについて、もう少し詳しく教えてください。
 
-【タイトル】Excelに11種類の新関数が追加、1つのセルで複数の情報を扱えるように
+【タイトル】電話で相談できるセキュリティ対策窓口が開設：無償アセスメントも提供開始
 【カテゴリ】MS小ネタ
-【概要】Excelの最新アップデートにより、1つのセル内で複数のデータを効率的に処理・参照できる11種類の新関数が導入されました。複雑な表計算やデータ集計のスマート化が図られ、日々の事務作業やデータ分析の効率が大幅に向上します。
-【なぜ今話題か】日常的にExcelを利用するすべてのビジネスパーソンの業務スピードや設計手法に直接影響を与える機能追加だからです。
-【元記事URL】https://news.google.com/rss/articles/CBMiaEFVX3lxTE96WTV2YUNWTTBHaFZDNUkzT01JdnpLSlVDOEE2WVZsbzRwd1Baai16X1poZE01dm1sclFFNGdpMnNIYkxNR1NGTzJOTFRuTk5hTF90VkNkUEpRSVNaN2ktczExTUpROTNa?oc=5
+【概要】日本マイクロソフトが、中小企業やIT担当者を対象にした電話によるセキュリティ相談窓口の開設と、無償のセキュリティアセスメントの提供を開始した。複雑化するサイバー攻撃に対し、専門的なリソースが不足しがちな組織に向けて実用的なサポートを提供する。自社のセキュリティ体制に不安を抱える現場にとって心強い選択肢となる。
+【なぜ今話題か】ランサムウェアなどの脅威が高度化・小規模組織への標的化を進める中、外部の専門サポートへの需要が急速に高まっているため。
+【元記事URL】https://news.google.com/rss/articles/CBMilAFBVV95cUxOU5rY2dvUzVvVm5sRi1GazBMMDF4VFhKSS1Hb0dVM0xPUW5JT1JCS0dVdWRzemt4ZGJLeHY2WkV0VUppLWV2SVZiY0lGR0pUSERHZ2lEbWs0WXd1RnQxam1iWlpBTkh4NHUtLWtXc19YTTRyRmRSNkVSMHo5S1ZXY1N5MzZQcXFJTXJscDUxZEtWNURr?oc=5
 
 前提知識がなくてもわかるように背景を整理したうえで、今後注目すべきポイントを3点挙げてください。</textarea>
 
         <div class="card-footer">
-          <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE96WTV2YUNWTTBHaFZDNUkzT01JdnpLSlVDOEE2WVZsbzRwd1Baai16X1poZE01dm1sclFFNGdpMnNIYkxNR1NGTzJOTFRuTk5hTF90VkNkUEpRSVNaN2ktczExTUpROTNa?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
+          <a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxOU5rY2dvUzVvVm5sRi1GazBMMDF4VFhKSS1Hb0dVM0xPUW5JT1JCS0dVdWRzemt4ZGJLeHY2WkV0VUppLWV2SVZiY0lGR0pUSERHZ2lEbWs0WXd1RnQxam1iWlpBTkh4NHUtLWtXc19YTTRyRmRSNkVSMHo5S1ZXY1N5MzZQcXFJTXJscDUxZEtWNURr?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
           <div class="footer-actions">
             <button class="ai-btn" onclick="openDeepDive('ai-prompt-qr-2')">🤖 深掘り</button>
-            <button class="memo-btn" data-title="Excelに11種類の新関数が追加、1つのセルで複数の情報を扱えるように" data-url="https://news.google.com/rss/articles/CBMiaEFVX3lxTE96WTV2YUNWTTBHaFZDNUkzT01JdnpLSlVDOEE2WVZsbzRwd1Baai16X1poZE01dm1sclFFNGdpMnNIYkxNR1NGTzJOTFRuTk5hTF90VkNkUEpRSVNaN2ktczExTUpROTNa?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
+            <button class="memo-btn" data-title="電話で相談できるセキュリティ対策窓口が開設：無償アセスメントも提供開始" data-url="https://news.google.com/rss/articles/CBMilAFBVV95cUxOU5rY2dvUzVvVm5sRi1GazBMMDF4VFhKSS1Hb0dVM0xPUW5JT1JCS0dVdWRzemt4ZGJLeHY2WkV0VUppLWV2SVZiY0lGR0pUSERHZ2lEbWs0WXd1RnQxam1iWlpBTkh4NHUtLWtXc19YTTRyRmRSNkVSMHo5S1ZXY1N5MzZQcXFJTXJscDUxZEtWNURr?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
           </div>
         </div>
       </article>
@@ -615,8 +615,8 @@
 
     <div class="section-label">Cross Analysis — 編集長コラム</div>
     <section class="column-card">
-      <h2 class="article-title">「AIの自律化」と「インフラ管理の肥大化」にどう向き合うか</h2>
-      <p style="margin:0;">本日は、ローカルAIエージェントのガバナンス管理やCopilotの進化といったAI活用のトピックと、過去最多級となった1300件超の脆弱性修正という厳格なインフラ管理のニュースが同時に報じられています。組織へのAI導入が進むほど、エンドポイントやクラウド基盤のセキュリティ担保、アクセス権の統制といった管理者の負担は比例して増加します。新しいAIの利便性を享受するためには、Intuneなどのツールを活用した堅牢な基盤統制と、リスクを見据えた段階的なアプローチの両立がこれまで以上に求められています。</p>
+      <h2 class="article-title">パッチ対応の嵐とAI実用化の狭間で：IT管理者が迎える年末の現実解</h2>
+      <p style="margin:0;">今週は、過去最多級となる1,329件もの脆弱性修正パッチの公開と、Excelなどの身近なツールへのAI機能実装という、セキュリティとモダンワークの双方向から大きな変化が訪れている。インフラ管理者にとっては、ゼロデイ脆弱性の脅威からシステムを守るための防衛的なパッチ適用の奔走と、現場からのAI活用ニーズへのガバナンス統制という、相反するミッションを同時にクリアしなければならない厳しい局面である。単に新しい技術やパッチに飛びつくのではなく、リスクアセスメントを徹底し、人間による確認プロセスを維持した堅実な運用設計こそが、今求められている最大のスキルと言える。</p>
     </section>
   </main>
 
@@ -689,7 +689,7 @@
     }
 
     function copyMemos() {
-      const lines = ["**📌 気になったトピック (2026/12/10 (Thu))**"];
+      const lines = ["**📌 気になったトピック (2026/12/11 (Fri))**"];
       for (const [title, url] of savedMemos.entries()) {
         lines.push(`- ${title}\n  ${url}`);
       }
