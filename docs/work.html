@@ -347,7 +347,7 @@
     <div class="header-inner">
       <div class="brand">
         <span class="brand-title">DAILY SIGNAL — MS WORK EDITION</span>
-        <span class="brand-sub">2026/12/11 (Fri) 発行</span>
+        <span class="brand-sub">2026/12/12 (Sat) 発行</span>
       </div>
       <div class="nav-group">
         <a class="tab-link active" href="./work.html">💼 MS仕事用</a>
@@ -364,25 +364,25 @@
     
     <article class="card">
       <div class="card-meta">
-        <span class="badge badge-ms">Microsoft 基盤・セキュリティ</span>
+        <span class="badge badge-ms">Microsoft基盤・セキュリティ・管理系</span>
         
-        <span class="tag">#Exchange Online</span>
+        <span class="tag">#Entra ID</span>
         
-        <span class="tag">#セキュリティ更新</span>
+        <span class="tag">#脆弱性対策</span>
         
-        <span class="tag">#脆弱性</span>
+        <span class="tag">#セキュリティ</span>
         
       </div>
-      <h2 class="article-title">マイクロソフト12月月例更新：過去最多級の1,329件を公開、ExchangeとAzureで悪用確認</h2>
+      <h2 class="article-title">Microsoft、攻撃で悪用されたEntra IDのRCE脆弱性を修正</h2>
 
       <div class="block">
         <div class="block-title">📖 これまでのあらすじ・前提</div>
-        <p>マイクロソフトは12月のセキュリティ更新プログラムを公開し、全製品合計で1,329件という過去最多級の脆弱性を修正した。その中で、Exchange ServerとAzureの領域において実際に悪用が確認されているゼロデイ脆弱性が含まれており、緊密な対応が求められている。インフラ管理者にとっては、年末の繁忙期における迅速なパッチ適用の有無が組織の安全性を左右する局面となっている。</p>
+        <p>Microsoft Entra IDはクラウドアイデンティティの中核であり、多くの企業が認証基盤として依存している。攻撃者はこのインフラストラクチャの隙を狙って組織全体への侵入を試みることが多い。近年の脅威動向において、クラウド認証基盤の脆弱性は最も警戒すべき領域の一つとなっている。</p>
       </div>
 
       <div class="block">
         <div class="block-title">🔍 何が起きたか・構造の解説</div>
-        <p>今回のパッチ群では、特にメール基盤やクラウド管理基盤の根幹を揺るがす深刻度の高いCVEが複数修正された。悪用が確認された項目については、攻撃者がすでにネットワーク内部への足がかりとして利用する手法が確立されている可能性が高いため、通常の脆弱性以上に警戒が必要である。また、Exchangeのオンプレミス環境およびハイブリッド環境の両方で修正プログラムの適用順序や前提条件の確認が不可欠となっている。</p>
+        <p>今回修正されたのはEntra IDにおけるリモートコード実行（RCE）の脆弱性であり、実際のサイバー攻撃ですでに悪用が確認されていた。攻撃者は細工したリクエストを用いてシステム上で任意のコードを実行し、テナント全体の乗っ取りや不正アクセスの足がかりを築こうとしたとみられる。管理者は速やかにMicrosoftが提供するセキュリティアドバイザリに基づき、必要な緩和策や更新の適用を確認する必要がある。</p>
       </div>
 
       <div class="block">
@@ -391,17 +391,17 @@
           
           <div class="flow-step">
             <span class="flow-num">STEP 1</span>
-            過去最多となる1,329件の脆弱性およびExchange・Azureでの悪用事実が公表される
+            Entra IDの脆弱性を突いた攻撃コードの悪用が確認される
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 2</span>
-            組織のIT管理者が緊急のパッチ適用スケジュール策定と影響範囲の評価に追われる
+            Microsoftが緊急でRCE脆弱性の修正パッチおよびセキュリティ対策を公開
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 3</span>
-            未適用のまま放置されたサーバーが標的型攻撃や認証バイパスのリスクに晒される
+            管理者は組織のテナントにおける影響範囲の確認と速やかな対策が求められる
           </div>
           
         </div>
@@ -410,35 +410,35 @@
       
       <div class="glossary">
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-1-1')">📘 CVE</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-1-1')">📘 Entra ID</button>
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-1-2')">📘 ゼロデイ脆弱性</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-1-2')">📘 RCE</button>
         
       </div>
       
       <div id="g-1-1" class="glossary-box">
-        <strong>CVE：</strong>Common Vulnerabilities and Exposuresの略。個別システムに見つかった脆弱性を識別するために割り当てられる共通のID。
+        <strong>Entra ID：</strong>旧称Azure AD。マイクロソフトが提供するクラウドベースのIDおよびアクセス管理サービス。
       </div>
       
       <div id="g-1-2" class="glossary-box">
-        <strong>ゼロデイ脆弱性：</strong>ベンダーから修正パッチが提供される前に、または公表直後に悪用される脆弱性のこと。対策が間に合いにくいため危険度が高い。
+        <strong>RCE：</strong>Remote Code Executionの略。攻撃者がネットワークを介して遠隔から任意のプログラムを実行できる重大な脆弱性。
       </div>
       
       
 
       <div class="contrarian">
         <div class="block-title">⚡ 逆張り・リスク・実務上の注意点</div>
-        <p>パッチの適用数が多いほど、検証不足によるシステムの予期せぬ不具合（ブルースクリーンやサービス停止）のリスクも高まる。単に急いで適用するだけでなく、自社の構成に影響する脆弱性を正しくトリアージする冷静な判断が求められる。</p>
+        <p>クラウド側の修正で直接的なパッチ適用作業が不要な場合もあるが、テナント内の権限設定やログ監視を怠ると、すでに侵入を許していた不正なセッションを見逃すリスクがある。単なる脆弱性対応に留まらず、条件付きアクセスや監査ログの再点検を行うべきである。</p>
       </div>
 
       <textarea hidden id="ai-prompt-dd-1">以下のニュースについて深掘りして壁打ちしたいです。
 
-【タイトル】マイクロソフト12月月例更新：過去最多級の1,329件を公開、ExchangeとAzureで悪用確認
-【カテゴリ】Microsoft 基盤・セキュリティ
-【前提・あらすじ】マイクロソフトは12月のセキュリティ更新プログラムを公開し、全製品合計で1,329件という過去最多級の脆弱性を修正した。その中で、Exchange ServerとAzureの領域において実際に悪用が確認されているゼロデイ脆弱性が含まれており、緊密な対応が求められている。インフラ管理者にとっては、年末の繁忙期における迅速なパッチ適用の有無が組織の安全性を左右する局面となっている。
-【構造・要点】今回のパッチ群では、特にメール基盤やクラウド管理基盤の根幹を揺るがす深刻度の高いCVEが複数修正された。悪用が確認された項目については、攻撃者がすでにネットワーク内部への足がかりとして利用する手法が確立されている可能性が高いため、通常の脆弱性以上に警戒が必要である。また、Exchangeのオンプレミス環境およびハイブリッド環境の両方で修正プログラムの適用順序や前提条件の確認が不可欠となっている。
-【注意点・逆張り視点】パッチの適用数が多いほど、検証不足によるシステムの予期せぬ不具合（ブルースクリーンやサービス停止）のリスクも高まる。単に急いで適用するだけでなく、自社の構成に影響する脆弱性を正しくトリアージする冷静な判断が求められる。
-【元記事URL】https://news.google.com/rss/articles/CBMidEFVX3lxTE50ci1HMlhsRGtYUkJoRjF0WGdDS19DQlJKSlczZTNRT2FyZUpCeWFVTnRfenRyZVhXNVRkSWw0aGUtVTlEYUZqZkRERnJjbGZsRUoyMXM4SjMzcmtqRHdRQWZkNHppVkFpYUNjcTJwUWRzOERu?oc=5
+【タイトル】Microsoft、攻撃で悪用されたEntra IDのRCE脆弱性を修正
+【カテゴリ】Microsoft基盤・セキュリティ・管理系
+【前提・あらすじ】Microsoft Entra IDはクラウドアイデンティティの中核であり、多くの企業が認証基盤として依存している。攻撃者はこのインフラストラクチャの隙を狙って組織全体への侵入を試みることが多い。近年の脅威動向において、クラウド認証基盤の脆弱性は最も警戒すべき領域の一つとなっている。
+【構造・要点】今回修正されたのはEntra IDにおけるリモートコード実行（RCE）の脆弱性であり、実際のサイバー攻撃ですでに悪用が確認されていた。攻撃者は細工したリクエストを用いてシステム上で任意のコードを実行し、テナント全体の乗っ取りや不正アクセスの足がかりを築こうとしたとみられる。管理者は速やかにMicrosoftが提供するセキュリティアドバイザリに基づき、必要な緩和策や更新の適用を確認する必要がある。
+【注意点・逆張り視点】クラウド側の修正で直接的なパッチ適用作業が不要な場合もあるが、テナント内の権限設定やログ監視を怠ると、すでに侵入を許していた不正なセッションを見逃すリスクがある。単なる脆弱性対応に留まらず、条件付きアクセスや監査ログの再点検を行うべきである。
+【元記事URL】https://news.google.com/rss/articles/CBMisgFBVV95cUxQVW9Ka3kxT0QwbmFCb0k5MG5LNUFzNXF3T3FjV194T0VpWFMwMnhJbUFOZ1lHQVhpa3Jvdy1XdjlLMWZMWXgyODFGVmF2VlpzbnFUU29qT2hsdW5VVDN3Z21CZkh4eF9NZEpnaVBOeV9JalFPRzd3c2hQcHFubzVVQXlQbkVwakhoaEpoZUxTb0txSERxTUluem9GSGM3cXo5LVNsMUYtVXpDanNmLXFHdFFn?oc=5
 
 上記を踏まえて、以下の観点でさらに踏み込んで解説してください。
 1. エンタープライズ環境（Microsoft 365 / Azure / Intune / Entra ID等）の実務・設計への具体的な影響
@@ -446,10 +446,10 @@
 3. 次に私が深掘り・確認すべき論点（3つ）</textarea>
 
       <div class="card-footer">
-        <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE50ci1HMlhsRGtYUkJoRjF0WGdDS19DQlJKSlczZTNRT2FyZUpCeWFVTnRfenRyZVhXNVRkSWw0aGUtVTlEYUZqZkRERnJjbGZsRUoyMXM4SjMzcmtqRHdRQWZkNHppVkFpYUNjcTJwUWRzOERu?oc=5" target="_blank" rel="noopener">元記事を読む ↗</a>
+        <a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxQVW9Ka3kxT0QwbmFCb0k5MG5LNUFzNXF3T3FjV194T0VpWFMwMnhJbUFOZ1lHQVhpa3Jvdy1XdjlLMWZMWXgyODFGVmF2VlpzbnFUU29qT2hsdW5VVDN3Z21CZkh4eF9NZEpnaVBOeV9JalFPRzd3c2hQcHFubzVVQXlQbkVwakhoaEpoZUxTb0txSERxTUluem9GSGM3cXo5LVNsMUYtVXpDanNmLXFHdFFn?oc=5" target="_blank" rel="noopener">元記事を読む ↗</a>
         <div class="footer-actions">
           <button class="ai-btn" onclick="openDeepDive('ai-prompt-dd-1')">🤖 AIで深掘り</button>
-          <button class="memo-btn" data-title="マイクロソフト12月月例更新：過去最多級の1,329件を公開、ExchangeとAzureで悪用確認" data-url="https://news.google.com/rss/articles/CBMidEFVX3lxTE50ci1HMlhsRGtYUkJoRjF0WGdDS19DQlJKSlczZTNRT2FyZUpCeWFVTnRfenRyZVhXNVRkSWw0aGUtVTlEYUZqZkRERnJjbGZsRUoyMXM4SjMzcmtqRHdRQWZkNHppVkFpYUNjcTJwUWRzOERu?oc=5" onclick="toggleMemo(this)">🔖 メモに追加</button>
+          <button class="memo-btn" data-title="Microsoft、攻撃で悪用されたEntra IDのRCE脆弱性を修正" data-url="https://news.google.com/rss/articles/CBMisgFBVV95cUxQVW9Ka3kxT0QwbmFCb0k5MG5LNUFzNXF3T3FjV194T0VpWFMwMnhJbUFOZ1lHQVhpa3Jvdy1XdjlLMWZMWXgyODFGVmF2VlpzbnFUU29qT2hsdW5VVDN3Z21CZkh4eF9NZEpnaVBOeV9JalFPRzd3c2hQcHFubzVVQXlQbkVwakhoaEpoZUxTb0txSERxTUluem9GSGM3cXo5LVNsMUYtVXpDanNmLXFHdFFn?oc=5" onclick="toggleMemo(this)">🔖 メモに追加</button>
         </div>
       </div>
     </article>
@@ -457,25 +457,25 @@
     
     <article class="card">
       <div class="card-meta">
-        <span class="badge badge-ms">Microsoft AI・クラウド・モダンワーク</span>
+        <span class="badge badge-ms">Microsoft AI・クラウド・モダンワーク系</span>
         
-        <span class="tag">#Excel</span>
+        <span class="tag">#Intune</span>
         
-        <span class="tag">#AI</span>
+        <span class="tag">#AIガバナンス</span>
         
-        <span class="tag">#データクレンジング</span>
+        <span class="tag">#デバイス管理</span>
         
       </div>
-      <h2 class="article-title">Excel向けデータクレンジングAIが全ユーザーに提供開始：業務効率化の裏にある実務上の注意点</h2>
+      <h2 class="article-title">Microsoft Intuneを活用したローカルAIエージェントのガバナンス統制ガイド</h2>
 
       <div class="block">
         <div class="block-title">📖 これまでのあらすじ・前提</div>
-        <p>マイクロソフトは、Excelにおけるデータ整理やクレンジング作業を自動化する生成AI機能の全ユーザー向け提供を開始した。これまで手作業で行っていた煩雑なデータの整形やエラー検出をAIが代行するため、現場の業務効率化ツールとして大きな期待を集めている。一方で、AI特有のハルシネーションや誤認識のリスクに対する懸念も根強く残っている。</p>
+        <p>企業の現場において、ローカルで稼働するAIエージェントやアシスタントツールを業務利用するケースが急速に増加している。従業員が管理デバイス上で勝手にAIツールを動かし、社内リポジトリやファイルにアクセスする動きが活発化している。これに対し、IT部門やセキュリティチームはシャドーITや情報漏洩のリスクを防ぐためのガバナンス構築を迫られている。</p>
       </div>
 
       <div class="block">
         <div class="block-title">🔍 何が起きたか・構造の解説</div>
-        <p>この機能は、表計算ソフト内のテキストや数値の揺らぎを自動的に検出し、一括で修正・整形することを目的としている。ユーザーは自然言語の指示ベースでデータのクリーンアップを行えるため、マクロや高度な関数を知らない層でも活用しやすい。しかし、日付フォーマットの自動変換や数値の解釈においては依然として人間の目による最終確認が不可欠であり、過信によるデータ破損を防ぐためのルール作りが必要となる。</p>
+        <p>Microsoft Intuneを用いたローカルAIエージェントのガバナンス統制では、マネージドデバイス上で実行されるAIアプリの挙動やアクセス権をポリシーによって一元管理するアプローチが解説されている。従業員が業務効率化のために導入するAIツールが、機密データや外部サービスへ無制限にアクセスすることを防ぐ。管理者はデバイスコンプライアンスやアプリケーション保護ポリシーを組み合わせることで、生産性を落とさずにセキュリティを担保できる。</p>
       </div>
 
       <div class="block">
@@ -484,17 +484,17 @@
           
           <div class="flow-step">
             <span class="flow-num">STEP 1</span>
-            ExcelにデータクレンジングAIが実装され、誰でも手軽に表の整形が可能になる
+            従業員による端末でのローカルAIエージェント利用が日常化する
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 2</span>
-            現場のデータ処理スピードが飛躍的に向上する一方で、自動処理による誤りが発生する
+            社内データへの無秩序なアクセスや情報漏洩のリスクが顕在化する
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 3</span>
-            AIの利便性を享受しつつも、重要データの前では必ず人間が日付や数値を再確認する運用が定着する
+            IntuneポリシーによってAIエージェントの挙動やデータアクセスを制御・監視する
           </div>
           
         </div>
@@ -503,35 +503,35 @@
       
       <div class="glossary">
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-2-1')">📘 データクレンジング</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-2-1')">📘 Intune</button>
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-2-2')">📘 ハルシネーション</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-2-2')">📘 ローカルAIエージェント</button>
         
       </div>
       
       <div id="g-2-1" class="glossary-box">
-        <strong>データクレンジング：</strong>データに含まれる表記揺れ、重複、誤りなどを修正し、分析や集計に適したきれいな状態に整える作業のこと。
+        <strong>Intune：</strong>クラウドベースのエンドポイント管理（MDM/MAM）サービス。PCやスマホのセキュリティ設定を一括管理できる。
       </div>
       
       <div id="g-2-2" class="glossary-box">
-        <strong>ハルシネーション：</strong>AIが事実とは異なる不正確な情報や、文脈にそぐわない出力を自信満々に入力・生成してしまう現象。
+        <strong>ローカルAIエージェント：</strong>ユーザーの端末上で動作し、ファイルの分析やタスクの自動化を行うAIプログラム。
       </div>
       
       
 
       <div class="contrarian">
         <div class="block-title">⚡ 逆張り・リスク・実務上の注意点</div>
-        <p>「全ユーザー向け提供開始」という言葉の響きだけで、ガバナンスを無視して重要財務データや機密情報に安易にAI適用を許可すると、予期せぬデータ破損やコンプライアンス上の重大なリスクを招くため、IT部門による利用ガイドラインの策定が急務である。</p>
+        <p>厳格なガバナンスを優先しすぎると、現場の従業員が新しいAIツールを活用した業務効率化を諦め、かえって非公式なツールを隠れて使うシャドーITを誘発する恐れがある。利便性と統制のバランスを見極めたポリシー設計が不可欠である。</p>
       </div>
 
       <textarea hidden id="ai-prompt-dd-2">以下のニュースについて深掘りして壁打ちしたいです。
 
-【タイトル】Excel向けデータクレンジングAIが全ユーザーに提供開始：業務効率化の裏にある実務上の注意点
-【カテゴリ】Microsoft AI・クラウド・モダンワーク
-【前提・あらすじ】マイクロソフトは、Excelにおけるデータ整理やクレンジング作業を自動化する生成AI機能の全ユーザー向け提供を開始した。これまで手作業で行っていた煩雑なデータの整形やエラー検出をAIが代行するため、現場の業務効率化ツールとして大きな期待を集めている。一方で、AI特有のハルシネーションや誤認識のリスクに対する懸念も根強く残っている。
-【構造・要点】この機能は、表計算ソフト内のテキストや数値の揺らぎを自動的に検出し、一括で修正・整形することを目的としている。ユーザーは自然言語の指示ベースでデータのクリーンアップを行えるため、マクロや高度な関数を知らない層でも活用しやすい。しかし、日付フォーマットの自動変換や数値の解釈においては依然として人間の目による最終確認が不可欠であり、過信によるデータ破損を防ぐためのルール作りが必要となる。
-【注意点・逆張り視点】「全ユーザー向け提供開始」という言葉の響きだけで、ガバナンスを無視して重要財務データや機密情報に安易にAI適用を許可すると、予期せぬデータ破損やコンプライアンス上の重大なリスクを招くため、IT部門による利用ガイドラインの策定が急務である。
-【元記事URL】https://news.google.com/rss/articles/CBMidEFVX3lxTFBCNndjR0dhN19PUkFqMV9wQ3FHcFY5TmpsUWJwUHF4UDVSc1AxclVUR2VhZzVHNHdLdW5ocWtUbTloR2xZSnlYQTZJR19CUDlYV09uUEpkZGVrSzQxUG1lUmlIbGMwTWM5R004LUhiZUJzTkVQ?oc=5
+【タイトル】Microsoft Intuneを活用したローカルAIエージェントのガバナンス統制ガイド
+【カテゴリ】Microsoft AI・クラウド・モダンワーク系
+【前提・あらすじ】企業の現場において、ローカルで稼働するAIエージェントやアシスタントツールを業務利用するケースが急速に増加している。従業員が管理デバイス上で勝手にAIツールを動かし、社内リポジトリやファイルにアクセスする動きが活発化している。これに対し、IT部門やセキュリティチームはシャドーITや情報漏洩のリスクを防ぐためのガバナンス構築を迫られている。
+【構造・要点】Microsoft Intuneを用いたローカルAIエージェントのガバナンス統制では、マネージドデバイス上で実行されるAIアプリの挙動やアクセス権をポリシーによって一元管理するアプローチが解説されている。従業員が業務効率化のために導入するAIツールが、機密データや外部サービスへ無制限にアクセスすることを防ぐ。管理者はデバイスコンプライアンスやアプリケーション保護ポリシーを組み合わせることで、生産性を落とさずにセキュリティを担保できる。
+【注意点・逆張り視点】厳格なガバナンスを優先しすぎると、現場の従業員が新しいAIツールを活用した業務効率化を諦め、かえって非公式なツールを隠れて使うシャドーITを誘発する恐れがある。利便性と統制のバランスを見極めたポリシー設計が不可欠である。
+【元記事URL】https://techcommunity.microsoft.com/t5/intune-customer-success/a-guide-to-governing-local-ai-agents-with-intune/ba-p/4573284
 
 上記を踏まえて、以下の観点でさらに踏み込んで解説してください。
 1. エンタープライズ環境（Microsoft 365 / Azure / Intune / Entra ID等）の実務・設計への具体的な影響
@@ -539,10 +539,10 @@
 3. 次に私が深掘り・確認すべき論点（3つ）</textarea>
 
       <div class="card-footer">
-        <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTFBCNndjR0dhN19PUkFqMV9wQ3FHcFY5TmpsUWJwUHF4UDVSc1AxclVUR2VhZzVHNHdLdW5ocWtUbTloR2xZSnlYQTZJR19CUDlYV09uUEpkZGVrSzQxUG1lUmlIbGMwTWM5R004LUhiZUJzTkVQ?oc=5" target="_blank" rel="noopener">元記事を読む ↗</a>
+        <a href="https://techcommunity.microsoft.com/t5/intune-customer-success/a-guide-to-governing-local-ai-agents-with-intune/ba-p/4573284" target="_blank" rel="noopener">元記事を読む ↗</a>
         <div class="footer-actions">
           <button class="ai-btn" onclick="openDeepDive('ai-prompt-dd-2')">🤖 AIで深掘り</button>
-          <button class="memo-btn" data-title="Excel向けデータクレンジングAIが全ユーザーに提供開始：業務効率化の裏にある実務上の注意点" data-url="https://news.google.com/rss/articles/CBMidEFVX3lxTFBCNndjR0dhN19PUkFqMV9wQ3FHcFY5TmpsUWJwUHF4UDVSc1AxclVUR2VhZzVHNHdLdW5ocWtUbTloR2xZSnlYQTZJR19CUDlYV09uUEpkZGVrSzQxUG1lUmlIbGMwTWM5R004LUhiZUJzTkVQ?oc=5" onclick="toggleMemo(this)">🔖 メモに追加</button>
+          <button class="memo-btn" data-title="Microsoft Intuneを活用したローカルAIエージェントのガバナンス統制ガイド" data-url="https://techcommunity.microsoft.com/t5/intune-customer-success/a-guide-to-governing-local-ai-agents-with-intune/ba-p/4573284" onclick="toggleMemo(this)">🔖 メモに追加</button>
         </div>
       </div>
     </article>
@@ -557,26 +557,26 @@
           <div class="card-meta">
             <span class="badge badge-ms">MS小ネタ</span>
           </div>
-          <h3 class="radar-title">Windows 11の検索機能が刷新：Bingウェブ結果を抑えてUIをシンプルに改良</h3>
-          <p class="radar-body">Windows 11の標準検索UIがアップデートされ、Bingのウェブ検索結果の露出が控えめになった。これにより、OS内のローカルファイルやアプリを探す際の画面がすっきりと見やすくなった。過剰なオンライン広告や不要な情報の表示に悩まされていたユーザーにとって、日常の操作性が向上する実用的な変更となっている。</p>
-          <div class="radar-why"><strong>なぜ今話題？：</strong>PCのローカル検索スピードや操作の直感性を重視するビジネスパーソンにとって、日々の作業ストレスを直撃するUI改善であるため。</div>
+          <h3 class="radar-title">Microsoft IntuneのCNAME自動検出機能が1月に終了</h3>
+          <p class="radar-body">Intuneの登録プロセスで使われてきたCNAME自動検出機能が、2026年1月に終了することがアナウンスされた。今後は手動での設定や代替の登録方法への移行が求められるようになる。情シス担当者は自社の登録手順に影響がないか事前の確認が必要となる。</p>
+          <div class="radar-why"><strong>なぜ今話題？：</strong>廃止期限が間近に迫っており、デバイス展開や新規キッティング時のトラブルを防ぐために今すぐ確認が必要な重要トピックだから。</div>
         </div>
 
         <textarea hidden id="ai-prompt-qr-1">以下のトピックについて、もう少し詳しく教えてください。
 
-【タイトル】Windows 11の検索機能が刷新：Bingウェブ結果を抑えてUIをシンプルに改良
+【タイトル】Microsoft IntuneのCNAME自動検出機能が1月に終了
 【カテゴリ】MS小ネタ
-【概要】Windows 11の標準検索UIがアップデートされ、Bingのウェブ検索結果の露出が控えめになった。これにより、OS内のローカルファイルやアプリを探す際の画面がすっきりと見やすくなった。過剰なオンライン広告や不要な情報の表示に悩まされていたユーザーにとって、日常の操作性が向上する実用的な変更となっている。
-【なぜ今話題か】PCのローカル検索スピードや操作の直感性を重視するビジネスパーソンにとって、日々の作業ストレスを直撃するUI改善であるため。
-【元記事URL】https://news.google.com/rss/articles/CBMiuAFBVV95cUxOalpCaU0tWTJwS05KNENWVGNNYnZlQUtnVFpqTFAtTlliZEZzaHB1Y2ltdzdVYVRpUnNHZjFDM1h2NkxKN284cUpWdFFzWnNySF8zMkMwdzFzSnpBOFBpbjlQU0hvSGVYNERkZ3N1Y053QnRaeGxKZXJTdjdqVnJTY3BJVFc1RzF6eUlqSlVaekpEV2U2ZmNpeWlYb3hDZkRENHR4S2pDeF8tYVBERmhhOGRza3hyUkVf?oc=5
+【概要】Intuneの登録プロセスで使われてきたCNAME自動検出機能が、2026年1月に終了することがアナウンスされた。今後は手動での設定や代替の登録方法への移行が求められるようになる。情シス担当者は自社の登録手順に影響がないか事前の確認が必要となる。
+【なぜ今話題か】廃止期限が間近に迫っており、デバイス展開や新規キッティング時のトラブルを防ぐために今すぐ確認が必要な重要トピックだから。
+【元記事URL】https://news.google.com/rss/articles/CBMicEFVX3lxTE90Yk45RHIwM3lRMjdqeU1aTGNVWkwxTnpGM242RGhGb3hQejk2Z1R4S2IxV0k0SjhHX1l2NHYzLWN4ZGpSZ3hhUmFoMjMzakx5S0d0ZGN3dVhNQUtjLUFOTWhLaHlDcE1Pc3MwbktOcm0?oc=5
 
 前提知識がなくてもわかるように背景を整理したうえで、今後注目すべきポイントを3点挙げてください。</textarea>
 
         <div class="card-footer">
-          <a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxOalpCaU0tWTJwS05KNENWVGNNYnZlQUtnVFpqTFAtTlliZEZzaHB1Y2ltdzdVYVRpUnNHZjFDM1h2NkxKN284cUpWdFFzWnNySF8zMkMwdzFzSnpBOFBpbjlQU0hvSGVYNERkZ3N1Y053QnRaeGxKZXJTdjdqVnJTY3BJVFc1RzF6eUlqSlVaekpEV2U2ZmNpeWlYb3hDZkRENHR4S2pDeF8tYVBERmhhOGRza3hyUkVf?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
+          <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE90Yk45RHIwM3lRMjdqeU1aTGNVWkwxTnpGM242RGhGb3hQejk2Z1R4S2IxV0k0SjhHX1l2NHYzLWN4ZGpSZ3hhUmFoMjMzakx5S0d0ZGN3dVhNQUtjLUFOTWhLaHlDcE1Pc3MwbktOcm0?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
           <div class="footer-actions">
             <button class="ai-btn" onclick="openDeepDive('ai-prompt-qr-1')">🤖 深掘り</button>
-            <button class="memo-btn" data-title="Windows 11の検索機能が刷新：Bingウェブ結果を抑えてUIをシンプルに改良" data-url="https://news.google.com/rss/articles/CBMiuAFBVV95cUxOalpCaU0tWTJwS05KNENWVGNNYnZlQUtnVFpqTFAtTlliZEZzaHB1Y2ltdzdVYVRpUnNHZjFDM1h2NkxKN284cUpWdFFzWnNySF8zMkMwdzFzSnpBOFBpbjlQU0hvSGVYNERkZ3N1Y053QnRaeGxKZXJTdjdqVnJTY3BJVFc1RzF6eUlqSlVaekpEV2U2ZmNpeWlYb3hDZkRENHR4S2pDeF8tYVBERmhhOGRza3hyUkVf?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
+            <button class="memo-btn" data-title="Microsoft IntuneのCNAME自動検出機能が1月に終了" data-url="https://news.google.com/rss/articles/CBMicEFVX3lxTE90Yk45RHIwM3lRMjdqeU1aTGNVWkwxTnpGM242RGhGb3hQejk2Z1R4S2IxV0k0SjhHX1l2NHYzLWN4ZGpSZ3hhUmFoMjMzakx5S0d0ZGN3dVhNQUtjLUFOTWhLaHlDcE1Pc3MwbktOcm0?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
           </div>
         </div>
       </article>
@@ -586,26 +586,26 @@
           <div class="card-meta">
             <span class="badge badge-ms">MS小ネタ</span>
           </div>
-          <h3 class="radar-title">電話で相談できるセキュリティ対策窓口が開設：無償アセスメントも提供開始</h3>
-          <p class="radar-body">日本マイクロソフトが、中小企業やIT担当者を対象にした電話によるセキュリティ相談窓口の開設と、無償のセキュリティアセスメントの提供を開始した。複雑化するサイバー攻撃に対し、専門的なリソースが不足しがちな組織に向けて実用的なサポートを提供する。自社のセキュリティ体制に不安を抱える現場にとって心強い選択肢となる。</p>
-          <div class="radar-why"><strong>なぜ今話題？：</strong>ランサムウェアなどの脅威が高度化・小規模組織への標的化を進める中、外部の専門サポートへの需要が急速に高まっているため。</div>
+          <h3 class="radar-title">Microsoftが電話相談できるセキュリティ対策窓口と無償アセスメントを提供開始</h3>
+          <p class="radar-body">マイクロソフトが、中小企業やIT担当者向けに電話で直接セキュリティ対策の相談ができる窓口を開設した。さらに、自社のセキュリティ状態を無料で診断できるアセスメントプログラムも合わせて提供される。リソースが限られる組織にとって心強い支援策となる。</p>
+          <div class="radar-why"><strong>なぜ今話題？：</strong>サイバー攻撃が巧妙化・高速化する中、外部の専門的なサポートや無償の診断ツールを即座に活用できる実務的な好機だから。</div>
         </div>
 
         <textarea hidden id="ai-prompt-qr-2">以下のトピックについて、もう少し詳しく教えてください。
 
-【タイトル】電話で相談できるセキュリティ対策窓口が開設：無償アセスメントも提供開始
+【タイトル】Microsoftが電話相談できるセキュリティ対策窓口と無償アセスメントを提供開始
 【カテゴリ】MS小ネタ
-【概要】日本マイクロソフトが、中小企業やIT担当者を対象にした電話によるセキュリティ相談窓口の開設と、無償のセキュリティアセスメントの提供を開始した。複雑化するサイバー攻撃に対し、専門的なリソースが不足しがちな組織に向けて実用的なサポートを提供する。自社のセキュリティ体制に不安を抱える現場にとって心強い選択肢となる。
-【なぜ今話題か】ランサムウェアなどの脅威が高度化・小規模組織への標的化を進める中、外部の専門サポートへの需要が急速に高まっているため。
-【元記事URL】https://news.google.com/rss/articles/CBMilAFBVV95cUxOU5rY2dvUzVvVm5sRi1GazBMMDF4VFhKSS1Hb0dVM0xPUW5JT1JCS0dVdWRzemt4ZGJLeHY2WkV0VUppLWV2SVZiY0lGR0pUSERHZ2lEbWs0WXd1RnQxam1iWlpBTkh4NHUtLWtXc19YTTRyRmRSNkVSMHo5S1ZXY1N5MzZQcXFJTXJscDUxZEtWNURr?oc=5
+【概要】マイクロソフトが、中小企業やIT担当者向けに電話で直接セキュリティ対策の相談ができる窓口を開設した。さらに、自社のセキュリティ状態を無料で診断できるアセスメントプログラムも合わせて提供される。リソースが限られる組織にとって心強い支援策となる。
+【なぜ今話題か】サイバー攻撃が巧妙化・高速化する中、外部の専門的なサポートや無償の診断ツールを即座に活用できる実務的な好機だから。
+【元記事URL】https://news.google.com/rss/articles/CBMilAFBVV95cUxOWU5rY2dvUzVvVm5sRi1GazBMMDF4VFhKSS1Hb0dVM0xPUW5JT1JCS0dVdWRzemt4ZGJLeHY2WkV0VUppLWV2SVZiY0lGR0pUSERHZ2lEbWs0WXd1RnQxam1iWlpBTkh4NHUtLWtXc19YTTRyRmRSNkVSMHo5S1ZXY1N5MzZQcXFJTXJscDUxZEtWNURr?oc=5
 
 前提知識がなくてもわかるように背景を整理したうえで、今後注目すべきポイントを3点挙げてください。</textarea>
 
         <div class="card-footer">
-          <a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxOU5rY2dvUzVvVm5sRi1GazBMMDF4VFhKSS1Hb0dVM0xPUW5JT1JCS0dVdWRzemt4ZGJLeHY2WkV0VUppLWV2SVZiY0lGR0pUSERHZ2lEbWs0WXd1RnQxam1iWlpBTkh4NHUtLWtXc19YTTRyRmRSNkVSMHo5S1ZXY1N5MzZQcXFJTXJscDUxZEtWNURr?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
+          <a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxOWU5rY2dvUzVvVm5sRi1GazBMMDF4VFhKSS1Hb0dVM0xPUW5JT1JCS0dVdWRzemt4ZGJLeHY2WkV0VUppLWV2SVZiY0lGR0pUSERHZ2lEbWs0WXd1RnQxam1iWlpBTkh4NHUtLWtXc19YTTRyRmRSNkVSMHo5S1ZXY1N5MzZQcXFJTXJscDUxZEtWNURr?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
           <div class="footer-actions">
             <button class="ai-btn" onclick="openDeepDive('ai-prompt-qr-2')">🤖 深掘り</button>
-            <button class="memo-btn" data-title="電話で相談できるセキュリティ対策窓口が開設：無償アセスメントも提供開始" data-url="https://news.google.com/rss/articles/CBMilAFBVV95cUxOU5rY2dvUzVvVm5sRi1GazBMMDF4VFhKSS1Hb0dVM0xPUW5JT1JCS0dVdWRzemt4ZGJLeHY2WkV0VUppLWV2SVZiY0lGR0pUSERHZ2lEbWs0WXd1RnQxam1iWlpBTkh4NHUtLWtXc19YTTRyRmRSNkVSMHo5S1ZXY1N5MzZQcXFJTXJscDUxZEtWNURr?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
+            <button class="memo-btn" data-title="Microsoftが電話相談できるセキュリティ対策窓口と無償アセスメントを提供開始" data-url="https://news.google.com/rss/articles/CBMilAFBVV95cUxOWU5rY2dvUzVvVm5sRi1GazBMMDF4VFhKSS1Hb0dVM0xPUW5JT1JCS0dVdWRzemt4ZGJLeHY2WkV0VUppLWV2SVZiY0lGR0pUSERHZ2lEbWs0WXd1RnQxam1iWlpBTkh4NHUtLWtXc19YTTRyRmRSNkVSMHo5S1ZXY1N5MzZQcXFJTXJscDUxZEtWNURr?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
           </div>
         </div>
       </article>
@@ -615,8 +615,8 @@
 
     <div class="section-label">Cross Analysis — 編集長コラム</div>
     <section class="column-card">
-      <h2 class="article-title">パッチ対応の嵐とAI実用化の狭間で：IT管理者が迎える年末の現実解</h2>
-      <p style="margin:0;">今週は、過去最多級となる1,329件もの脆弱性修正パッチの公開と、Excelなどの身近なツールへのAI機能実装という、セキュリティとモダンワークの双方向から大きな変化が訪れている。インフラ管理者にとっては、ゼロデイ脆弱性の脅威からシステムを守るための防衛的なパッチ適用の奔走と、現場からのAI活用ニーズへのガバナンス統制という、相反するミッションを同時にクリアしなければならない厳しい局面である。単に新しい技術やパッチに飛びつくのではなく、リスクアセスメントを徹底し、人間による確認プロセスを維持した堅実な運用設計こそが、今求められている最大のスキルと言える。</p>
+      <h2 class="article-title">エンドポイント統制とAIガバナンスの交差点</h2>
+      <p style="margin:0;">本日のニュースでは、Entra IDの脆弱性修正やIntuneによるローカルAIエージェントの制御など、クラウド基盤とエンドポイントの境界を守る重要性が浮き彫りになっています。AIやクラウドの利便性がどれほど高まっても、それらを管理するIDやデバイスの統制が疎かであれば企業全体のセキュリティは崩壊します。管理者は単なるパッチ適用だけでなく、新しいテクノロジーの導入スピードに合わせて管理ポリシーをアップデートする視点を持つことが求められています。</p>
     </section>
   </main>
 
@@ -689,7 +689,7 @@
     }
 
     function copyMemos() {
-      const lines = ["**📌 気になったトピック (2026/12/11 (Fri))**"];
+      const lines = ["**📌 気になったトピック (2026/12/12 (Sat))**"];
       for (const [title, url] of savedMemos.entries()) {
         lines.push(`- ${title}\n  ${url}`);
       }
