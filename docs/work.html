@@ -347,7 +347,7 @@
     <div class="header-inner">
       <div class="brand">
         <span class="brand-title">DAILY SIGNAL — MS WORK EDITION</span>
-        <span class="brand-sub">2026/12/13 (Sun) 発行</span>
+        <span class="brand-sub">2026/12/14 (Mon) 発行</span>
       </div>
       <div class="nav-group">
         <a class="tab-link active" href="./work.html">💼 MS仕事用</a>
@@ -364,25 +364,25 @@
     
     <article class="card">
       <div class="card-meta">
-        <span class="badge badge-ms">Microsoft 基盤・セキュリティ</span>
+        <span class="badge badge-ms">Microsoft基盤・セキュリティ</span>
         
         <span class="tag">#Intune</span>
         
-        <span class="tag">#アプリ管理</span>
+        <span class="tag">#AIエージェント</span>
         
-        <span class="tag">#DDM</span>
+        <span class="tag">#セキュリティ管理</span>
         
       </div>
-      <h2 class="article-title">Microsoft Intuneの新DDM利用可能アプリ機能：管理性と利便性の両立へ</h2>
+      <h2 class="article-title">IntuneによるローカルAIエージェントのガバナンスと管理手法</h2>
 
       <div class="block">
         <div class="block-title">📖 これまでのあらすじ・前提</div>
-        <p>Microsoft Intuneにおけるアプリケーション管理は、管理者にとってもエンドユーザーにとっても生産性を左右する極めて重要なワークロードです。従来の方式では、アプリの配信状態やインストールの進捗がブラックボックス化しやすく、ユーザーが戸惑うケースが少なくありませんでした。こうした背景から、より透明性が高くスムーズなアプリ体験を提供するための新しい仕組みが求められていました。</p>
+        <p>近年、社内のエンドポイントデバイス上で動作するローカルAIエージェントの利用が急速に拡大している。従業員はこれらを用いてファイル解析や業務の自動化を行っているが、IT部門にとっては新たなシャドーITや情報漏洩のリスクとなっていた。管理者は、デバイス上のAIがどのようなリソースにアクセスしているかを把握・制御する手段を求められていた。</p>
       </div>
 
       <div class="block">
         <div class="block-title">🔍 何が起きたか・構造の解説</div>
-        <p>今回発表された新しい「DDM（Declarative Device Management）利用可能アプリ体験」は、Appleプラットフォーム等で培われた宣言型デバイス管理の思想をIntuneのアプリ配信に応用したものです。管理者は煩雑なスクリプトや個別制御を減らしつつ、デバイス側が自律的に望ましい状態を維持できるように構成できます。これにより、ユーザーは必要なアプリの導入状況を直感的に把握でき、無駄な再起動やインストール待ちのストレスから解放されます。</p>
+        <p>本記事では、Microsoft Intuneを活用して社内デバイス上のローカルAIエージェントを適切にガバナンスする手法が解説されている。Intuneのポリシー設定を利用することで、AIエージェントがアクセスできる社内リポジトリや外部サービスの範囲を制限できる。これにより、生産性の向上とセキュリティガバナンスのバランスを両立させる仕組みが構築可能となる。</p>
       </div>
 
       <div class="block">
@@ -391,17 +391,17 @@
           
           <div class="flow-step">
             <span class="flow-num">STEP 1</span>
-            IntuneへのDDM導入により、アプリ配信のステータス管理が宣言型へ移行する
+            エンドポイントでのローカルAIエージェント利用拡大に伴い、情報漏洩や不正アクセスのリスクが顕在化
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 2</span>
-            デバイス側でインストールの状態や必要なアクションが自律的に判断・表示されるようになる
+            Microsoft Intuneを用いてAIエージェントの動作やアクセス権限に対する一元的なポリシー適用を実施
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 3</span>
-            ヘルプデスクへの問い合わせが削減され、エンドユーザーのデバイスセットアップ時間が大幅に短縮される
+            生産性を損なうことなく、企業データへの安全なAI活用とガバナンス体制が確立される
           </div>
           
         </div>
@@ -410,35 +410,35 @@
       
       <div class="glossary">
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-1-1')">📘 DDM</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-1-1')">📘 ローカルAIエージェント</button>
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-1-2')">📘 Intune</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-1-2')">📘 ガバナンス</button>
         
       </div>
       
       <div id="g-1-1" class="glossary-box">
-        <strong>DDM：</strong>Declarative Device Managementの略。デバイス側が自ら状態を監視・判断してポリシーを適用する最新の管理手法。
+        <strong>ローカルAIエージェント：</strong>クラウドではなく手元のデバイス上で動作し、ファイルの分析やタスク自動化を行うAIプログラム。
       </div>
       
       <div id="g-1-2" class="glossary-box">
-        <strong>Intune：</strong>マイクロソフトが提供するクラウドベースのエンドポイント管理（MDM/MAM）サービス。
+        <strong>ガバナンス：</strong>組織のルールやポリシーに基づいて、システムやデータが適切に管理・統制されている状態のこと。
       </div>
       
       
 
       <div class="contrarian">
         <div class="block-title">⚡ 逆張り・リスク・実務上の注意点</div>
-        <p>宣言型管理の導入は運用の自動化に寄与する一方で、既存のレガシーなパッケージング方式やカスタムスクリプトとの互換性検証が不可欠です。事前の検証リングを十分に用意し、段階的なロールアウトを行わないと思わぬアプリ展開エラーを招くリスクがあります。</p>
+        <p>AIの過度な利用制限は従業員の業務効率を著しく低下させるリスクがあるため、セキュリティと利便性のトレードオフを慎重に見極めたポリシー設計が不可欠である。</p>
       </div>
 
       <textarea hidden id="ai-prompt-dd-1">以下のニュースについて深掘りして壁打ちしたいです。
 
-【タイトル】Microsoft Intuneの新DDM利用可能アプリ機能：管理性と利便性の両立へ
-【カテゴリ】Microsoft 基盤・セキュリティ
-【前提・あらすじ】Microsoft Intuneにおけるアプリケーション管理は、管理者にとってもエンドユーザーにとっても生産性を左右する極めて重要なワークロードです。従来の方式では、アプリの配信状態やインストールの進捗がブラックボックス化しやすく、ユーザーが戸惑うケースが少なくありませんでした。こうした背景から、より透明性が高くスムーズなアプリ体験を提供するための新しい仕組みが求められていました。
-【構造・要点】今回発表された新しい「DDM（Declarative Device Management）利用可能アプリ体験」は、Appleプラットフォーム等で培われた宣言型デバイス管理の思想をIntuneのアプリ配信に応用したものです。管理者は煩雑なスクリプトや個別制御を減らしつつ、デバイス側が自律的に望ましい状態を維持できるように構成できます。これにより、ユーザーは必要なアプリの導入状況を直感的に把握でき、無駄な再起動やインストール待ちのストレスから解放されます。
-【注意点・逆張り視点】宣言型管理の導入は運用の自動化に寄与する一方で、既存のレガシーなパッケージング方式やカスタムスクリプトとの互換性検証が不可欠です。事前の検証リングを十分に用意し、段階的なロールアウトを行わないと思わぬアプリ展開エラーを招くリスクがあります。
-【元記事URL】https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-the-new-ddm-available-app-experience-in-microsoft/ba-p/4580816
+【タイトル】IntuneによるローカルAIエージェントのガバナンスと管理手法
+【カテゴリ】Microsoft基盤・セキュリティ
+【前提・あらすじ】近年、社内のエンドポイントデバイス上で動作するローカルAIエージェントの利用が急速に拡大している。従業員はこれらを用いてファイル解析や業務の自動化を行っているが、IT部門にとっては新たなシャドーITや情報漏洩のリスクとなっていた。管理者は、デバイス上のAIがどのようなリソースにアクセスしているかを把握・制御する手段を求められていた。
+【構造・要点】本記事では、Microsoft Intuneを活用して社内デバイス上のローカルAIエージェントを適切にガバナンスする手法が解説されている。Intuneのポリシー設定を利用することで、AIエージェントがアクセスできる社内リポジトリや外部サービスの範囲を制限できる。これにより、生産性の向上とセキュリティガバナンスのバランスを両立させる仕組みが構築可能となる。
+【注意点・逆張り視点】AIの過度な利用制限は従業員の業務効率を著しく低下させるリスクがあるため、セキュリティと利便性のトレードオフを慎重に見極めたポリシー設計が不可欠である。
+【元記事URL】https://techcommunity.microsoft.com/t5/intune-customer-success/a-guide-to-governing-local-ai-agents-with-intune/ba-p/4573284
 
 上記を踏まえて、以下の観点でさらに踏み込んで解説してください。
 1. エンタープライズ環境（Microsoft 365 / Azure / Intune / Entra ID等）の実務・設計への具体的な影響
@@ -446,10 +446,10 @@
 3. 次に私が深掘り・確認すべき論点（3つ）</textarea>
 
       <div class="card-footer">
-        <a href="https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-the-new-ddm-available-app-experience-in-microsoft/ba-p/4580816" target="_blank" rel="noopener">元記事を読む ↗</a>
+        <a href="https://techcommunity.microsoft.com/t5/intune-customer-success/a-guide-to-governing-local-ai-agents-with-intune/ba-p/4573284" target="_blank" rel="noopener">元記事を読む ↗</a>
         <div class="footer-actions">
           <button class="ai-btn" onclick="openDeepDive('ai-prompt-dd-1')">🤖 AIで深掘り</button>
-          <button class="memo-btn" data-title="Microsoft Intuneの新DDM利用可能アプリ機能：管理性と利便性の両立へ" data-url="https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-the-new-ddm-available-app-experience-in-microsoft/ba-p/4580816" onclick="toggleMemo(this)">🔖 メモに追加</button>
+          <button class="memo-btn" data-title="IntuneによるローカルAIエージェントのガバナンスと管理手法" data-url="https://techcommunity.microsoft.com/t5/intune-customer-success/a-guide-to-governing-local-ai-agents-with-intune/ba-p/4573284" onclick="toggleMemo(this)">🔖 メモに追加</button>
         </div>
       </div>
     </article>
@@ -457,25 +457,25 @@
     
     <article class="card">
       <div class="card-meta">
-        <span class="badge badge-ms">Microsoft AI・クラウド・モダンワーク</span>
+        <span class="badge badge-ms">Microsoft AI・クラウド</span>
         
-        <span class="tag">#Excel</span>
+        <span class="tag">#GitHub Copilot</span>
         
-        <span class="tag">#数式エラー</span>
+        <span class="tag">#コードレビュー</span>
         
-        <span class="tag">#新機能</span>
+        <span class="tag">#開発効率化</span>
         
       </div>
-      <h2 class="article-title">Excelが数式エラーの原因と解決策を表示：Windows版への展開と実務へのインパクト</h2>
+      <h2 class="article-title">GitHub Copilotのコードレビューコメントをフィルタリング可能に</h2>
 
       <div class="block">
         <div class="block-title">📖 これまでのあらすじ・前提</div>
-        <p>ビジネスの現場で日常的に使われるMicrosoft Excelですが、複雑な数式を組み立てる際に見慣れないエラー（#N/Aや#VALUE!など）に直面し、その原因究明に多くの時間を奪われることは日常茶飯事でした。特にITスキルに依存せず表計算を行う現場ユーザーにとって、エラーの特定は大きな心理的負担となっていました。マイクロソフトはこの課題を解決するため、AIや高度な解析機能を活かしたアシスト機能を拡充させています。</p>
+        <p>GitHub Copilotは開発現場におけるコードレビューを強力に支援してきたが、時には些細な指摘や過剰なコメントの「洪水」が発生するという課題があった。開発者は本当に重要な問題点を見落とすリスクを抱えており、ノイズの削減が求められていた。</p>
       </div>
 
       <div class="block">
         <div class="block-title">🔍 何が起きたか・構造の解説</div>
-        <p>今回のアップデートにより、Windows版Excelにおいて数式エラーが発生した際、単なるエラーコードの表示だけでなく、その「原因」と具体的な「解決策」が自動で提示されるようになります。内部的にはExcelのエンジンがエラーの起因箇所を特定し、自然言語に近い形でユーザーにフィードバックを返す仕組みが組み込まれています。これにより、ユーザーはネット検索やマニュアルに頼ることなく、その場で迅速に数式を修正できるようになります。</p>
+        <p>今回、GitHub Copilotのコードレビューコメントを一般提供（GA）機能としてフィルタリングできる機能が実装された。これにより、軽微な指摘や重要度の低いコメントを除外し、開発者にとって真に必要な問題点だけを効率的に抽出できるようになる。エンジニアはレビュー対応の負荷を軽減しつつ、コード品質を確実に担保することが可能となる。</p>
       </div>
 
       <div class="block">
@@ -484,17 +484,17 @@
           
           <div class="flow-step">
             <span class="flow-num">STEP 1</span>
-            Excelが数式内の矛盾や参照切れをリアルタイムで検知・解析する
+            AIによるコードレビューの普及により、膨大な数の軽微な指摘コメントが発生する課題が顕在化
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 2</span>
-            エラーコードに付随して、分かりやすい原因解説と修正案が画面上に表示される
+            フィルタリング機能の導入により、重要度の高い問題点のみを精度の高く抽出することが可能に
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 3</span>
-            表計算のデバッグ作業にかかる時間が激減し、業務の手戻りとヒューマンエラーが防止される
+            開発チームのノイズが激減し、本質的なコード修正と開発スピードの向上が両立する
           </div>
           
         </div>
@@ -503,29 +503,35 @@
       
       <div class="glossary">
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-2-1')">📘 数式エラー</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-2-1')">📘 GA（一般提供）</button>
+        
+        <button class="chip" onclick="toggleGlossary(this, 'g-2-2')">📘 コードレビュー</button>
         
       </div>
       
       <div id="g-2-1" class="glossary-box">
-        <strong>数式エラー：</strong>Excelで計算が成立しない際に出力される固有のエラー値（#REF!や#NAME?など）。
+        <strong>GA（一般提供）：</strong>プレビュー版ではなく、正式版としてすべてのユーザーが本番環境で利用できる状態のこと。
+      </div>
+      
+      <div id="g-2-2" class="glossary-box">
+        <strong>コードレビュー：</strong>作成されたプログラムのソースコードを他の開発者やAIが確認し、バグや改善点を見つけ出す作業。
       </div>
       
       
 
       <div class="contrarian">
         <div class="block-title">⚡ 逆張り・リスク・実務上の注意点</div>
-        <p>親切なエラー解説機能は強力なサポートとなりますが、複雑に入り組んだ巨大なマクロや外部連携モデルにおいては、誤った修正案を鵜呑みにすると予期せぬ計算ズレを引き起こすリスクがあります。重要な財務モデルなどでは、必ず人間による最終確認を行う運用ルールが必要です。</p>
+        <p>フィルタリングの閾値を厳しくしすぎると、将来的にバグにつながる可能性のある潜在的な警告や軽微なスタイル違反を見落とすリスクがある点に注意が必要である。</p>
       </div>
 
       <textarea hidden id="ai-prompt-dd-2">以下のニュースについて深掘りして壁打ちしたいです。
 
-【タイトル】Excelが数式エラーの原因と解決策を表示：Windows版への展開と実務へのインパクト
-【カテゴリ】Microsoft AI・クラウド・モダンワーク
-【前提・あらすじ】ビジネスの現場で日常的に使われるMicrosoft Excelですが、複雑な数式を組み立てる際に見慣れないエラー（#N/Aや#VALUE!など）に直面し、その原因究明に多くの時間を奪われることは日常茶飯事でした。特にITスキルに依存せず表計算を行う現場ユーザーにとって、エラーの特定は大きな心理的負担となっていました。マイクロソフトはこの課題を解決するため、AIや高度な解析機能を活かしたアシスト機能を拡充させています。
-【構造・要点】今回のアップデートにより、Windows版Excelにおいて数式エラーが発生した際、単なるエラーコードの表示だけでなく、その「原因」と具体的な「解決策」が自動で提示されるようになります。内部的にはExcelのエンジンがエラーの起因箇所を特定し、自然言語に近い形でユーザーにフィードバックを返す仕組みが組み込まれています。これにより、ユーザーはネット検索やマニュアルに頼ることなく、その場で迅速に数式を修正できるようになります。
-【注意点・逆張り視点】親切なエラー解説機能は強力なサポートとなりますが、複雑に入り組んだ巨大なマクロや外部連携モデルにおいては、誤った修正案を鵜呑みにすると予期せぬ計算ズレを引き起こすリスクがあります。重要な財務モデルなどでは、必ず人間による最終確認を行う運用ルールが必要です。
-【元記事URL】https://news.google.com/rss/articles/CBMiaEFVX3lxTE54QURVeFVpblBaVXo2NEhvd0ZUUUt1Y1p2Zks1bGxHMGFNS1QwVnhZRXZNS20tN085WkxSbUozX1p4cHlmR2tMSDNTTlIyZjFGX3JkdllJek1hQ1hyQVlXQ0N4RFNPMU5M?oc=5
+【タイトル】GitHub Copilotのコードレビューコメントをフィルタリング可能に
+【カテゴリ】Microsoft AI・クラウド
+【前提・あらすじ】GitHub Copilotは開発現場におけるコードレビューを強力に支援してきたが、時には些細な指摘や過剰なコメントの「洪水」が発生するという課題があった。開発者は本当に重要な問題点を見落とすリスクを抱えており、ノイズの削減が求められていた。
+【構造・要点】今回、GitHub Copilotのコードレビューコメントを一般提供（GA）機能としてフィルタリングできる機能が実装された。これにより、軽微な指摘や重要度の低いコメントを除外し、開発者にとって真に必要な問題点だけを効率的に抽出できるようになる。エンジニアはレビュー対応の負荷を軽減しつつ、コード品質を確実に担保することが可能となる。
+【注意点・逆張り視点】フィルタリングの閾値を厳しくしすぎると、将来的にバグにつながる可能性のある潜在的な警告や軽微なスタイル違反を見落とすリスクがある点に注意が必要である。
+【元記事URL】https://ai.freelance-job.com/cbmibkfv3yxlte5pn6vu_phahgs3pdvuntfzvmgjklizd4zts3cn6mrqrd1zhexevt2dn6ohuxupq7xvcbg2be980gooen6qf6ketsv1rflh3tvzhgk08nrmbfzrw
 
 上記を踏まえて、以下の観点でさらに踏み込んで解説してください。
 1. エンタープライズ環境（Microsoft 365 / Azure / Intune / Entra ID等）の実務・設計への具体的な影響
@@ -533,10 +539,10 @@
 3. 次に私が深掘り・確認すべき論点（3つ）</textarea>
 
       <div class="card-footer">
-        <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE54QURVeFVpblBaVXo2NEhvd0ZUUUt1Y1p2Zks1bGxHMGFNS1QwVnhZRXZNS20tN085WkxSbUozX1p4cHlmR2tMSDNTTlIyZjFGX3JkdllJek1hQ1hyQVlXQ0N4RFNPMU5M?oc=5" target="_blank" rel="noopener">元記事を読む ↗</a>
+        <a href="https://ai.freelance-job.com/cbmibkfv3yxlte5pn6vu_phahgs3pdvuntfzvmgjklizd4zts3cn6mrqrd1zhexevt2dn6ohuxupq7xvcbg2be980gooen6qf6ketsv1rflh3tvzhgk08nrmbfzrw" target="_blank" rel="noopener">元記事を読む ↗</a>
         <div class="footer-actions">
           <button class="ai-btn" onclick="openDeepDive('ai-prompt-dd-2')">🤖 AIで深掘り</button>
-          <button class="memo-btn" data-title="Excelが数式エラーの原因と解決策を表示：Windows版への展開と実務へのインパクト" data-url="https://news.google.com/rss/articles/CBMiaEFVX3lxTE54QURVeFVpblBaVXo2NEhvd0ZUUUt1Y1p2Zks1bGxHMGFNS1QwVnhZRXZNS20tN085WkxSbUozX1p4cHlmR2tMSDNTTlIyZjFGX3JkdllJek1hQ1hyQVlXQ0N4RFNPMU5M?oc=5" onclick="toggleMemo(this)">🔖 メモに追加</button>
+          <button class="memo-btn" data-title="GitHub Copilotのコードレビューコメントをフィルタリング可能に" data-url="https://ai.freelance-job.com/cbmibkfv3yxlte5pn6vu_phahgs3pdvuntfzvmgjklizd4zts3cn6mrqrd1zhexevt2dn6ohuxupq7xvcbg2be980gooen6qf6ketsv1rflh3tvzhgk08nrmbfzrw" onclick="toggleMemo(this)">🔖 メモに追加</button>
         </div>
       </div>
     </article>
@@ -551,26 +557,26 @@
           <div class="card-meta">
             <span class="badge badge-ms">MS小ネタ</span>
           </div>
-          <h3 class="radar-title">Microsoft IntuneのCNAME自動検出が1月に終了へ</h3>
-          <p class="radar-body">Intuneの登録プロセスで長年利用されてきたCNAMEレコードによる自動検出機能が、2026年1月をもって終了を迎えます。今後は適切なDNS設定や代替の登録URLへの移行が急務となります。管理者は自社環境の登録手順に影響がないか、直ちに確認が必要です。</p>
-          <div class="radar-why"><strong>なぜ今話題？：</strong>来年1月の終了期限が目前に迫っており、事前の構成見直しを行わないとデバイスの新規enrollment（登録）に支障をきたすためです。</div>
+          <h3 class="radar-title">Microsoft 365 デスクトップアプリのライセンス認証エラーについて</h3>
+          <p class="radar-body">一時的にM365（Office）デスクトップアプリのライセンス認証でエラーが発生するトラブルが確認された。現在はすでに問題は解消されており、特別な追加対応は不要となっている。管理者はユーザーからの問い合わせに対する一次対応として状況を把握しておくと安心。</p>
+          <div class="radar-why"><strong>なぜ今話題？：</strong>突発的なエラーはヘルプデスクへの問い合わせを急増させるため、既知の不具合としての迅速なキャッチアップが重要であるため。</div>
         </div>
 
         <textarea hidden id="ai-prompt-qr-1">以下のトピックについて、もう少し詳しく教えてください。
 
-【タイトル】Microsoft IntuneのCNAME自動検出が1月に終了へ
+【タイトル】Microsoft 365 デスクトップアプリのライセンス認証エラーについて
 【カテゴリ】MS小ネタ
-【概要】Intuneの登録プロセスで長年利用されてきたCNAMEレコードによる自動検出機能が、2026年1月をもって終了を迎えます。今後は適切なDNS設定や代替の登録URLへの移行が急務となります。管理者は自社環境の登録手順に影響がないか、直ちに確認が必要です。
-【なぜ今話題か】来年1月の終了期限が目前に迫っており、事前の構成見直しを行わないとデバイスの新規enrollment（登録）に支障をきたすためです。
-【元記事URL】https://news.google.com/rss/articles/CBMicEFVX3lxTE90Yk45RHIwM3lRMjdqeU1aTGNVWkwxTnpGM242RGhGb3hQejk2Z1R4S2IxV0k0SjhHX1l2NHYzLWN4ZGpSZ3hhUmFoMjMzakx5S0d0ZGN3dVhNQUtjLUFOTWhLaHlDcE1Pc3MwbktOcm0?oc=5
+【概要】一時的にM365（Office）デスクトップアプリのライセンス認証でエラーが発生するトラブルが確認された。現在はすでに問題は解消されており、特別な追加対応は不要となっている。管理者はユーザーからの問い合わせに対する一次対応として状況を把握しておくと安心。
+【なぜ今話題か】突発的なエラーはヘルプデスクへの問い合わせを急増させるため、既知の不具合としての迅速なキャッチアップが重要であるため。
+【元記事URL】https://news.google.com/rss/articles/CBMidkFVX3lxTE9LSllLZVh5ZzY5TndwN3FiRlprTEFjX0JxRV96ZEFkNXMzQnlVQmROOUxQNWtXZUVOMG9QVlljVE1JdWs3TjRuVE1STnpxb19qTXVCZFkxREpMckUyd2xqOUd4RmE2RzZqWnV3WElKdlA4YzhtM2c?oc=5
 
 前提知識がなくてもわかるように背景を整理したうえで、今後注目すべきポイントを3点挙げてください。</textarea>
 
         <div class="card-footer">
-          <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE90Yk45RHIwM3lRMjdqeU1aTGNVWkwxTnpGM242RGhGb3hQejk2Z1R4S2IxV0k0SjhHX1l2NHYzLWN4ZGpSZ3hhUmFoMjMzakx5S0d0ZGN3dVhNQUtjLUFOTWhLaHlDcE1Pc3MwbktOcm0?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
+          <a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE9LSllLZVh5ZzY5TndwN3FiRlprTEFjX0JxRV96ZEFkNXMzQnlVQmROOUxQNWtXZUVOMG9QVlljVE1JdWs3TjRuVE1STnpxb19qTXVCZFkxREpMckUyd2xqOUd4RmE2RzZqWnV3WElKdlA4YzhtM2c?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
           <div class="footer-actions">
             <button class="ai-btn" onclick="openDeepDive('ai-prompt-qr-1')">🤖 深掘り</button>
-            <button class="memo-btn" data-title="Microsoft IntuneのCNAME自動検出が1月に終了へ" data-url="https://news.google.com/rss/articles/CBMicEFVX3lxTE90Yk45RHIwM3lRMjdqeU1aTGNVWkwxTnpGM242RGhGb3hQejk2Z1R4S2IxV0k0SjhHX1l2NHYzLWN4ZGpSZ3hhUmFoMjMzakx5S0d0ZGN3dVhNQUtjLUFOTWhLaHlDcE1Pc3MwbktOcm0?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
+            <button class="memo-btn" data-title="Microsoft 365 デスクトップアプリのライセンス認証エラーについて" data-url="https://news.google.com/rss/articles/CBMidkFVX3lxTE9LSllLZVh5ZzY5TndwN3FiRlprTEFjX0JxRV96ZEFkNXMzQnlVQmROOUxQNWtXZUVOMG9QVlljVE1JdWs3TjRuVE1STnpxb19qTXVCZFkxREpMckUyd2xqOUd4RmE2RzZqWnV3WElKdlA4YzhtM2c?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
           </div>
         </div>
       </article>
@@ -578,28 +584,28 @@
       <article class="radar-card">
         <div>
           <div class="card-meta">
-            <span class="badge badge-ms">セキュリティ速報</span>
+            <span class="badge badge-ms">MS小ネタ</span>
           </div>
-          <h3 class="radar-title">Microsoft 12月月例セキュリティ更新プログラムの公開</h3>
-          <p class="radar-body">マイクロソフトは12月の月例セキュリティ更新プログラムを公開しました。今回も複数の脆弱性が修正されており、IPA等からも早期の適用が強く呼びかけられています。社内サーバーおよびクライアント端末への迅速なパッチ適用計画が求められます。</p>
-          <div class="radar-why"><strong>なぜ今話題？：</strong>月例の定例パッチ公開に伴い、ゼロデイ脆弱性や活発に悪用されている脆弱性への対策を迅速に行う必要があるためです。</div>
+          <h3 class="radar-title">日本マイクロソフトによる無料セキュリティ診断の相談窓口が開設</h3>
+          <p class="radar-body">日本マイクロソフトが企業向けに無料のセキュリティ診断および相談窓口を開設し、2027年6月末までの長期にわたり受付を実施する。企業のサイバー攻撃対策やインフラの見直しを支援する公式の取り組みとして、セキュリティ体制強化の絶好の機会となる。</p>
+          <div class="radar-why"><strong>なぜ今話題？：</strong>ランサムウェアや巧妙化するサイバー攻撃に対抗するため、外部リソースを活用したセキュリティ診断の重要性が高まっているため。</div>
         </div>
 
         <textarea hidden id="ai-prompt-qr-2">以下のトピックについて、もう少し詳しく教えてください。
 
-【タイトル】Microsoft 12月月例セキュリティ更新プログラムの公開
-【カテゴリ】セキュリティ速報
-【概要】マイクロソフトは12月の月例セキュリティ更新プログラムを公開しました。今回も複数の脆弱性が修正されており、IPA等からも早期の適用が強く呼びかけられています。社内サーバーおよびクライアント端末への迅速なパッチ適用計画が求められます。
-【なぜ今話題か】月例の定例パッチ公開に伴い、ゼロデイ脆弱性や活発に悪用されている脆弱性への対策を迅速に行う必要があるためです。
-【元記事URL】https://news.google.com/rss/articles/CBMiaEFVX3lxTE14TlJTNDRSZlJ6cHNydE1WaVZfV2xjbHhPUklOeFd3aGdRNDVkc2Y1N1pnLTl6YmR3dHVvYnZfcVo5aGxlUFhHTWdwUFptZGdSRkNJdmZvMlVGSmtTOTUyOGc0aHFpT2pK?oc=5
+【タイトル】日本マイクロソフトによる無料セキュリティ診断の相談窓口が開設
+【カテゴリ】MS小ネタ
+【概要】日本マイクロソフトが企業向けに無料のセキュリティ診断および相談窓口を開設し、2027年6月末までの長期にわたり受付を実施する。企業のサイバー攻撃対策やインフラの見直しを支援する公式の取り組みとして、セキュリティ体制強化の絶好の機会となる。
+【なぜ今話題か】ランサムウェアや巧妙化するサイバー攻撃に対抗するため、外部リソースを活用したセキュリティ診断の重要性が高まっているため。
+【元記事URL】https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Wa0tTbGVLb3ktZy1VS0lPdEJNZTdhZVVlazhEU2VJUGFpY3VYa0ZmMGhaOWRwR3JSODNBRzc2TjZpTnVwYnA4MFBuUTNscE5Bc1JfLWw0akljSWp2MFJtb3BoRFl4QQ?oc=5
 
 前提知識がなくてもわかるように背景を整理したうえで、今後注目すべきポイントを3点挙げてください。</textarea>
 
         <div class="card-footer">
-          <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE14TlJTNDRSZlJ6cHNydE1WaVZfV2xjbHhPUklOeFd3aGdRNDVkc2Y1N1pnLTl6YmR3dHVvYnZfcVo5aGxlUFhHTWdwUFptZGdSRkNJdmZvMlVGSmtTOTUyOGc0aHFpT2pK?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
+          <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Wa0tTbGVLb3ktZy1VS0lPdEJNZTdhZVVlazhEU2VJUGFpY3VYa0ZmMGhaOWRwR3JSODNBRzc2TjZpTnVwYnA4MFBuUTNscE5Bc1JfLWw0akljSWp2MFJtb3BoRFl4QQ?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
           <div class="footer-actions">
             <button class="ai-btn" onclick="openDeepDive('ai-prompt-qr-2')">🤖 深掘り</button>
-            <button class="memo-btn" data-title="Microsoft 12月月例セキュリティ更新プログラムの公開" data-url="https://news.google.com/rss/articles/CBMiaEFVX3lxTE14TlJTNDRSZlJ6cHNydE1WaVZfV2xjbHhPUklOeFd3aGdRNDVkc2Y1N1pnLTl6YmR3dHVvYnZfcVo5aGxlUFhHTWdwUFptZGdSRkNJdmZvMlVGSmtTOTUyOGc0aHFpT2pK?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
+            <button class="memo-btn" data-title="日本マイクロソフトによる無料セキュリティ診断の相談窓口が開設" data-url="https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Wa0tTbGVLb3ktZy1VS0lPdEJNZTdhZVVlazhEU2VJUGFpY3VYa0ZmMGhaOWRwR3JSODNBRzc2TjZpTnVwYnA4MFBuUTNscE5Bc1JfLWw0akljSWp2MFJtb3BoRFl4QQ?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
           </div>
         </div>
       </article>
@@ -609,8 +615,8 @@
 
     <div class="section-label">Cross Analysis — 編集長コラム</div>
     <section class="column-card">
-      <h2 class="article-title">エンドポイント管理の自動化と、実務エラー削減が生み出す「攻めのIT」への転換</h2>
-      <p style="margin:0;">本日のニュースでは、IntuneにおけるDDMの導入やCNAME自動検出の終了といったデバイス管理の過渡期と、Excelのエラー自動解説などエンドユーザーの作業効率化を直撃するアップデートが並びました。これらに共通するのは、IT管理者とビジネスパーソンの双方から「ルーティンなトラブルシューティングや手動設定の負荷」を削ぎ落とし、より本質的な業務に集中させようというマイクロソフトの明確な意図です。管理者は基盤の仕様変更（CNAME終了など）に確実に対応しつつ、現場に新しいAI・アシスト機能を安全に定着させる二段構えの運用設計が求められています。</p>
+      <h2 class="article-title">エンドポイントの高度化とAIガバナンス：管理者が直面する新たなフェーズ</h2>
+      <p style="margin:0;">本日はIntuneによるローカルAIエージェントの管理手法や、GitHub Copilotのレビュー効率化といった、AIとエンドポイント管理が深く融合したトピックが目立ちます。もはや管理者は従来のデバイス設定だけでなく、デバイス上で稼働するAIの挙動やコード品質までも統合的にガバナンスする役割を求められています。個別の機能アップデートを追うだけでなく、組織全体のセキュリティと生産性をどうデザインするかという俯瞰的な視点がますます重要になっています。</p>
     </section>
   </main>
 
@@ -683,7 +689,7 @@
     }
 
     function copyMemos() {
-      const lines = ["**📌 気になったトピック (2026/12/13 (Sun))**"];
+      const lines = ["**📌 気になったトピック (2026/12/14 (Mon))**"];
       for (const [title, url] of savedMemos.entries()) {
         lines.push(`- ${title}\n  ${url}`);
       }
