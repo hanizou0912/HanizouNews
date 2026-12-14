@@ -347,7 +347,7 @@
     <div class="header-inner">
       <div class="brand">
         <span class="brand-title">DAILY SIGNAL — MS WORK EDITION</span>
-        <span class="brand-sub">2026/12/14 (Mon) 発行</span>
+        <span class="brand-sub">2026/12/15 (Tue) 発行</span>
       </div>
       <div class="nav-group">
         <a class="tab-link active" href="./work.html">💼 MS仕事用</a>
@@ -366,23 +366,23 @@
       <div class="card-meta">
         <span class="badge badge-ms">Microsoft基盤・セキュリティ</span>
         
-        <span class="tag">#Intune</span>
+        <span class="tag">#Exchange</span>
         
-        <span class="tag">#AIエージェント</span>
+        <span class="tag">#セキュリティ</span>
         
-        <span class="tag">#セキュリティ管理</span>
+        <span class="tag">#脆弱性</span>
         
       </div>
-      <h2 class="article-title">IntuneによるローカルAIエージェントのガバナンスと管理手法</h2>
+      <h2 class="article-title">Exchange Serverの12月2026セキュリティ更新と脆弱性対応の要点</h2>
 
       <div class="block">
         <div class="block-title">📖 これまでのあらすじ・前提</div>
-        <p>近年、社内のエンドポイントデバイス上で動作するローカルAIエージェントの利用が急速に拡大している。従業員はこれらを用いてファイル解析や業務の自動化を行っているが、IT部門にとっては新たなシャドーITや情報漏洩のリスクとなっていた。管理者は、デバイス上のAIがどのようなリソースにアクセスしているかを把握・制御する手段を求められていた。</p>
+        <p>Exchange Server Subscription Edition (SE) に対する継続的なセキュリティアップデートや累積的更新プログラムのリリースが続いています。今回は重大な脆弱性（CVE-2026-145693など）への迅速な対応が求められる局面となっています。オンプレミス環境とハイブリッド環境を維持する組織において、管理者の迅速なパッチ適用が必須です。</p>
       </div>
 
       <div class="block">
         <div class="block-title">🔍 何が起きたか・構造の解説</div>
-        <p>本記事では、Microsoft Intuneを活用して社内デバイス上のローカルAIエージェントを適切にガバナンスする手法が解説されている。Intuneのポリシー設定を利用することで、AIエージェントがアクセスできる社内リポジトリや外部サービスの範囲を制限できる。これにより、生産性の向上とセキュリティガバナンスのバランスを両立させる仕組みが構築可能となる。</p>
+        <p>今回のセキュリティ更新プログラムでは、Exchange Server SEの脆弱性を突いた攻撃リスクを防ぐため、EEMS XML定義ファイルによる自動緩和策などが提供されています。管理者は手動でのアップデート適用だけでなく、自動緩和機能の伝播状況も確認する必要があります。オンプレ環境の維持管理コストとリスク管理の重要性が改めて浮き彫りになっています。</p>
       </div>
 
       <div class="block">
@@ -391,17 +391,17 @@
           
           <div class="flow-step">
             <span class="flow-num">STEP 1</span>
-            エンドポイントでのローカルAIエージェント利用拡大に伴い、情報漏洩や不正アクセスのリスクが顕在化
+            Exchange Serverの脆弱性（CVE-2026-145693）が公表される
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 2</span>
-            Microsoft Intuneを用いてAIエージェントの動作やアクセス権限に対する一元的なポリシー適用を実施
+            Microsoftが緊急のセキュリティ更新プログラムおよび自動緩和XMLを配信
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 3</span>
-            生産性を損なうことなく、企業データへの安全なAI活用とガバナンス体制が確立される
+            管理者が速やかに適用作業を行い、組織のエンドポイントとメールフローを保護する
           </div>
           
         </div>
@@ -410,35 +410,35 @@
       
       <div class="glossary">
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-1-1')">📘 ローカルAIエージェント</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-1-1')">📘 Exchange SE</button>
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-1-2')">📘 ガバナンス</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-1-2')">📘 EEMS XML</button>
         
       </div>
       
       <div id="g-1-1" class="glossary-box">
-        <strong>ローカルAIエージェント：</strong>クラウドではなく手元のデバイス上で動作し、ファイルの分析やタスク自動化を行うAIプログラム。
+        <strong>Exchange SE：</strong>Exchange Server Subscription Edition。従来の永続ライセンスからサブスクリプションモデルへ移行した最新のオンプレミス版Exchange。
       </div>
       
       <div id="g-1-2" class="glossary-box">
-        <strong>ガバナンス：</strong>組織のルールやポリシーに基づいて、システムやデータが適切に管理・統制されている状態のこと。
+        <strong>EEMS XML：</strong>Exchange Emergency Mitigation Service用の定義ファイル。管理者が手動でパッチを当てる前に、自動で脆弱性を一時緩和するための仕組み。
       </div>
       
       
 
       <div class="contrarian">
         <div class="block-title">⚡ 逆張り・リスク・実務上の注意点</div>
-        <p>AIの過度な利用制限は従業員の業務効率を著しく低下させるリスクがあるため、セキュリティと利便性のトレードオフを慎重に見極めたポリシー設計が不可欠である。</p>
+        <p>自動緩和機能に過度に依存すると、根本的なパッチ適用を失念する恐れがあります。定義ファイルの配信を確認しつつ、必ず計画的な累積アップデート（CU）の適用を行いましょう。</p>
       </div>
 
       <textarea hidden id="ai-prompt-dd-1">以下のニュースについて深掘りして壁打ちしたいです。
 
-【タイトル】IntuneによるローカルAIエージェントのガバナンスと管理手法
+【タイトル】Exchange Serverの12月2026セキュリティ更新と脆弱性対応の要点
 【カテゴリ】Microsoft基盤・セキュリティ
-【前提・あらすじ】近年、社内のエンドポイントデバイス上で動作するローカルAIエージェントの利用が急速に拡大している。従業員はこれらを用いてファイル解析や業務の自動化を行っているが、IT部門にとっては新たなシャドーITや情報漏洩のリスクとなっていた。管理者は、デバイス上のAIがどのようなリソースにアクセスしているかを把握・制御する手段を求められていた。
-【構造・要点】本記事では、Microsoft Intuneを活用して社内デバイス上のローカルAIエージェントを適切にガバナンスする手法が解説されている。Intuneのポリシー設定を利用することで、AIエージェントがアクセスできる社内リポジトリや外部サービスの範囲を制限できる。これにより、生産性の向上とセキュリティガバナンスのバランスを両立させる仕組みが構築可能となる。
-【注意点・逆張り視点】AIの過度な利用制限は従業員の業務効率を著しく低下させるリスクがあるため、セキュリティと利便性のトレードオフを慎重に見極めたポリシー設計が不可欠である。
-【元記事URL】https://techcommunity.microsoft.com/t5/intune-customer-success/a-guide-to-governing-local-ai-agents-with-intune/ba-p/4573284
+【前提・あらすじ】Exchange Server Subscription Edition (SE) に対する継続的なセキュリティアップデートや累積的更新プログラムのリリースが続いています。今回は重大な脆弱性（CVE-2026-145693など）への迅速な対応が求められる局面となっています。オンプレミス環境とハイブリッド環境を維持する組織において、管理者の迅速なパッチ適用が必須です。
+【構造・要点】今回のセキュリティ更新プログラムでは、Exchange Server SEの脆弱性を突いた攻撃リスクを防ぐため、EEMS XML定義ファイルによる自動緩和策などが提供されています。管理者は手動でのアップデート適用だけでなく、自動緩和機能の伝播状況も確認する必要があります。オンプレ環境の維持管理コストとリスク管理の重要性が改めて浮き彫りになっています。
+【注意点・逆張り視点】自動緩和機能に過度に依存すると、根本的なパッチ適用を失念する恐れがあります。定義ファイルの配信を確認しつつ、必ず計画的な累積アップデート（CU）の適用を行いましょう。
+【元記事URL】https://techcommunity.microsoft.com/t5/exchange-team-blog/addressing-the-exchange-server-december-2026-vulnerability-cve/ba-p/4579588
 
 上記を踏まえて、以下の観点でさらに踏み込んで解説してください。
 1. エンタープライズ環境（Microsoft 365 / Azure / Intune / Entra ID等）の実務・設計への具体的な影響
@@ -446,10 +446,10 @@
 3. 次に私が深掘り・確認すべき論点（3つ）</textarea>
 
       <div class="card-footer">
-        <a href="https://techcommunity.microsoft.com/t5/intune-customer-success/a-guide-to-governing-local-ai-agents-with-intune/ba-p/4573284" target="_blank" rel="noopener">元記事を読む ↗</a>
+        <a href="https://techcommunity.microsoft.com/t5/exchange-team-blog/addressing-the-exchange-server-december-2026-vulnerability-cve/ba-p/4579588" target="_blank" rel="noopener">元記事を読む ↗</a>
         <div class="footer-actions">
           <button class="ai-btn" onclick="openDeepDive('ai-prompt-dd-1')">🤖 AIで深掘り</button>
-          <button class="memo-btn" data-title="IntuneによるローカルAIエージェントのガバナンスと管理手法" data-url="https://techcommunity.microsoft.com/t5/intune-customer-success/a-guide-to-governing-local-ai-agents-with-intune/ba-p/4573284" onclick="toggleMemo(this)">🔖 メモに追加</button>
+          <button class="memo-btn" data-title="Exchange Serverの12月2026セキュリティ更新と脆弱性対応の要点" data-url="https://techcommunity.microsoft.com/t5/exchange-team-blog/addressing-the-exchange-server-december-2026-vulnerability-cve/ba-p/4579588" onclick="toggleMemo(this)">🔖 メモに追加</button>
         </div>
       </div>
     </article>
@@ -457,25 +457,25 @@
     
     <article class="card">
       <div class="card-meta">
-        <span class="badge badge-ms">Microsoft AI・クラウド</span>
+        <span class="badge badge-ms">Microsoft AI・クラウド・モダンワーク</span>
         
-        <span class="tag">#GitHub Copilot</span>
+        <span class="tag">#Azure</span>
         
-        <span class="tag">#コードレビュー</span>
+        <span class="tag">#クラウド障害</span>
         
-        <span class="tag">#開発効率化</span>
+        <span class="tag">#ストレージ</span>
         
       </div>
-      <h2 class="article-title">GitHub Copilotのコードレビューコメントをフィルタリング可能に</h2>
+      <h2 class="article-title">Microsoft Azureで発生した世界規模のストレージ障害と教訓</h2>
 
       <div class="block">
         <div class="block-title">📖 これまでのあらすじ・前提</div>
-        <p>GitHub Copilotは開発現場におけるコードレビューを強力に支援してきたが、時には些細な指摘や過剰なコメントの「洪水」が発生するという課題があった。開発者は本当に重要な問題点を見落とすリスクを抱えており、ノイズの削減が求められていた。</p>
+        <p>企業の基幹システムやクラウド基盤として広く利用されているMicrosoft Azureにおいて、世界規模の大規模な一時障害が発生しました。データ読み書きの不具合により、日本や韓国リージョンを含む多くのユーザーに深刻な影響が出ています。クラウドの利便性が高い一方で、単一基盤への依存リスクが改めて注目されています。</p>
       </div>
 
       <div class="block">
         <div class="block-title">🔍 何が起きたか・構造の解説</div>
-        <p>今回、GitHub Copilotのコードレビューコメントを一般提供（GA）機能としてフィルタリングできる機能が実装された。これにより、軽微な指摘や重要度の低いコメントを除外し、開発者にとって真に必要な問題点だけを効率的に抽出できるようになる。エンジニアはレビュー対応の負荷を軽減しつつ、コード品質を確実に担保することが可能となる。</p>
+        <p>今回の障害はストレージ基盤およびソフトウェア更新に起因するものとされており、約11時間にわたってサービスの復旧作業が行われました。クラウドサービスは高度に冗長化されているものの、根幹のストレージ層でトラブルが発生すると、広範囲のサービスが連鎖的に停止するという構造的リスクを抱えています。管理者はクラウドの「100%止まらない」という神話を前提にせず、マルチリージョンやバックアップの設計を見直す必要があります。</p>
       </div>
 
       <div class="block">
@@ -484,17 +484,17 @@
           
           <div class="flow-step">
             <span class="flow-num">STEP 1</span>
-            AIによるコードレビューの普及により、膨大な数の軽微な指摘コメントが発生する課題が顕在化
+            Azureのストレージ基盤に関連するソフトウェア更新で不具合が発生
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 2</span>
-            フィルタリング機能の導入により、重要度の高い問題点のみを精度の高く抽出することが可能に
+            世界中のリージョンでデータの読み書きができなくなり、広範囲のサービスが停止
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 3</span>
-            開発チームのノイズが激減し、本質的なコード修正と開発スピードの向上が両立する
+            Microsoftによる復旧作業が順次進められ、約11時間後に正常化を確認
           </div>
           
         </div>
@@ -503,35 +503,35 @@
       
       <div class="glossary">
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-2-1')">📘 GA（一般提供）</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-2-1')">📘 リージョン</button>
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-2-2')">📘 コードレビュー</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-2-2')">📘 ストレージ基盤</button>
         
       </div>
       
       <div id="g-2-1" class="glossary-box">
-        <strong>GA（一般提供）：</strong>プレビュー版ではなく、正式版としてすべてのユーザーが本番環境で利用できる状態のこと。
+        <strong>リージョン：</strong>Azureのデータセンターが配置されている地理的な拠点のこと。独立した複数のリージョンをまたいだ冗長化が障害対策の基本。
       </div>
       
       <div id="g-2-2" class="glossary-box">
-        <strong>コードレビュー：</strong>作成されたプログラムのソースコードを他の開発者やAIが確認し、バグや改善点を見つけ出す作業。
+        <strong>ストレージ基盤：</strong>クラウド上でデータを保存・管理するための最も根幹となるハードウェアおよびソフトウェアのレイヤー。
       </div>
       
       
 
       <div class="contrarian">
         <div class="block-title">⚡ 逆張り・リスク・実務上の注意点</div>
-        <p>フィルタリングの閾値を厳しくしすぎると、将来的にバグにつながる可能性のある潜在的な警告や軽微なスタイル違反を見落とすリスクがある点に注意が必要である。</p>
+        <p>「パブリッククラウドだから災害や障害に強い」という思い込みを捨て、重要ワークロードについては別クラウドやオンプレミスへの退避ルート、あるいはリージョン間冗長化のコスト対効果を再検証する契機とすべきです。</p>
       </div>
 
       <textarea hidden id="ai-prompt-dd-2">以下のニュースについて深掘りして壁打ちしたいです。
 
-【タイトル】GitHub Copilotのコードレビューコメントをフィルタリング可能に
-【カテゴリ】Microsoft AI・クラウド
-【前提・あらすじ】GitHub Copilotは開発現場におけるコードレビューを強力に支援してきたが、時には些細な指摘や過剰なコメントの「洪水」が発生するという課題があった。開発者は本当に重要な問題点を見落とすリスクを抱えており、ノイズの削減が求められていた。
-【構造・要点】今回、GitHub Copilotのコードレビューコメントを一般提供（GA）機能としてフィルタリングできる機能が実装された。これにより、軽微な指摘や重要度の低いコメントを除外し、開発者にとって真に必要な問題点だけを効率的に抽出できるようになる。エンジニアはレビュー対応の負荷を軽減しつつ、コード品質を確実に担保することが可能となる。
-【注意点・逆張り視点】フィルタリングの閾値を厳しくしすぎると、将来的にバグにつながる可能性のある潜在的な警告や軽微なスタイル違反を見落とすリスクがある点に注意が必要である。
-【元記事URL】https://ai.freelance-job.com/cbmibkfv3yxlte5pn6vu_phahgs3pdvuntfzvmgjklizd4zts3cn6mrqrd1zhexevt2dn6ohuxupq7xvcbg2be980gooen6qf6ketsv1rflh3tvzhgk08nrmbfzrw
+【タイトル】Microsoft Azureで発生した世界規模のストレージ障害と教訓
+【カテゴリ】Microsoft AI・クラウド・モダンワーク
+【前提・あらすじ】企業の基幹システムやクラウド基盤として広く利用されているMicrosoft Azureにおいて、世界規模の大規模な一時障害が発生しました。データ読み書きの不具合により、日本や韓国リージョンを含む多くのユーザーに深刻な影響が出ています。クラウドの利便性が高い一方で、単一基盤への依存リスクが改めて注目されています。
+【構造・要点】今回の障害はストレージ基盤およびソフトウェア更新に起因するものとされており、約11時間にわたってサービスの復旧作業が行われました。クラウドサービスは高度に冗長化されているものの、根幹のストレージ層でトラブルが発生すると、広範囲のサービスが連鎖的に停止するという構造的リスクを抱えています。管理者はクラウドの「100%止まらない」という神話を前提にせず、マルチリージョンやバックアップの設計を見直す必要があります。
+【注意点・逆張り視点】「パブリッククラウドだから災害や障害に強い」という思い込みを捨て、重要ワークロードについては別クラウドやオンプレミスへの退避ルート、あるいはリージョン間冗長化のコスト対効果を再検証する契機とすべきです。
+【元記事URL】https://news.google.com/rss/articles/CBMiakFVX3lxTE5wSjlGTFhybTBlbkNXV0tCVXhGVFZtQWt5d1NWMFc4d21SM1dlU2dGTjI4RDhhdW1vU3dkcXpmb3NUT3FfamlWdkdTMndMZTFtaXR0NndYVWRsYjdKOVFmY2RNbG9MMzQtQVE?oc=5
 
 上記を踏まえて、以下の観点でさらに踏み込んで解説してください。
 1. エンタープライズ環境（Microsoft 365 / Azure / Intune / Entra ID等）の実務・設計への具体的な影響
@@ -539,10 +539,10 @@
 3. 次に私が深掘り・確認すべき論点（3つ）</textarea>
 
       <div class="card-footer">
-        <a href="https://ai.freelance-job.com/cbmibkfv3yxlte5pn6vu_phahgs3pdvuntfzvmgjklizd4zts3cn6mrqrd1zhexevt2dn6ohuxupq7xvcbg2be980gooen6qf6ketsv1rflh3tvzhgk08nrmbfzrw" target="_blank" rel="noopener">元記事を読む ↗</a>
+        <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE5wSjlGTFhybTBlbkNXV0tCVXhGVFZtQWt5d1NWMFc4d21SM1dlU2dGTjI4RDhhdW1vU3dkcXpmb3NUT3FfamlWdkdTMndMZTFtaXR0NndYVWRsYjdKOVFmY2RNbG9MMzQtQVE?oc=5" target="_blank" rel="noopener">元記事を読む ↗</a>
         <div class="footer-actions">
           <button class="ai-btn" onclick="openDeepDive('ai-prompt-dd-2')">🤖 AIで深掘り</button>
-          <button class="memo-btn" data-title="GitHub Copilotのコードレビューコメントをフィルタリング可能に" data-url="https://ai.freelance-job.com/cbmibkfv3yxlte5pn6vu_phahgs3pdvuntfzvmgjklizd4zts3cn6mrqrd1zhexevt2dn6ohuxupq7xvcbg2be980gooen6qf6ketsv1rflh3tvzhgk08nrmbfzrw" onclick="toggleMemo(this)">🔖 メモに追加</button>
+          <button class="memo-btn" data-title="Microsoft Azureで発生した世界規模のストレージ障害と教訓" data-url="https://news.google.com/rss/articles/CBMiakFVX3lxTE5wSjlGTFhybTBlbkNXV0tCVXhGVFZtQWt5d1NWMFc4d21SM1dlU2dGTjI4RDhhdW1vU3dkcXpmb3NUT3FfamlWdkdTMndMZTFtaXR0NndYVWRsYjdKOVFmY2RNbG9MMzQtQVE?oc=5" onclick="toggleMemo(this)">🔖 メモに追加</button>
         </div>
       </div>
     </article>
@@ -555,28 +555,28 @@
       <article class="radar-card">
         <div>
           <div class="card-meta">
-            <span class="badge badge-ms">MS小ネタ</span>
+            <span class="badge badge-ms">Microsoft小ネタ</span>
           </div>
-          <h3 class="radar-title">Microsoft 365 デスクトップアプリのライセンス認証エラーについて</h3>
-          <p class="radar-body">一時的にM365（Office）デスクトップアプリのライセンス認証でエラーが発生するトラブルが確認された。現在はすでに問題は解消されており、特別な追加対応は不要となっている。管理者はユーザーからの問い合わせに対する一次対応として状況を把握しておくと安心。</p>
-          <div class="radar-why"><strong>なぜ今話題？：</strong>突発的なエラーはヘルプデスクへの問い合わせを急増させるため、既知の不具合としての迅速なキャッチアップが重要であるため。</div>
+          <h3 class="radar-title">Microsoft IntuneによるWindows Serverの統合管理</h3>
+          <p class="radar-body">Intuneを使って、従来のPCだけでなくWindows Serverも一元管理できる機能が展開されています。クラウド経由でサーバーワークロードを効率的に管理したい管理者にとって注目のアップデートです。</p>
+          <div class="radar-why"><strong>なぜ今話題？：</strong>ハイブリッド環境における管理工数を削減する手段として、クラウドネイティブなサーバー管理の需要が高まっているため。</div>
         </div>
 
         <textarea hidden id="ai-prompt-qr-1">以下のトピックについて、もう少し詳しく教えてください。
 
-【タイトル】Microsoft 365 デスクトップアプリのライセンス認証エラーについて
-【カテゴリ】MS小ネタ
-【概要】一時的にM365（Office）デスクトップアプリのライセンス認証でエラーが発生するトラブルが確認された。現在はすでに問題は解消されており、特別な追加対応は不要となっている。管理者はユーザーからの問い合わせに対する一次対応として状況を把握しておくと安心。
-【なぜ今話題か】突発的なエラーはヘルプデスクへの問い合わせを急増させるため、既知の不具合としての迅速なキャッチアップが重要であるため。
-【元記事URL】https://news.google.com/rss/articles/CBMidkFVX3lxTE9LSllLZVh5ZzY5TndwN3FiRlprTEFjX0JxRV96ZEFkNXMzQnlVQmROOUxQNWtXZUVOMG9QVlljVE1JdWs3TjRuVE1STnpxb19qTXVCZFkxREpMckUyd2xqOUd4RmE2RzZqWnV3WElKdlA4YzhtM2c?oc=5
+【タイトル】Microsoft IntuneによるWindows Serverの統合管理
+【カテゴリ】Microsoft小ネタ
+【概要】Intuneを使って、従来のPCだけでなくWindows Serverも一元管理できる機能が展開されています。クラウド経由でサーバーワークロードを効率的に管理したい管理者にとって注目のアップデートです。
+【なぜ今話題か】ハイブリッド環境における管理工数を削減する手段として、クラウドネイティブなサーバー管理の需要が高まっているため。
+【元記事URL】https://techcommunity.microsoft.com/t5/intune-customer-success/manage-windows-servers-alongside-pcs-with-microsoft-intune/ba-p/4572643
 
 前提知識がなくてもわかるように背景を整理したうえで、今後注目すべきポイントを3点挙げてください。</textarea>
 
         <div class="card-footer">
-          <a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE9LSllLZVh5ZzY5TndwN3FiRlprTEFjX0JxRV96ZEFkNXMzQnlVQmROOUxQNWtXZUVOMG9QVlljVE1JdWs3TjRuVE1STnpxb19qTXVCZFkxREpMckUyd2xqOUd4RmE2RzZqWnV3WElKdlA4YzhtM2c?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
+          <a href="https://techcommunity.microsoft.com/t5/intune-customer-success/manage-windows-servers-alongside-pcs-with-microsoft-intune/ba-p/4572643" target="_blank" rel="noopener">元記事 ↗</a>
           <div class="footer-actions">
             <button class="ai-btn" onclick="openDeepDive('ai-prompt-qr-1')">🤖 深掘り</button>
-            <button class="memo-btn" data-title="Microsoft 365 デスクトップアプリのライセンス認証エラーについて" data-url="https://news.google.com/rss/articles/CBMidkFVX3lxTE9LSllLZVh5ZzY5TndwN3FiRlprTEFjX0JxRV96ZEFkNXMzQnlVQmROOUxQNWtXZUVOMG9QVlljVE1JdWs3TjRuVE1STnpxb19qTXVCZFkxREpMckUyd2xqOUd4RmE2RzZqWnV3WElKdlA4YzhtM2c?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
+            <button class="memo-btn" data-title="Microsoft IntuneによるWindows Serverの統合管理" data-url="https://techcommunity.microsoft.com/t5/intune-customer-success/manage-windows-servers-alongside-pcs-with-microsoft-intune/ba-p/4572643" onclick="toggleMemo(this)">🔖 メモ</button>
           </div>
         </div>
       </article>
@@ -584,28 +584,28 @@
       <article class="radar-card">
         <div>
           <div class="card-meta">
-            <span class="badge badge-ms">MS小ネタ</span>
+            <span class="badge badge-ms">Microsoft小ネタ</span>
           </div>
-          <h3 class="radar-title">日本マイクロソフトによる無料セキュリティ診断の相談窓口が開設</h3>
-          <p class="radar-body">日本マイクロソフトが企業向けに無料のセキュリティ診断および相談窓口を開設し、2027年6月末までの長期にわたり受付を実施する。企業のサイバー攻撃対策やインフラの見直しを支援する公式の取り組みとして、セキュリティ体制強化の絶好の機会となる。</p>
-          <div class="radar-why"><strong>なぜ今話題？：</strong>ランサムウェアや巧妙化するサイバー攻撃に対抗するため、外部リソースを活用したセキュリティ診断の重要性が高まっているため。</div>
+          <h3 class="radar-title">Exchange Onlineでの「Reject Direct Send」一般提供開始</h3>
+          <p class="radar-body">不正なメール送信やスプーフィング対策を強化するため、ダイレクト送信を拒否する機能が一般提供されました。組織のメールセキュリティポリシーを見直す絶好の機会です。</p>
+          <div class="radar-why"><strong>なぜ今話題？：</strong>ビジネスメール詐欺の手口が巧妙化する中、Microsoft 365標準での送信元検証と不正対策の締め付けが厳格化しているため。</div>
         </div>
 
         <textarea hidden id="ai-prompt-qr-2">以下のトピックについて、もう少し詳しく教えてください。
 
-【タイトル】日本マイクロソフトによる無料セキュリティ診断の相談窓口が開設
-【カテゴリ】MS小ネタ
-【概要】日本マイクロソフトが企業向けに無料のセキュリティ診断および相談窓口を開設し、2027年6月末までの長期にわたり受付を実施する。企業のサイバー攻撃対策やインフラの見直しを支援する公式の取り組みとして、セキュリティ体制強化の絶好の機会となる。
-【なぜ今話題か】ランサムウェアや巧妙化するサイバー攻撃に対抗するため、外部リソースを活用したセキュリティ診断の重要性が高まっているため。
-【元記事URL】https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Wa0tTbGVLb3ktZy1VS0lPdEJNZTdhZVVlazhEU2VJUGFpY3VYa0ZmMGhaOWRwR3JSODNBRzc2TjZpTnVwYnA4MFBuUTNscE5Bc1JfLWw0akljSWp2MFJtb3BoRFl4QQ?oc=5
+【タイトル】Exchange Onlineでの「Reject Direct Send」一般提供開始
+【カテゴリ】Microsoft小ネタ
+【概要】不正なメール送信やスプーフィング対策を強化するため、ダイレクト送信を拒否する機能が一般提供されました。組織のメールセキュリティポリシーを見直す絶好の機会です。
+【なぜ今話題か】ビジネスメール詐欺の手口が巧妙化する中、Microsoft 365標準での送信元検証と不正対策の締め付けが厳格化しているため。
+【元記事URL】https://techcommunity.microsoft.com/t5/exchange-team-blog/reject-direct-send-now-generally-available-in-exchange-online/ba-p/4573787
 
 前提知識がなくてもわかるように背景を整理したうえで、今後注目すべきポイントを3点挙げてください。</textarea>
 
         <div class="card-footer">
-          <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Wa0tTbGVLb3ktZy1VS0lPdEJNZTdhZVVlazhEU2VJUGFpY3VYa0ZmMGhaOWRwR3JSODNBRzc2TjZpTnVwYnA4MFBuUTNscE5Bc1JfLWw0akljSWp2MFJtb3BoRFl4QQ?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
+          <a href="https://techcommunity.microsoft.com/t5/exchange-team-blog/reject-direct-send-now-generally-available-in-exchange-online/ba-p/4573787" target="_blank" rel="noopener">元記事 ↗</a>
           <div class="footer-actions">
             <button class="ai-btn" onclick="openDeepDive('ai-prompt-qr-2')">🤖 深掘り</button>
-            <button class="memo-btn" data-title="日本マイクロソフトによる無料セキュリティ診断の相談窓口が開設" data-url="https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Wa0tTbGVLb3ktZy1VS0lPdEJNZTdhZVVlazhEU2VJUGFpY3VYa0ZmMGhaOWRwR3JSODNBRzc2TjZpTnVwYnA4MFBuUTNscE5Bc1JfLWw0akljSWp2MFJtb3BoRFl4QQ?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
+            <button class="memo-btn" data-title="Exchange Onlineでの「Reject Direct Send」一般提供開始" data-url="https://techcommunity.microsoft.com/t5/exchange-team-blog/reject-direct-send-now-generally-available-in-exchange-online/ba-p/4573787" onclick="toggleMemo(this)">🔖 メモ</button>
           </div>
         </div>
       </article>
@@ -615,8 +615,8 @@
 
     <div class="section-label">Cross Analysis — 編集長コラム</div>
     <section class="column-card">
-      <h2 class="article-title">エンドポイントの高度化とAIガバナンス：管理者が直面する新たなフェーズ</h2>
-      <p style="margin:0;">本日はIntuneによるローカルAIエージェントの管理手法や、GitHub Copilotのレビュー効率化といった、AIとエンドポイント管理が深く融合したトピックが目立ちます。もはや管理者は従来のデバイス設定だけでなく、デバイス上で稼働するAIの挙動やコード品質までも統合的にガバナンスする役割を求められています。個別の機能アップデートを追うだけでなく、組織全体のセキュリティと生産性をどうデザインするかという俯瞰的な視点がますます重要になっています。</p>
+      <h2 class="article-title">基盤の強靭性とセキュリティ管理のジレンマ</h2>
+      <p style="margin:0;">本日はExchangeの脆弱性対応やセキュリティ更新という「守りの管理」と、Azureの大規模障害という「クラウドの信頼性の限界」が同時に浮き彫りになりました。どれほど高度なクラウドサービスを利用していても、インフラの根幹でトラブルが起きれば業務は停止します。また、オンプレミス環境であっても迅速なパッチ適用が組織の命運を分けます。単一の仕組みに過度に依存せず、常にリスクヘッジを意識した設計と運用の二段構えが求められています。</p>
     </section>
   </main>
 
@@ -689,7 +689,7 @@
     }
 
     function copyMemos() {
-      const lines = ["**📌 気になったトピック (2026/12/14 (Mon))**"];
+      const lines = ["**📌 気になったトピック (2026/12/15 (Tue))**"];
       for (const [title, url] of savedMemos.entries()) {
         lines.push(`- ${title}\n  ${url}`);
       }
