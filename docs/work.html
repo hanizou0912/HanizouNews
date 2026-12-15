@@ -347,7 +347,7 @@
     <div class="header-inner">
       <div class="brand">
         <span class="brand-title">DAILY SIGNAL — MS WORK EDITION</span>
-        <span class="brand-sub">2026/12/15 (Tue) 発行</span>
+        <span class="brand-sub">2026/12/16 (Wed) 発行</span>
       </div>
       <div class="nav-group">
         <a class="tab-link active" href="./work.html">💼 MS仕事用</a>
@@ -364,25 +364,25 @@
     
     <article class="card">
       <div class="card-meta">
-        <span class="badge badge-ms">Microsoft基盤・セキュリティ</span>
+        <span class="badge badge-ms">Microsoft 基盤・セキュリティ</span>
         
-        <span class="tag">#Exchange</span>
+        <span class="tag">#Intune</span>
         
-        <span class="tag">#セキュリティ</span>
+        <span class="tag">#アプリ管理</span>
         
-        <span class="tag">#脆弱性</span>
+        <span class="tag">#DDM</span>
         
       </div>
-      <h2 class="article-title">Exchange Serverの12月2026セキュリティ更新と脆弱性対応の要点</h2>
+      <h2 class="article-title">Microsoft Intuneに導入された「DDM available app」体験の全貌</h2>
 
       <div class="block">
         <div class="block-title">📖 これまでのあらすじ・前提</div>
-        <p>Exchange Server Subscription Edition (SE) に対する継続的なセキュリティアップデートや累積的更新プログラムのリリースが続いています。今回は重大な脆弱性（CVE-2026-145693など）への迅速な対応が求められる局面となっています。オンプレミス環境とハイブリッド環境を維持する組織において、管理者の迅速なパッチ適用が必須です。</p>
+        <p>Microsoft Intuneにおけるアプリケーション管理は、管理者にとってもエンドユーザーにとっても日々の生産性を左右する極めて重要なワークロードです。従来の仕組みでは、アプリの配布やインストール状態の可視化において、ユーザーが状況を把握しづらい課題がありました。そこで今回、Intuneの管理エクスペリエンスをよりモダンで直感的にする新しい仕組みが展開されることになりました。管理者とエンドユーザーの双方の負担を軽減する実務的なアップデートとして注目を集めています。</p>
       </div>
 
       <div class="block">
         <div class="block-title">🔍 何が起きたか・構造の解説</div>
-        <p>今回のセキュリティ更新プログラムでは、Exchange Server SEの脆弱性を突いた攻撃リスクを防ぐため、EEMS XML定義ファイルによる自動緩和策などが提供されています。管理者は手動でのアップデート適用だけでなく、自動緩和機能の伝播状況も確認する必要があります。オンプレ環境の維持管理コストとリスク管理の重要性が改めて浮き彫りになっています。</p>
+        <p>今回のアップデートの核心は、宣言型デバイス管理（Declarative Device Management: DDM）を活用した利用可能アプリの新しいエクスペリエンスの導入です。デスクトップ等への展開時に、ユーザーが「何がインストール中で、何が準備完了しており、どこに問題があるのか」をリアルタイムかつ高精度に把握できるようになります。単にアプリをプッシュするだけでなく、エンドユーザー側でのセルフサービスインストール体験を大きく改善し、ヘルプデスクへの問い合わせを削減する構造になっています。</p>
       </div>
 
       <div class="block">
@@ -391,17 +391,17 @@
           
           <div class="flow-step">
             <span class="flow-num">STEP 1</span>
-            Exchange Serverの脆弱性（CVE-2026-145693）が公表される
+            IntuneのDDM機能拡張により、クライアント側でのアプリ状態の把握がリアルタイム化される
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 2</span>
-            Microsoftが緊急のセキュリティ更新プログラムおよび自動緩和XMLを配信
+            ユーザー自身がインストール状況やエラーを正確に視認できるようになるため、無駄な再試行が減る
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 3</span>
-            管理者が速やかに適用作業を行い、組織のエンドポイントとメールフローを保護する
+            結果としてヘルプデスクの負荷が軽減され、IT管理者全体の運用効率が飛躍的に向上する
           </div>
           
         </div>
@@ -410,35 +410,35 @@
       
       <div class="glossary">
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-1-1')">📘 Exchange SE</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-1-1')">📘 DDM</button>
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-1-2')">📘 EEMS XML</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-1-2')">📘 ワークロード</button>
         
       </div>
       
       <div id="g-1-1" class="glossary-box">
-        <strong>Exchange SE：</strong>Exchange Server Subscription Edition。従来の永続ライセンスからサブスクリプションモデルへ移行した最新のオンプレミス版Exchange。
+        <strong>DDM：</strong>Declarative Device Managementの略。従来のポーリング方式とは異なり、デバイス側で状態を自律的に管理・同期するモダンな管理プロトコル。
       </div>
       
       <div id="g-1-2" class="glossary-box">
-        <strong>EEMS XML：</strong>Exchange Emergency Mitigation Service用の定義ファイル。管理者が手動でパッチを当てる前に、自動で脆弱性を一時緩和するための仕組み。
+        <strong>ワークロード：</strong>ITインフラやシステムにおいて、処理すべき業務やタスクの総量、または管理領域のこと。
       </div>
       
       
 
       <div class="contrarian">
         <div class="block-title">⚡ 逆張り・リスク・実務上の注意点</div>
-        <p>自動緩和機能に過度に依存すると、根本的なパッチ適用を失念する恐れがあります。定義ファイルの配信を確認しつつ、必ず計画的な累積アップデート（CU）の適用を行いましょう。</p>
+        <p>新しいUIや管理方式の導入直後は、エンドユーザーからの戸惑いの声や、既存のパッケージ配布スクリプトとの予期せぬ競合が発生するリスクがあります。導入にあたっては、まず一部のパイロットグループで挙動を十分に検証することが不可欠です。</p>
       </div>
 
       <textarea hidden id="ai-prompt-dd-1">以下のニュースについて深掘りして壁打ちしたいです。
 
-【タイトル】Exchange Serverの12月2026セキュリティ更新と脆弱性対応の要点
-【カテゴリ】Microsoft基盤・セキュリティ
-【前提・あらすじ】Exchange Server Subscription Edition (SE) に対する継続的なセキュリティアップデートや累積的更新プログラムのリリースが続いています。今回は重大な脆弱性（CVE-2026-145693など）への迅速な対応が求められる局面となっています。オンプレミス環境とハイブリッド環境を維持する組織において、管理者の迅速なパッチ適用が必須です。
-【構造・要点】今回のセキュリティ更新プログラムでは、Exchange Server SEの脆弱性を突いた攻撃リスクを防ぐため、EEMS XML定義ファイルによる自動緩和策などが提供されています。管理者は手動でのアップデート適用だけでなく、自動緩和機能の伝播状況も確認する必要があります。オンプレ環境の維持管理コストとリスク管理の重要性が改めて浮き彫りになっています。
-【注意点・逆張り視点】自動緩和機能に過度に依存すると、根本的なパッチ適用を失念する恐れがあります。定義ファイルの配信を確認しつつ、必ず計画的な累積アップデート（CU）の適用を行いましょう。
-【元記事URL】https://techcommunity.microsoft.com/t5/exchange-team-blog/addressing-the-exchange-server-december-2026-vulnerability-cve/ba-p/4579588
+【タイトル】Microsoft Intuneに導入された「DDM available app」体験の全貌
+【カテゴリ】Microsoft 基盤・セキュリティ
+【前提・あらすじ】Microsoft Intuneにおけるアプリケーション管理は、管理者にとってもエンドユーザーにとっても日々の生産性を左右する極めて重要なワークロードです。従来の仕組みでは、アプリの配布やインストール状態の可視化において、ユーザーが状況を把握しづらい課題がありました。そこで今回、Intuneの管理エクスペリエンスをよりモダンで直感的にする新しい仕組みが展開されることになりました。管理者とエンドユーザーの双方の負担を軽減する実務的なアップデートとして注目を集めています。
+【構造・要点】今回のアップデートの核心は、宣言型デバイス管理（Declarative Device Management: DDM）を活用した利用可能アプリの新しいエクスペリエンスの導入です。デスクトップ等への展開時に、ユーザーが「何がインストール中で、何が準備完了しており、どこに問題があるのか」をリアルタイムかつ高精度に把握できるようになります。単にアプリをプッシュするだけでなく、エンドユーザー側でのセルフサービスインストール体験を大きく改善し、ヘルプデスクへの問い合わせを削減する構造になっています。
+【注意点・逆張り視点】新しいUIや管理方式の導入直後は、エンドユーザーからの戸惑いの声や、既存のパッケージ配布スクリプトとの予期せぬ競合が発生するリスクがあります。導入にあたっては、まず一部のパイロットグループで挙動を十分に検証することが不可欠です。
+【元記事URL】https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-the-new-ddm-available-app-experience-in-microsoft/ba-p/4580816
 
 上記を踏まえて、以下の観点でさらに踏み込んで解説してください。
 1. エンタープライズ環境（Microsoft 365 / Azure / Intune / Entra ID等）の実務・設計への具体的な影響
@@ -446,10 +446,10 @@
 3. 次に私が深掘り・確認すべき論点（3つ）</textarea>
 
       <div class="card-footer">
-        <a href="https://techcommunity.microsoft.com/t5/exchange-team-blog/addressing-the-exchange-server-december-2026-vulnerability-cve/ba-p/4579588" target="_blank" rel="noopener">元記事を読む ↗</a>
+        <a href="https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-the-new-ddm-available-app-experience-in-microsoft/ba-p/4580816" target="_blank" rel="noopener">元記事を読む ↗</a>
         <div class="footer-actions">
           <button class="ai-btn" onclick="openDeepDive('ai-prompt-dd-1')">🤖 AIで深掘り</button>
-          <button class="memo-btn" data-title="Exchange Serverの12月2026セキュリティ更新と脆弱性対応の要点" data-url="https://techcommunity.microsoft.com/t5/exchange-team-blog/addressing-the-exchange-server-december-2026-vulnerability-cve/ba-p/4579588" onclick="toggleMemo(this)">🔖 メモに追加</button>
+          <button class="memo-btn" data-title="Microsoft Intuneに導入された「DDM available app」体験の全貌" data-url="https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-the-new-ddm-available-app-experience-in-microsoft/ba-p/4580816" onclick="toggleMemo(this)">🔖 メモに追加</button>
         </div>
       </div>
     </article>
@@ -459,23 +459,23 @@
       <div class="card-meta">
         <span class="badge badge-ms">Microsoft AI・クラウド・モダンワーク</span>
         
-        <span class="tag">#Azure</span>
+        <span class="tag">#Copilot</span>
         
-        <span class="tag">#クラウド障害</span>
+        <span class="tag">#情報漏えい対策</span>
         
-        <span class="tag">#ストレージ</span>
+        <span class="tag">#セキュリティ</span>
         
       </div>
-      <h2 class="article-title">Microsoft Azureで発生した世界規模のストレージ障害と教訓</h2>
+      <h2 class="article-title">Microsoft Copilotの機密情報参照制限が強化、安全な業務活用の実務</h2>
 
       <div class="block">
         <div class="block-title">📖 これまでのあらすじ・前提</div>
-        <p>企業の基幹システムやクラウド基盤として広く利用されているMicrosoft Azureにおいて、世界規模の大規模な一時障害が発生しました。データ読み書きの不具合により、日本や韓国リージョンを含む多くのユーザーに深刻な影響が出ています。クラウドの利便性が高い一方で、単一基盤への依存リスクが改めて注目されています。</p>
+        <p>組織全体での生成AI活用が急速に進む中、従業員がアクセス可能なあらゆるドキュメントやリポジトリをAIが意図せず参照してしまうリスクが懸念されていました。特にMicrosoft 365 Copilotのような強力なツールでは、過剰なアクセス権限（Over-sharing）がそのままAIのハルシネーションや情報漏えいのリスクに直結するという課題がありました。こうした背景を受け、マイクロソフトはCopilotが参照する機密情報をより厳格にコントロールするための機能強化を発表しました。</p>
       </div>
 
       <div class="block">
         <div class="block-title">🔍 何が起きたか・構造の解説</div>
-        <p>今回の障害はストレージ基盤およびソフトウェア更新に起因するものとされており、約11時間にわたってサービスの復旧作業が行われました。クラウドサービスは高度に冗長化されているものの、根幹のストレージ層でトラブルが発生すると、広範囲のサービスが連鎖的に停止するという構造的リスクを抱えています。管理者はクラウドの「100%止まらない」という神話を前提にせず、マルチリージョンやバックアップの設計を見直す必要があります。</p>
+        <p>今回の機能強化は、AIが社内データ検索時に参照する範囲を管理者がより細かく制限・制御できるようにするものです。SharePointやOneDrive上の機密ラベルやアクセス権のポリシーと密に連携し、特定の機密性の高いファイルやフォルダをCopilotのコンテキストから安全に除外します。これにより、従業員の利便性を損なうことなく、「見せてはいけない情報はAIにも読ませない」というゼロトラストの原則に則ったガバナンス体制を構築できるようになっています。</p>
       </div>
 
       <div class="block">
@@ -484,17 +484,17 @@
           
           <div class="flow-step">
             <span class="flow-num">STEP 1</span>
-            Azureのストレージ基盤に関連するソフトウェア更新で不具合が発生
+            管理者がCopilotの参照範囲に対する機密情報制限ポリシーを明示的に設定する
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 2</span>
-            世界中のリージョンでデータの読み書きができなくなり、広範囲のサービスが停止
+            従業員がCopilotを利用して社内検索や要約を行う際、制限された機密データがAIのプロンプトに混入しなくなる
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 3</span>
-            Microsoftによる復旧作業が順次進められ、約11時間後に正常化を確認
+            意図しない情報露呈やコンプライアンス違反のリスクを未然に防止し、安心して全社展開ができるようになる
           </div>
           
         </div>
@@ -503,35 +503,35 @@
       
       <div class="glossary">
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-2-1')">📘 リージョン</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-2-1')">📘 機密ラベル</button>
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-2-2')">📘 ストレージ基盤</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-2-2')">📘 コンテキスト</button>
         
       </div>
       
       <div id="g-2-1" class="glossary-box">
-        <strong>リージョン：</strong>Azureのデータセンターが配置されている地理的な拠点のこと。独立した複数のリージョンをまたいだ冗長化が障害対策の基本。
+        <strong>機密ラベル：</strong>Microsoft Purviewなどで定義される、ドキュメントの機密性に応じて暗号化やアクセス制限を適用するタグ付け機能。
       </div>
       
       <div id="g-2-2" class="glossary-box">
-        <strong>ストレージ基盤：</strong>クラウド上でデータを保存・管理するための最も根幹となるハードウェアおよびソフトウェアのレイヤー。
+        <strong>コンテキスト：</strong>AIが回答を生成する際に参照する、ユーザーの入力や周辺の文脈・背景データのこと。
       </div>
       
       
 
       <div class="contrarian">
         <div class="block-title">⚡ 逆張り・リスク・実務上の注意点</div>
-        <p>「パブリッククラウドだから災害や障害に強い」という思い込みを捨て、重要ワークロードについては別クラウドやオンプレミスへの退避ルート、あるいはリージョン間冗長化のコスト対効果を再検証する契機とすべきです。</p>
+        <p>制限を厳しくしすぎると、今度は「Copilotが必要な業務データを見つけられない」という利便性の低下を招きます。適切な権限管理とラベル付けの運用ルールが社内で徹底されていない場合、単に機能を入れただけでは形骸化するため注意が必要です。</p>
       </div>
 
       <textarea hidden id="ai-prompt-dd-2">以下のニュースについて深掘りして壁打ちしたいです。
 
-【タイトル】Microsoft Azureで発生した世界規模のストレージ障害と教訓
+【タイトル】Microsoft Copilotの機密情報参照制限が強化、安全な業務活用の実務
 【カテゴリ】Microsoft AI・クラウド・モダンワーク
-【前提・あらすじ】企業の基幹システムやクラウド基盤として広く利用されているMicrosoft Azureにおいて、世界規模の大規模な一時障害が発生しました。データ読み書きの不具合により、日本や韓国リージョンを含む多くのユーザーに深刻な影響が出ています。クラウドの利便性が高い一方で、単一基盤への依存リスクが改めて注目されています。
-【構造・要点】今回の障害はストレージ基盤およびソフトウェア更新に起因するものとされており、約11時間にわたってサービスの復旧作業が行われました。クラウドサービスは高度に冗長化されているものの、根幹のストレージ層でトラブルが発生すると、広範囲のサービスが連鎖的に停止するという構造的リスクを抱えています。管理者はクラウドの「100%止まらない」という神話を前提にせず、マルチリージョンやバックアップの設計を見直す必要があります。
-【注意点・逆張り視点】「パブリッククラウドだから災害や障害に強い」という思い込みを捨て、重要ワークロードについては別クラウドやオンプレミスへの退避ルート、あるいはリージョン間冗長化のコスト対効果を再検証する契機とすべきです。
-【元記事URL】https://news.google.com/rss/articles/CBMiakFVX3lxTE5wSjlGTFhybTBlbkNXV0tCVXhGVFZtQWt5d1NWMFc4d21SM1dlU2dGTjI4RDhhdW1vU3dkcXpmb3NUT3FfamlWdkdTMndMZTFtaXR0NndYVWRsYjdKOVFmY2RNbG9MMzQtQVE?oc=5
+【前提・あらすじ】組織全体での生成AI活用が急速に進む中、従業員がアクセス可能なあらゆるドキュメントやリポジトリをAIが意図せず参照してしまうリスクが懸念されていました。特にMicrosoft 365 Copilotのような強力なツールでは、過剰なアクセス権限（Over-sharing）がそのままAIのハルシネーションや情報漏えいのリスクに直結するという課題がありました。こうした背景を受け、マイクロソフトはCopilotが参照する機密情報をより厳格にコントロールするための機能強化を発表しました。
+【構造・要点】今回の機能強化は、AIが社内データ検索時に参照する範囲を管理者がより細かく制限・制御できるようにするものです。SharePointやOneDrive上の機密ラベルやアクセス権のポリシーと密に連携し、特定の機密性の高いファイルやフォルダをCopilotのコンテキストから安全に除外します。これにより、従業員の利便性を損なうことなく、「見せてはいけない情報はAIにも読ませない」というゼロトラストの原則に則ったガバナンス体制を構築できるようになっています。
+【注意点・逆張り視点】制限を厳しくしすぎると、今度は「Copilotが必要な業務データを見つけられない」という利便性の低下を招きます。適切な権限管理とラベル付けの運用ルールが社内で徹底されていない場合、単に機能を入れただけでは形骸化するため注意が必要です。
+【元記事URL】https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UdlluY001YmtvcnQyaEF5TmRIeUdScGp2bGtvd3lzc09TSVpEWWp5VmJ1VGJVczFER3dkQUl4Wjh6TG1TcDR6RzFsYk85SFdiMVdFWlJNZHo3NmllcUVTNUlQeTYydGcw?oc=5
 
 上記を踏まえて、以下の観点でさらに踏み込んで解説してください。
 1. エンタープライズ環境（Microsoft 365 / Azure / Intune / Entra ID等）の実務・設計への具体的な影響
@@ -539,10 +539,10 @@
 3. 次に私が深掘り・確認すべき論点（3つ）</textarea>
 
       <div class="card-footer">
-        <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE5wSjlGTFhybTBlbkNXV0tCVXhGVFZtQWt5d1NWMFc4d21SM1dlU2dGTjI4RDhhdW1vU3dkcXpmb3NUT3FfamlWdkdTMndMZTFtaXR0NndYVWRsYjdKOVFmY2RNbG9MMzQtQVE?oc=5" target="_blank" rel="noopener">元記事を読む ↗</a>
+        <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UdlluY001YmtvcnQyaEF5TmRIeUdScGp2bGtvd3lzc09TSVpEWWp5VmJ1VGJVczFER3dkQUl4Wjh6TG1TcDR6RzFsYk85SFdiMVdFWlJNZHo3NmllcUVTNUlQeTYydGcw?oc=5" target="_blank" rel="noopener">元記事を読む ↗</a>
         <div class="footer-actions">
           <button class="ai-btn" onclick="openDeepDive('ai-prompt-dd-2')">🤖 AIで深掘り</button>
-          <button class="memo-btn" data-title="Microsoft Azureで発生した世界規模のストレージ障害と教訓" data-url="https://news.google.com/rss/articles/CBMiakFVX3lxTE5wSjlGTFhybTBlbkNXV0tCVXhGVFZtQWt5d1NWMFc4d21SM1dlU2dGTjI4RDhhdW1vU3dkcXpmb3NUT3FfamlWdkdTMndMZTFtaXR0NndYVWRsYjdKOVFmY2RNbG9MMzQtQVE?oc=5" onclick="toggleMemo(this)">🔖 メモに追加</button>
+          <button class="memo-btn" data-title="Microsoft Copilotの機密情報参照制限が強化、安全な業務活用の実務" data-url="https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UdlluY001YmtvcnQyaEF5TmRIeUdScGp2bGtvd3lzc09TSVpEWWp5VmJ1VGJVczFER3dkQUl4Wjh6TG1TcDR6RzFsYk85SFdiMVdFWlJNZHo3NmllcUVTNUlQeTYydGcw?oc=5" onclick="toggleMemo(this)">🔖 メモに追加</button>
         </div>
       </div>
     </article>
@@ -555,28 +555,28 @@
       <article class="radar-card">
         <div>
           <div class="card-meta">
-            <span class="badge badge-ms">Microsoft小ネタ</span>
+            <span class="badge badge-ms">MS小ネタ</span>
           </div>
-          <h3 class="radar-title">Microsoft IntuneによるWindows Serverの統合管理</h3>
-          <p class="radar-body">Intuneを使って、従来のPCだけでなくWindows Serverも一元管理できる機能が展開されています。クラウド経由でサーバーワークロードを効率的に管理したい管理者にとって注目のアップデートです。</p>
-          <div class="radar-why"><strong>なぜ今話題？：</strong>ハイブリッド環境における管理工数を削減する手段として、クラウドネイティブなサーバー管理の需要が高まっているため。</div>
+          <h3 class="radar-title">Microsoft Exchange Online、カスタマイズされたメッセージトレース保持期間の一般提供を発表</h3>
+          <p class="radar-body">Exchange Onlineにおいて、監査やコンプライアンスの法的要件に合わせてメッセージトレース（メールの配送履歴）の保持期間をカスタマイズして長期保存できる機能が正式に一般提供（GA）されることが決定しました。2026年12月30日の適用に向け、厳格な規制要件を持つ組織での対応準備が進められています。トラブルシューティングやセキュリティ調査におけるログの追跡性が大幅に向上します。</p>
+          <div class="radar-why"><strong>なぜ今話題？：</strong>厳格なコンプライアンス義務を負う企業や組織にとって、メール監査ログの保持期間延長は長年の要望であり、運用設計に直接影響するため今押さえておくべき重要トピックです。</div>
         </div>
 
         <textarea hidden id="ai-prompt-qr-1">以下のトピックについて、もう少し詳しく教えてください。
 
-【タイトル】Microsoft IntuneによるWindows Serverの統合管理
-【カテゴリ】Microsoft小ネタ
-【概要】Intuneを使って、従来のPCだけでなくWindows Serverも一元管理できる機能が展開されています。クラウド経由でサーバーワークロードを効率的に管理したい管理者にとって注目のアップデートです。
-【なぜ今話題か】ハイブリッド環境における管理工数を削減する手段として、クラウドネイティブなサーバー管理の需要が高まっているため。
-【元記事URL】https://techcommunity.microsoft.com/t5/intune-customer-success/manage-windows-servers-alongside-pcs-with-microsoft-intune/ba-p/4572643
+【タイトル】Microsoft Exchange Online、カスタマイズされたメッセージトレース保持期間の一般提供を発表
+【カテゴリ】MS小ネタ
+【概要】Exchange Onlineにおいて、監査やコンプライアンスの法的要件に合わせてメッセージトレース（メールの配送履歴）の保持期間をカスタマイズして長期保存できる機能が正式に一般提供（GA）されることが決定しました。2026年12月30日の適用に向け、厳格な規制要件を持つ組織での対応準備が進められています。トラブルシューティングやセキュリティ調査におけるログの追跡性が大幅に向上します。
+【なぜ今話題か】厳格なコンプライアンス義務を負う企業や組織にとって、メール監査ログの保持期間延長は長年の要望であり、運用設計に直接影響するため今押さえておくべき重要トピックです。
+【元記事URL】https://techcommunity.microsoft.com/t5/exchange-team-blog/announcing-general-availability-of-customized-message-trace/ba-p/4581133
 
 前提知識がなくてもわかるように背景を整理したうえで、今後注目すべきポイントを3点挙げてください。</textarea>
 
         <div class="card-footer">
-          <a href="https://techcommunity.microsoft.com/t5/intune-customer-success/manage-windows-servers-alongside-pcs-with-microsoft-intune/ba-p/4572643" target="_blank" rel="noopener">元記事 ↗</a>
+          <a href="https://techcommunity.microsoft.com/t5/exchange-team-blog/announcing-general-availability-of-customized-message-trace/ba-p/4581133" target="_blank" rel="noopener">元記事 ↗</a>
           <div class="footer-actions">
             <button class="ai-btn" onclick="openDeepDive('ai-prompt-qr-1')">🤖 深掘り</button>
-            <button class="memo-btn" data-title="Microsoft IntuneによるWindows Serverの統合管理" data-url="https://techcommunity.microsoft.com/t5/intune-customer-success/manage-windows-servers-alongside-pcs-with-microsoft-intune/ba-p/4572643" onclick="toggleMemo(this)">🔖 メモ</button>
+            <button class="memo-btn" data-title="Microsoft Exchange Online、カスタマイズされたメッセージトレース保持期間の一般提供を発表" data-url="https://techcommunity.microsoft.com/t5/exchange-team-blog/announcing-general-availability-of-customized-message-trace/ba-p/4581133" onclick="toggleMemo(this)">🔖 メモ</button>
           </div>
         </div>
       </article>
@@ -584,28 +584,28 @@
       <article class="radar-card">
         <div>
           <div class="card-meta">
-            <span class="badge badge-ms">Microsoft小ネタ</span>
+            <span class="badge badge-ms">MS小ネタ</span>
           </div>
-          <h3 class="radar-title">Exchange Onlineでの「Reject Direct Send」一般提供開始</h3>
-          <p class="radar-body">不正なメール送信やスプーフィング対策を強化するため、ダイレクト送信を拒否する機能が一般提供されました。組織のメールセキュリティポリシーを見直す絶好の機会です。</p>
-          <div class="radar-why"><strong>なぜ今話題？：</strong>ビジネスメール詐欺の手口が巧妙化する中、Microsoft 365標準での送信元検証と不正対策の締め付けが厳格化しているため。</div>
+          <h3 class="radar-title">OneDriveのCopilotに音声要約機能が追加、ポッドキャスト風への切り替えも可能に</h3>
+          <p class="radar-body">OneDrive上のファイルをMicrosoft Copilotが自動で読み込み、音声形式で要約してくれる新機能が追加されました。単なるテキストの読み上げだけでなく、まるでポッドキャスト番組のように自然な対話形式や要約スタイルに切り替えることができます。移動中やスキマ時間でも音声でドキュメントの内容をキャッチアップできるようになり、情報のインプット効率が劇的に変わります。</p>
+          <div class="radar-why"><strong>なぜ今話題？：</strong>文字ベースの要約から「聴くAI」への進化が進んでおり、忙しいビジネスパーソンの新しい情報収集スタイルとして実務適用のハードルが下がっているためです。</div>
         </div>
 
         <textarea hidden id="ai-prompt-qr-2">以下のトピックについて、もう少し詳しく教えてください。
 
-【タイトル】Exchange Onlineでの「Reject Direct Send」一般提供開始
-【カテゴリ】Microsoft小ネタ
-【概要】不正なメール送信やスプーフィング対策を強化するため、ダイレクト送信を拒否する機能が一般提供されました。組織のメールセキュリティポリシーを見直す絶好の機会です。
-【なぜ今話題か】ビジネスメール詐欺の手口が巧妙化する中、Microsoft 365標準での送信元検証と不正対策の締め付けが厳格化しているため。
-【元記事URL】https://techcommunity.microsoft.com/t5/exchange-team-blog/reject-direct-send-now-generally-available-in-exchange-online/ba-p/4573787
+【タイトル】OneDriveのCopilotに音声要約機能が追加、ポッドキャスト風への切り替えも可能に
+【カテゴリ】MS小ネタ
+【概要】OneDrive上のファイルをMicrosoft Copilotが自動で読み込み、音声形式で要約してくれる新機能が追加されました。単なるテキストの読み上げだけでなく、まるでポッドキャスト番組のように自然な対話形式や要約スタイルに切り替えることができます。移動中やスキマ時間でも音声でドキュメントの内容をキャッチアップできるようになり、情報のインプット効率が劇的に変わります。
+【なぜ今話題か】文字ベースの要約から「聴くAI」への進化が進んでおり、忙しいビジネスパーソンの新しい情報収集スタイルとして実務適用のハードルが下がっているためです。
+【元記事URL】https://news.google.com/rss/articles/CBMiakFVX3lxTE1rT21lbTJLX3I1aEh4Z0JQS1pGTHFsNVc2YzdINDA3NlBSWUV0ZVhFcS10dEFBV2dQek9xajN5MGxmOGNyOG91STc4TlVaYXlLSkhFZC1fN1REODlkMzBScTZfSlVJWmJjdWc?oc=5
 
 前提知識がなくてもわかるように背景を整理したうえで、今後注目すべきポイントを3点挙げてください。</textarea>
 
         <div class="card-footer">
-          <a href="https://techcommunity.microsoft.com/t5/exchange-team-blog/reject-direct-send-now-generally-available-in-exchange-online/ba-p/4573787" target="_blank" rel="noopener">元記事 ↗</a>
+          <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE1rT21lbTJLX3I1aEh4Z0JQS1pGTHFsNVc2YzdINDA3NlBSWUV0ZVhFcS10dEFBV2dQek9xajN5MGxmOGNyOG91STc4TlVaYXlLSkhFZC1fN1REODlkMzBScTZfSlVJWmJjdWc?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
           <div class="footer-actions">
             <button class="ai-btn" onclick="openDeepDive('ai-prompt-qr-2')">🤖 深掘り</button>
-            <button class="memo-btn" data-title="Exchange Onlineでの「Reject Direct Send」一般提供開始" data-url="https://techcommunity.microsoft.com/t5/exchange-team-blog/reject-direct-send-now-generally-available-in-exchange-online/ba-p/4573787" onclick="toggleMemo(this)">🔖 メモ</button>
+            <button class="memo-btn" data-title="OneDriveのCopilotに音声要約機能が追加、ポッドキャスト風への切り替えも可能に" data-url="https://news.google.com/rss/articles/CBMiakFVX3lxTE1rT21lbTJLX3I1aEh4Z0JQS1pGTHFsNVc2YzdINDA3NlBSWUV0ZVhFcS10dEFBV2dQek9xajN5MGxmOGNyOG91STc4TlVaYXlLSkhFZC1fN1REODlkMzBScTZfSlVJWmJjdWc?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
           </div>
         </div>
       </article>
@@ -615,8 +615,8 @@
 
     <div class="section-label">Cross Analysis — 編集長コラム</div>
     <section class="column-card">
-      <h2 class="article-title">基盤の強靭性とセキュリティ管理のジレンマ</h2>
-      <p style="margin:0;">本日はExchangeの脆弱性対応やセキュリティ更新という「守りの管理」と、Azureの大規模障害という「クラウドの信頼性の限界」が同時に浮き彫りになりました。どれほど高度なクラウドサービスを利用していても、インフラの根幹でトラブルが起きれば業務は停止します。また、オンプレミス環境であっても迅速なパッチ適用が組織の命運を分けます。単一の仕組みに過度に依存せず、常にリスクヘッジを意識した設計と運用の二段構えが求められています。</p>
+      <h2 class="article-title">デバイス管理の高度化とAIガバナンスの交差点</h2>
+      <p style="margin:0;">本日のニュースを俯瞰すると、Intuneによるモダンなデバイス・アプリ管理の進化と、CopilotをはじめとするAI機能における情報漏えい対策・ガバナンス強化が表裏一体で進んでいることがわかります。管理者は単に端末をセキュアに保つだけでなく、ローカルAIエージェントやクラウドAIが社内のどのデータにアクセスできるかを厳密に制御する時代に入っています。インフラ管理とAI活用の境界線が曖昧になる中、今後はエンドポイントからクラウド、AIレイヤーまでを一気通貫で設計・統制するアーキテクチャの視点が不可欠となります。</p>
     </section>
   </main>
 
@@ -689,7 +689,7 @@
     }
 
     function copyMemos() {
-      const lines = ["**📌 気になったトピック (2026/12/15 (Tue))**"];
+      const lines = ["**📌 気になったトピック (2026/12/16 (Wed))**"];
       for (const [title, url] of savedMemos.entries()) {
         lines.push(`- ${title}\n  ${url}`);
       }
