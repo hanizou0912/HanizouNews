@@ -347,7 +347,7 @@
     <div class="header-inner">
       <div class="brand">
         <span class="brand-title">DAILY SIGNAL — MS WORK EDITION</span>
-        <span class="brand-sub">2026/12/18 (Fri) 発行</span>
+        <span class="brand-sub">2026/12/19 (Sat) 発行</span>
       </div>
       <div class="nav-group">
         <a class="tab-link active" href="./work.html">💼 MS仕事用</a>
@@ -364,25 +364,25 @@
     
     <article class="card">
       <div class="card-meta">
-        <span class="badge badge-ms">Microsoft 基盤・セキュリティ</span>
+        <span class="badge badge-ms">Microsoft基盤・セキュリティ</span>
         
-        <span class="tag">#Exchange Online</span>
+        <span class="tag">#Intune</span>
         
-        <span class="tag">#SMTP AUTH</span>
+        <span class="tag">#アプリ管理</span>
         
-        <span class="tag">#レガシー認証廃止</span>
+        <span class="tag">#Windows Autopilot</span>
         
       </div>
-      <h2 class="article-title">Exchange OnlineのSMTP AUTH基本認証がまもなく既定で無効化へ、複合機や基幹連携の棚卸しが急務に</h2>
+      <h2 class="article-title">Microsoft Intuneにおける新世代アプリ管理（DDM）とデバイス準備機能の全貌</h2>
 
       <div class="block">
         <div class="block-title">📖 これまでのあらすじ・前提</div>
-        <p>MicrosoftはExchange Onlineのセキュリティ強化を目的に、レガシーな基本認証（IDとパスワードのみによる認証）の廃止を段階的に進めてきました。大半の接続プロトコルでは既に先進認証（OAuth 2.0）への切り替えが完了していますが、複合機や業務システムからのメール送信に使われるSMTP AUTHについては移行猶予が続いていました。しかし、パスワードスプレー攻撃等の標的になりやすい状況を踏まえ、いよいよ既定で無効化されるタイムリミットが迫っています。</p>
+        <p>Microsoft Intuneでは、組織内のデバイスやアプリケーションの効率的なプロビジョニングが管理者の長年の課題でした。特にリモートワーク環境の拡大に伴い、初期セットアップからアプリ配信までの自動化・確実性が強く求められています。こうした背景から、Intuneは宣言型デバイス管理（DDM）を軸とした新しいアプローチへの移行を進めています。管理者は、エンドユーザーの手間を最小限に抑えつつ、一貫したセキュリティポリシーを適用する必要がありました。</p>
       </div>
 
       <div class="block">
         <div class="block-title">🔍 何が起きたか・構造の解説</div>
-        <p>今回の措置により、テナント側で明示的にオプトアウト（許可設定）していない環境では、SMTP AUTHにおける基本認証接続が既定で拒否されるようになります。影響を受けるのは、古いファームウェアの複合機、オンプレミスの監視アラート通知システム、基幹ERPからの自動送信バッチなど、OAuth非対応のレガシーな送信エンドポイントです。管理者はメッセージセンターのアナウンスやサインインログを確認し、先進認証対応のアプリ登録へ移行するか、Exchange Online以外の代替手段（Azure Communication Servicesや直接送信など）へアーキテクチャを再編する必要があります。</p>
+        <p>今回、Intuneにおいて「DDM available app experience」や「Windows Autopilot device preparationのデスクトップオンボーディング」といった新機能が相次いで発表されました。これらは従来のポーリング方式ベースの管理から脱却し、OS側の自律的な状態管理を活用する仕組みへシフトするものです。ユーザーがデスクトップ画面に到達した際、必要なアプリの導入状況が可視化され、セットアップの進行度を直感的に把握できるようになります。結果として、ヘルプデスクへの問い合わせ削減とデバイス展開スピードの劇的な向上が実現します。</p>
       </div>
 
       <div class="block">
@@ -391,17 +391,17 @@
           
           <div class="flow-step">
             <span class="flow-num">STEP 1</span>
-            SMTP AUTHを狙ったクレデンシャル攻撃やなりすまし送信のリスクが依然として高止まりする
+            IntuneがDDM（宣言型デバイス管理）や新しいAutopilot機能を導入
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 2</span>
-            Microsoftがテナント保護のためSMTP AUTH基本認証を既定で一斉無効化する方針を実行する
+            OS側でアプリのインストール状況やポリシーの適用状態を自律的に同期・監視
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 3</span>
-            OAuth未対応の社内複合機やバッチシステムからの重要メール送信が突如失敗するリスクが発生する
+            ユーザーはデスクトップ到達時にセットアップ状況を正確に把握でき、管理負荷が激減
           </div>
           
         </div>
@@ -410,41 +410,35 @@
       
       <div class="glossary">
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-1-1')">📘 SMTP AUTH</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-1-1')">📘 DDM (Declarative Device Management)</button>
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-1-2')">📘 基本認証 (Basic Auth)</button>
-        
-        <button class="chip" onclick="toggleGlossary(this, 'g-1-3')">📘 OAuth 2.0</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-1-2')">📘 Windows Autopilot</button>
         
       </div>
       
       <div id="g-1-1" class="glossary-box">
-        <strong>SMTP AUTH：</strong>メールクライアントやシステムがメールサーバーを経由して外部へメールを送信する際に用いる認証方式。
+        <strong>DDM (Declarative Device Management)：</strong>デバイス側が自らの状態を監視し、クラウドからの指示通りに自律的な管理を行う最新のマネジメント手法。
       </div>
       
       <div id="g-1-2" class="glossary-box">
-        <strong>基本認証 (Basic Auth)：</strong>通信ごとにユーザー名とパスワードを平文（またはBase64）で送信する古い認証方式。多要素認証（MFA）が使えず脆弱とされる。
-      </div>
-      
-      <div id="g-1-3" class="glossary-box">
-        <strong>OAuth 2.0：</strong>ID/パスワードを直接渡さず、トークンを用いてセキュアにアクセス権を認可する現代的な業界標準プロトコル。
+        <strong>Windows Autopilot：</strong>新しいWindowsデバイスをIT管理者が事前に手を加えることなく、インターネット経由で自動キッティング・展開できる仕組み。
       </div>
       
       
 
       <div class="contrarian">
         <div class="block-title">⚡ 逆張り・リスク・実務上の注意点</div>
-        <p>「一時的な緩和策としてテナント単位でSMTP AUTHを再有効化すれば済む」と安易に判断するのは極めて危険です。設定の形骸化を招くだけでなく、条件付きアクセスやMFAの保護対象外となる穴を放置することになり、万一侵入された際のアカウント悪用リスクを抱え続けることになります。</p>
+        <p>新しいDDMや Autopilotの拡張機能は非常に強力ですが、展開初期のプロファイル設計やグループ割り当てを誤ると、大規模な展開時に予期せぬアプリ配信エラーを引き起こすリスクがあります。必ずテストリングで十分な検証を行ってから本番環境へ適用してください。</p>
       </div>
 
       <textarea hidden id="ai-prompt-dd-1">以下のニュースについて深掘りして壁打ちしたいです。
 
-【タイトル】Exchange OnlineのSMTP AUTH基本認証がまもなく既定で無効化へ、複合機や基幹連携の棚卸しが急務に
-【カテゴリ】Microsoft 基盤・セキュリティ
-【前提・あらすじ】MicrosoftはExchange Onlineのセキュリティ強化を目的に、レガシーな基本認証（IDとパスワードのみによる認証）の廃止を段階的に進めてきました。大半の接続プロトコルでは既に先進認証（OAuth 2.0）への切り替えが完了していますが、複合機や業務システムからのメール送信に使われるSMTP AUTHについては移行猶予が続いていました。しかし、パスワードスプレー攻撃等の標的になりやすい状況を踏まえ、いよいよ既定で無効化されるタイムリミットが迫っています。
-【構造・要点】今回の措置により、テナント側で明示的にオプトアウト（許可設定）していない環境では、SMTP AUTHにおける基本認証接続が既定で拒否されるようになります。影響を受けるのは、古いファームウェアの複合機、オンプレミスの監視アラート通知システム、基幹ERPからの自動送信バッチなど、OAuth非対応のレガシーな送信エンドポイントです。管理者はメッセージセンターのアナウンスやサインインログを確認し、先進認証対応のアプリ登録へ移行するか、Exchange Online以外の代替手段（Azure Communication Servicesや直接送信など）へアーキテクチャを再編する必要があります。
-【注意点・逆張り視点】「一時的な緩和策としてテナント単位でSMTP AUTHを再有効化すれば済む」と安易に判断するのは極めて危険です。設定の形骸化を招くだけでなく、条件付きアクセスやMFAの保護対象外となる穴を放置することになり、万一侵入された際のアカウント悪用リスクを抱え続けることになります。
-【元記事URL】https://techcommunity.microsoft.com/t5/exchange-team-blog/reminder-smtp-auth-basic-authentication-will-be-disabled-by/ba-p/4583078
+【タイトル】Microsoft Intuneにおける新世代アプリ管理（DDM）とデバイス準備機能の全貌
+【カテゴリ】Microsoft基盤・セキュリティ
+【前提・あらすじ】Microsoft Intuneでは、組織内のデバイスやアプリケーションの効率的なプロビジョニングが管理者の長年の課題でした。特にリモートワーク環境の拡大に伴い、初期セットアップからアプリ配信までの自動化・確実性が強く求められています。こうした背景から、Intuneは宣言型デバイス管理（DDM）を軸とした新しいアプローチへの移行を進めています。管理者は、エンドユーザーの手間を最小限に抑えつつ、一貫したセキュリティポリシーを適用する必要がありました。
+【構造・要点】今回、Intuneにおいて「DDM available app experience」や「Windows Autopilot device preparationのデスクトップオンボーディング」といった新機能が相次いで発表されました。これらは従来のポーリング方式ベースの管理から脱却し、OS側の自律的な状態管理を活用する仕組みへシフトするものです。ユーザーがデスクトップ画面に到達した際、必要なアプリの導入状況が可視化され、セットアップの進行度を直感的に把握できるようになります。結果として、ヘルプデスクへの問い合わせ削減とデバイス展開スピードの劇的な向上が実現します。
+【注意点・逆張り視点】新しいDDMや Autopilotの拡張機能は非常に強力ですが、展開初期のプロファイル設計やグループ割り当てを誤ると、大規模な展開時に予期せぬアプリ配信エラーを引き起こすリスクがあります。必ずテストリングで十分な検証を行ってから本番環境へ適用してください。
+【元記事URL】https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-the-new-ddm-available-app-experience-in-microsoft/ba-p/4580816
 
 上記を踏まえて、以下の観点でさらに踏み込んで解説してください。
 1. エンタープライズ環境（Microsoft 365 / Azure / Intune / Entra ID等）の実務・設計への具体的な影響
@@ -452,10 +446,10 @@
 3. 次に私が深掘り・確認すべき論点（3つ）</textarea>
 
       <div class="card-footer">
-        <a href="https://techcommunity.microsoft.com/t5/exchange-team-blog/reminder-smtp-auth-basic-authentication-will-be-disabled-by/ba-p/4583078" target="_blank" rel="noopener">元記事を読む ↗</a>
+        <a href="https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-the-new-ddm-available-app-experience-in-microsoft/ba-p/4580816" target="_blank" rel="noopener">元記事を読む ↗</a>
         <div class="footer-actions">
           <button class="ai-btn" onclick="openDeepDive('ai-prompt-dd-1')">🤖 AIで深掘り</button>
-          <button class="memo-btn" data-title="Exchange OnlineのSMTP AUTH基本認証がまもなく既定で無効化へ、複合機や基幹連携の棚卸しが急務に" data-url="https://techcommunity.microsoft.com/t5/exchange-team-blog/reminder-smtp-auth-basic-authentication-will-be-disabled-by/ba-p/4583078" onclick="toggleMemo(this)">🔖 メモに追加</button>
+          <button class="memo-btn" data-title="Microsoft Intuneにおける新世代アプリ管理（DDM）とデバイス準備機能の全貌" data-url="https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-the-new-ddm-available-app-experience-in-microsoft/ba-p/4580816" onclick="toggleMemo(this)">🔖 メモに追加</button>
         </div>
       </div>
     </article>
@@ -463,25 +457,27 @@
     
     <article class="card">
       <div class="card-meta">
-        <span class="badge badge-ms">Microsoft AI・クラウド</span>
+        <span class="badge badge-ms">Microsoft AI・クラウド・モダンワーク</span>
         
-        <span class="tag">#Outlook</span>
+        <span class="tag">#Copilot</span>
         
-        <span class="tag">#M365ロードマップ</span>
+        <span class="tag">#Excel</span>
         
-        <span class="tag">#モダンワーク</span>
+        <span class="tag">#GitHub Copilot</span>
+        
+        <span class="tag">#Microsoft IQ</span>
         
       </div>
-      <h2 class="article-title">クラシックOutlookのサポート期限が2035年まで異例の大幅延長、新Outlook強制切り替え方針が大幅見直し</h2>
+      <h2 class="article-title">ExcelのCopilot個別取り消し機能とGitHub CopilotのMicrosoft IQ統合がもたらす実務の進化</h2>
 
       <div class="block">
         <div class="block-title">📖 これまでのあらすじ・前提</div>
-        <p>MicrosoftはWindows向け「新しいOutlook（New Outlook）」の開発を進め、長年親しまれてきたWin32ベースの「クラシックOutlook」を将来的に置き換える計画を掲げていました。しかし、新OutlookはWeb技術（WebView2）をベースとしているため、従来のCOMアドインやオフラインPST/OST運用、複雑なエンタープライズ機能の互換性に課題が残っていました。大企業の情シス部門からは業務停止を懸念する声が根強く上がっており、移行の難航が続いていました。</p>
+        <p>生成AIの業務利用が急速に進む中、Copilotが自動生成したデータやコードに対して、ユーザーが細かく制御・修正を行いたいというニーズが高まっていました。特にExcelでの一括変更の巻き戻しや、開発現場でのドキュメント参照の煩雑さが、業務効率化のボトルネックとなっていました。Microsoftはこうした現場のフィードバックを受け、各アプリケーションにおけるAIとのインタラクション機能を急速に洗練させています。</p>
       </div>
 
       <div class="block">
         <div class="block-title">🔍 何が起きたか・構造の解説</div>
-        <p>こうしたエンタープライズ顧客の強いフィードバックを受け、MicrosoftはクラシックOutlookのサポート期限を2035年まで延長することを発表しました。これにより、企業ユーザーに対する新Outlookへの強制的な自動切り替えやリプレイス方針は実質的に見送られ、10年以上の並行運用猶予が確保された形です。アドイン開発ベンダーや基幹連携を持つ企業にとっては息の長い移行期間が確保された一方、新旧アーキテクチャの長期二重管理を強いられることになります。</p>
+        <p>今回のアップデートにより、ExcelではCopilotが加えた変更に対して「リクエスト単位での個別取り消し」が可能になり、全変更をやり直す必要がなくなりました。さらに開発者向けには、GitHub CopilotがMicrosoft IQと統合され、Teamsのチャット履歴やWordの仕様書などを直接参照してコード生成を行えるようになっています。これにより、AIが単なる汎用的なアシスタントから、組織内の文脈を深く理解した実務パートナーへと進化しています。</p>
       </div>
 
       <div class="block">
@@ -490,17 +486,17 @@
           
           <div class="flow-step">
             <span class="flow-num">STEP 1</span>
-            新OutlookのCOMアドイン非対応や機能差分に対し、エンタープライズ顧客から強い反発が生じる
+            Microsoftが各Copilotツールに細やかな制御機能（個別取り消しや文脈参照）を実装
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 2</span>
-            Microsoftが方針を転換し、クラシックOutlookのサポート期間を2035年まで長期延長する
+            ユーザーや開発者は、AIの出力を部分的に修正したり組織内データと連携させたりすることが容易になる
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 3</span>
-            企業の短期的な強制移行リスクは回避されたが、社内環境の二重管理とWebアドイン移行の長期化が確定する
+            AIによる作業の信頼性と実用性が飛躍的に向上し、業務への本格導入がさらに加速する
           </div>
           
         </div>
@@ -509,35 +505,35 @@
       
       <div class="glossary">
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-2-1')">📘 クラシックOutlook</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-2-1')">📘 Microsoft IQ</button>
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-2-2')">📘 COMアドイン</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-2-2')">📘 GitHub Copilot</button>
         
       </div>
       
       <div id="g-2-1" class="glossary-box">
-        <strong>クラシックOutlook：</strong>Windows向けデスクトップ版Officeに含まれる、長年利用されてきたWin32ネイティブアーキテクチャのOutlook。
+        <strong>Microsoft IQ：</strong>Microsoft 365上のメール、チャット、ドキュメントなどの組織内データを横断して文脈を理解するAI基盤技術。
       </div>
       
       <div id="g-2-2" class="glossary-box">
-        <strong>COMアドイン：</strong>クラシックOutlookの機能を拡張するためにDLL等で組み込まれるレガシーな拡張機能。新Outlookでは動作しない。
+        <strong>GitHub Copilot：</strong>開発者のコーディングをAIがリアルタイムで補完・支援するプログラミング支援ツール。
       </div>
       
       
 
       <div class="contrarian">
         <div class="block-title">⚡ 逆張り・リスク・実務上の注意点</div>
-        <p>「2035年まで現状維持で問題ない」と捉えるのは早計です。Microsoftの最新AI機能やTeams連携などの先進機能は新OutlookおよびWeb基盤優先で投資されるため、旧版に固執し続けると現場の生産性向上やCopilot活用の恩恵から長期間取り残される技術的負債となります。</p>
+        <p>Copilotの利便性がどれほど向上しても、AIが生成したコードや数値データにはハルシネーション（幻覚）や意図しない変更のリスクが常に残ります。過度な信頼は禁物であり、最終的なレビューと責任は必ず人間が持つ運用ルールが不可欠です。</p>
       </div>
 
       <textarea hidden id="ai-prompt-dd-2">以下のニュースについて深掘りして壁打ちしたいです。
 
-【タイトル】クラシックOutlookのサポート期限が2035年まで異例の大幅延長、新Outlook強制切り替え方針が大幅見直し
-【カテゴリ】Microsoft AI・クラウド
-【前提・あらすじ】MicrosoftはWindows向け「新しいOutlook（New Outlook）」の開発を進め、長年親しまれてきたWin32ベースの「クラシックOutlook」を将来的に置き換える計画を掲げていました。しかし、新OutlookはWeb技術（WebView2）をベースとしているため、従来のCOMアドインやオフラインPST/OST運用、複雑なエンタープライズ機能の互換性に課題が残っていました。大企業の情シス部門からは業務停止を懸念する声が根強く上がっており、移行の難航が続いていました。
-【構造・要点】こうしたエンタープライズ顧客の強いフィードバックを受け、MicrosoftはクラシックOutlookのサポート期限を2035年まで延長することを発表しました。これにより、企業ユーザーに対する新Outlookへの強制的な自動切り替えやリプレイス方針は実質的に見送られ、10年以上の並行運用猶予が確保された形です。アドイン開発ベンダーや基幹連携を持つ企業にとっては息の長い移行期間が確保された一方、新旧アーキテクチャの長期二重管理を強いられることになります。
-【注意点・逆張り視点】「2035年まで現状維持で問題ない」と捉えるのは早計です。Microsoftの最新AI機能やTeams連携などの先進機能は新OutlookおよびWeb基盤優先で投資されるため、旧版に固執し続けると現場の生産性向上やCopilot活用の恩恵から長期間取り残される技術的負債となります。
-【元記事URL】https://news.google.com/rss/articles/CBMijwFBVV95cUxNcFJqY00tblM2YUp0NEtXTmthc0ljdDZwXzczTjNObnVVME5raEsxVkJVXzFEYzJyNFRGajRzbXlab2tUZTdKSnFIV2xuOWF1b052UW5tblhxZU5hejNwTDVmOUdqUUJKMVpPclJKY3N6b2pMRmxCeTFwbnZQZlg4SDRuU3pMR2Nlck84WjhDSQ?oc=5
+【タイトル】ExcelのCopilot個別取り消し機能とGitHub CopilotのMicrosoft IQ統合がもたらす実務の進化
+【カテゴリ】Microsoft AI・クラウド・モダンワーク
+【前提・あらすじ】生成AIの業務利用が急速に進む中、Copilotが自動生成したデータやコードに対して、ユーザーが細かく制御・修正を行いたいというニーズが高まっていました。特にExcelでの一括変更の巻き戻しや、開発現場でのドキュメント参照の煩雑さが、業務効率化のボトルネックとなっていました。Microsoftはこうした現場のフィードバックを受け、各アプリケーションにおけるAIとのインタラクション機能を急速に洗練させています。
+【構造・要点】今回のアップデートにより、ExcelではCopilotが加えた変更に対して「リクエスト単位での個別取り消し」が可能になり、全変更をやり直す必要がなくなりました。さらに開発者向けには、GitHub CopilotがMicrosoft IQと統合され、Teamsのチャット履歴やWordの仕様書などを直接参照してコード生成を行えるようになっています。これにより、AIが単なる汎用的なアシスタントから、組織内の文脈を深く理解した実務パートナーへと進化しています。
+【注意点・逆張り視点】Copilotの利便性がどれほど向上しても、AIが生成したコードや数値データにはハルシネーション（幻覚）や意図しない変更のリスクが常に残ります。過度な信頼は禁物であり、最終的なレビューと責任は必ず人間が持つ運用ルールが不可欠です。
+【元記事URL】https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvcEdQRzdYc1IxdUVuaFRxdTR2YlpGdmJVbklUbXJ4SDRwY1dJRnEyRHNDZ0ppalhpNzNxYVlKcU4xVm9rNE16TzFpbTQxWmZqeHpr?oc=5
 
 上記を踏まえて、以下の観点でさらに踏み込んで解説してください。
 1. エンタープライズ環境（Microsoft 365 / Azure / Intune / Entra ID等）の実務・設計への具体的な影響
@@ -545,10 +541,10 @@
 3. 次に私が深掘り・確認すべき論点（3つ）</textarea>
 
       <div class="card-footer">
-        <a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxNcFJqY00tblM2YUp0NEtXTmthc0ljdDZwXzczTjNObnVVME5raEsxVkJVXzFEYzJyNFRGajRzbXlab2tUZTdKSnFIV2xuOWF1b052UW5tblhxZU5hejNwTDVmOUdqUUJKMVpPclJKY3N6b2pMRmxCeTFwbnZQZlg4SDRuU3pMR2Nlck84WjhDSQ?oc=5" target="_blank" rel="noopener">元記事を読む ↗</a>
+        <a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvcEdQRzdYc1IxdUVuaFRxdTR2YlpGdmJVbklUbXJ4SDRwY1dJRnEyRHNDZ0ppalhpNzNxYVlKcU4xVm9rNE16TzFpbTQxWmZqeHpr?oc=5" target="_blank" rel="noopener">元記事を読む ↗</a>
         <div class="footer-actions">
           <button class="ai-btn" onclick="openDeepDive('ai-prompt-dd-2')">🤖 AIで深掘り</button>
-          <button class="memo-btn" data-title="クラシックOutlookのサポート期限が2035年まで異例の大幅延長、新Outlook強制切り替え方針が大幅見直し" data-url="https://news.google.com/rss/articles/CBMijwFBVV95cUxNcFJqY00tblM2YUp0NEtXTmthc0ljdDZwXzczTjNObnVVME5raEsxVkJVXzFEYzJyNFRGajRzbXlab2tUZTdKSnFIV2xuOWF1b052UW5tblhxZU5hejNwTDVmOUdqUUJKMVpPclJKY3N6b2pMRmxCeTFwbnZQZlg4SDRuU3pMR2Nlck84WjhDSQ?oc=5" onclick="toggleMemo(this)">🔖 メモに追加</button>
+          <button class="memo-btn" data-title="ExcelのCopilot個別取り消し機能とGitHub CopilotのMicrosoft IQ統合がもたらす実務の進化" data-url="https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvcEdQRzdYc1IxdUVuaFRxdTR2YlpGdmJVbklUbXJ4SDRwY1dJRnEyRHNDZ0ppalhpNzNxYVlKcU4xVm9rNE16TzFpbTQxWmZqeHpr?oc=5" onclick="toggleMemo(this)">🔖 メモに追加</button>
         </div>
       </div>
     </article>
@@ -563,26 +559,26 @@
           <div class="card-meta">
             <span class="badge badge-ms">MS小ネタ</span>
           </div>
-          <h3 class="radar-title">Windows Autopilot「デバイス準備」にデスクトップオンボーディング機能が導入</h3>
-          <p class="radar-body">次世代Autopilot（Device Preparation）において、ユーザーがデスクトップ画面に到達した後のアプリ導入進捗を可視化する機能が発表されました。これまで画面が止まっているように見えていたインストール待ちの不安を解消し、業務開始可能なアプリとバックグラウンド処理中アプリの状態が一目で把握できます。キッティング完了までのユーザー体験と問い合わせ削減に直結する改善です。</p>
-          <div class="radar-why"><strong>なぜ今話題？：</strong>Autopilot v2の機能拡充が進んでおり、従来の登録ステータスページ（ESP）からの運用移行を検討する管理者にとって導入障壁を下げる重要アップデートであるため。</div>
+          <h3 class="radar-title">Outlook Classicのサポートが2035年まで延長、新Outlookへの強制移行が一時見送りへ</h3>
+          <p class="radar-body">Microsoftは従来のOutlook Classicから新しいOutlookへの強制切り替えの計画を見直し、サポート期間を2035年まで大幅に延長することを発表しました。アドインの互換性やレガシー機能に依存する企業にとって、移行計画を再検討する時間的余裕が生まれました。</p>
+          <div class="radar-why"><strong>なぜ今話題？：</strong>企業の移行負荷への配慮から方針が大きく転換されたため、IT管理者のスケジュールに直結する重要ニュースです。</div>
         </div>
 
         <textarea hidden id="ai-prompt-qr-1">以下のトピックについて、もう少し詳しく教えてください。
 
-【タイトル】Windows Autopilot「デバイス準備」にデスクトップオンボーディング機能が導入
+【タイトル】Outlook Classicのサポートが2035年まで延長、新Outlookへの強制移行が一時見送りへ
 【カテゴリ】MS小ネタ
-【概要】次世代Autopilot（Device Preparation）において、ユーザーがデスクトップ画面に到達した後のアプリ導入進捗を可視化する機能が発表されました。これまで画面が止まっているように見えていたインストール待ちの不安を解消し、業務開始可能なアプリとバックグラウンド処理中アプリの状態が一目で把握できます。キッティング完了までのユーザー体験と問い合わせ削減に直結する改善です。
-【なぜ今話題か】Autopilot v2の機能拡充が進んでおり、従来の登録ステータスページ（ESP）からの運用移行を検討する管理者にとって導入障壁を下げる重要アップデートであるため。
-【元記事URL】https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-desktop-onboarding-for-windows-autopilot-device/ba-p/4580811
+【概要】Microsoftは従来のOutlook Classicから新しいOutlookへの強制切り替えの計画を見直し、サポート期間を2035年まで大幅に延長することを発表しました。アドインの互換性やレガシー機能に依存する企業にとって、移行計画を再検討する時間的余裕が生まれました。
+【なぜ今話題か】企業の移行負荷への配慮から方針が大きく転換されたため、IT管理者のスケジュールに直結する重要ニュースです。
+【元記事URL】https://news.google.com/rss/articles/CBMijwFBVV95cUxNcFJqY00tblM2YUp0NEtXTmthc0ljdDZwXzczTjNObnVVME5raEsxVkJVXzFEYzJyNFRGajRzbXlab2tUZTdKSnFIV2xuOWF1b052UW5tblhxZU5hejNwTDVmOUdqUUJKMVpPclJKY3N6b2pMRmxCeTFwbnZQZlg4SDRuU3pMR2Nlck84WjhDSQ?oc=5
 
 前提知識がなくてもわかるように背景を整理したうえで、今後注目すべきポイントを3点挙げてください。</textarea>
 
         <div class="card-footer">
-          <a href="https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-desktop-onboarding-for-windows-autopilot-device/ba-p/4580811" target="_blank" rel="noopener">元記事 ↗</a>
+          <a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxNcFJqY00tblM2YUp0NEtXTmthc0ljdDZwXzczTjNObnVVME5raEsxVkJVXzFEYzJyNFRGajRzbXlab2tUZTdKSnFIV2xuOWF1b052UW5tblhxZU5hejNwTDVmOUdqUUJKMVpPclJKY3N6b2pMRmxCeTFwbnZQZlg4SDRuU3pMR2Nlck84WjhDSQ?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
           <div class="footer-actions">
             <button class="ai-btn" onclick="openDeepDive('ai-prompt-qr-1')">🤖 深掘り</button>
-            <button class="memo-btn" data-title="Windows Autopilot「デバイス準備」にデスクトップオンボーディング機能が導入" data-url="https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-desktop-onboarding-for-windows-autopilot-device/ba-p/4580811" onclick="toggleMemo(this)">🔖 メモ</button>
+            <button class="memo-btn" data-title="Outlook Classicのサポートが2035年まで延長、新Outlookへの強制移行が一時見送りへ" data-url="https://news.google.com/rss/articles/CBMijwFBVV95cUxNcFJqY00tblM2YUp0NEtXTmthc0ljdDZwXzczTjNObnVVME5raEsxVkJVXzFEYzJyNFRGajRzbXlab2tUZTdKSnFIV2xuOWF1b052UW5tblhxZU5hejNwTDVmOUdqUUJKMVpPclJKY3N6b2pMRmxCeTFwbnZQZlg4SDRuU3pMR2Nlck84WjhDSQ?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
           </div>
         </div>
       </article>
@@ -592,26 +588,26 @@
           <div class="card-meta">
             <span class="badge badge-ms">MS小ネタ</span>
           </div>
-          <h3 class="radar-title">Microsoft Intuneによる端末ローカルAIエージェントの統制ガイドが公開</h3>
-          <p class="radar-body">管理端末上で社員がローカル実行するAIエージェントやLLMアプリに対し、Intuneを活用して統制を利かせるためのベストプラクティスが提示されました。リポジトリや社内ローカルファイルへの無秩序なアクセスを防ぐため、アプリ保護ポリシーやエンドポイント権限管理を組み合わせた多層防御を提案しています。シャドーAI対策の現場視点ガイドです。</p>
-          <div class="radar-why"><strong>なぜ今話題？：</strong>端末上で動作する自律型AIツールの社内利用が急速に拡大しており、情シス部門によるエンドポイントガバナンス設計のガイドライン策定が急務となっているため。</div>
+          <h3 class="radar-title">Exchange OnlineのSMTP AUTH基本認証がまもなくデフォルトで完全無効化へ</h3>
+          <p class="radar-body">セキュリティ強化の一環として、Exchange OnlineにおけるSMTP AUTHの基本認証（Basic Authentication）がいよいよデフォルトで無効化されるリマインダーが発令されました。古いスキャナーや基幹システムからのメール送信で基本認証を使っている場合は早急なOAuth対応や代替手段の検討が必要です。</p>
+          <div class="radar-why"><strong>なぜ今話題？：</strong>セキュリティインシデント対策として長年予告されてきた仕様変更がいよいよ本格化するため、システム管理者の点検が急務です。</div>
         </div>
 
         <textarea hidden id="ai-prompt-qr-2">以下のトピックについて、もう少し詳しく教えてください。
 
-【タイトル】Microsoft Intuneによる端末ローカルAIエージェントの統制ガイドが公開
+【タイトル】Exchange OnlineのSMTP AUTH基本認証がまもなくデフォルトで完全無効化へ
 【カテゴリ】MS小ネタ
-【概要】管理端末上で社員がローカル実行するAIエージェントやLLMアプリに対し、Intuneを活用して統制を利かせるためのベストプラクティスが提示されました。リポジトリや社内ローカルファイルへの無秩序なアクセスを防ぐため、アプリ保護ポリシーやエンドポイント権限管理を組み合わせた多層防御を提案しています。シャドーAI対策の現場視点ガイドです。
-【なぜ今話題か】端末上で動作する自律型AIツールの社内利用が急速に拡大しており、情シス部門によるエンドポイントガバナンス設計のガイドライン策定が急務となっているため。
-【元記事URL】https://techcommunity.microsoft.com/t5/intune-customer-success/a-guide-to-governing-local-ai-agents-with-intune/ba-p/4573284
+【概要】セキュリティ強化の一環として、Exchange OnlineにおけるSMTP AUTHの基本認証（Basic Authentication）がいよいよデフォルトで無効化されるリマインダーが発令されました。古いスキャナーや基幹システムからのメール送信で基本認証を使っている場合は早急なOAuth対応や代替手段の検討が必要です。
+【なぜ今話題か】セキュリティインシデント対策として長年予告されてきた仕様変更がいよいよ本格化するため、システム管理者の点検が急務です。
+【元記事URL】https://techcommunity.microsoft.com/t5/exchange-team-blog/reminder-smtp-auth-basic-authentication-will-be-disabled-by/ba-p/4583078
 
 前提知識がなくてもわかるように背景を整理したうえで、今後注目すべきポイントを3点挙げてください。</textarea>
 
         <div class="card-footer">
-          <a href="https://techcommunity.microsoft.com/t5/intune-customer-success/a-guide-to-governing-local-ai-agents-with-intune/ba-p/4573284" target="_blank" rel="noopener">元記事 ↗</a>
+          <a href="https://techcommunity.microsoft.com/t5/exchange-team-blog/reminder-smtp-auth-basic-authentication-will-be-disabled-by/ba-p/4583078" target="_blank" rel="noopener">元記事 ↗</a>
           <div class="footer-actions">
             <button class="ai-btn" onclick="openDeepDive('ai-prompt-qr-2')">🤖 深掘り</button>
-            <button class="memo-btn" data-title="Microsoft Intuneによる端末ローカルAIエージェントの統制ガイドが公開" data-url="https://techcommunity.microsoft.com/t5/intune-customer-success/a-guide-to-governing-local-ai-agents-with-intune/ba-p/4573284" onclick="toggleMemo(this)">🔖 メモ</button>
+            <button class="memo-btn" data-title="Exchange OnlineのSMTP AUTH基本認証がまもなくデフォルトで完全無効化へ" data-url="https://techcommunity.microsoft.com/t5/exchange-team-blog/reminder-smtp-auth-basic-authentication-will-be-disabled-by/ba-p/4583078" onclick="toggleMemo(this)">🔖 メモ</button>
           </div>
         </div>
       </article>
@@ -621,8 +617,8 @@
 
     <div class="section-label">Cross Analysis — 編集長コラム</div>
     <section class="column-card">
-      <h2 class="article-title">「最新化の強制」と「現場の実態」がせめぎ合うエンタープライズ運用の現在地</h2>
-      <p style="margin:0;">本日のトピックに共通するのは、クラウドベンダーが推進する「最新規格への強制シフト」と、企業の「レガシー資産・業務継続性」との激しい摩擦です。SMTP AUTH基本認証のようにセキュリティ上の致命的弱点となる領域では妥協なき廃止が進められる一方、Outlookのように現場の業務フローやアドインに深く根ざした領域では異例の10年延長という大幅な歩み寄りが下されました。管理者に求められるのは、ベンダーのロードマップを鵜呑みにした画一的な移行計画ではなく、リスクの緊急度と業務インパクトを切り分けた冷徹な優先順位付けです。エンドポイントでのAIエージェント統制やAutopilotの改善も含め、ガバナンスを効かせつつ現場の摩擦をいかに最小化できるかが今後の情シス設計の成否を分けます。</p>
+      <h2 class="article-title">IT基盤の自動化とAI統合が進む中、管理者に求められる「設計の統制」</h2>
+      <p style="margin:0;">本日はIntuneによるモダンなアプリ管理やAutopilotの拡張、そしてExcelやGitHubにおけるCopilotの機能深化など、クラウドとAIを融合させたアップデートが目立ちます。これらは日々の運用負荷を劇的に軽減する一方で、システム全体の見えない複雑性を高める要因にもなり得ます。Outlookの移行期間延長やSMTP AUTHの無効化といったレガシー整理の動きとあわせ、IT管理者は「どこまでをAIやクラウドに自動化させ、どこを厳格にガバナンスするか」の境界線を再設計する時期にきています。</p>
     </section>
   </main>
 
@@ -695,7 +691,7 @@
     }
 
     function copyMemos() {
-      const lines = ["**📌 気になったトピック (2026/12/18 (Fri))**"];
+      const lines = ["**📌 気になったトピック (2026/12/19 (Sat))**"];
       for (const [title, url] of savedMemos.entries()) {
         lines.push(`- ${title}\n  ${url}`);
       }
