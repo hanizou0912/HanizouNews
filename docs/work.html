@@ -347,7 +347,7 @@
     <div class="header-inner">
       <div class="brand">
         <span class="brand-title">DAILY SIGNAL — MS WORK EDITION</span>
-        <span class="brand-sub">2026/12/19 (Sat) 発行</span>
+        <span class="brand-sub">2026/12/20 (Sun) 発行</span>
       </div>
       <div class="nav-group">
         <a class="tab-link active" href="./work.html">💼 MS仕事用</a>
@@ -364,25 +364,25 @@
     
     <article class="card">
       <div class="card-meta">
-        <span class="badge badge-ms">Microsoft基盤・セキュリティ</span>
+        <span class="badge badge-ms">Microsoft 基盤・セキュリティ</span>
         
         <span class="tag">#Intune</span>
         
-        <span class="tag">#アプリ管理</span>
+        <span class="tag">#DDM</span>
         
-        <span class="tag">#Windows Autopilot</span>
+        <span class="tag">#アプリ配信</span>
         
       </div>
-      <h2 class="article-title">Microsoft Intuneにおける新世代アプリ管理（DDM）とデバイス準備機能の全貌</h2>
+      <h2 class="article-title">Microsoft Intuneに新しい「DDM available app」体験が登場、柔軟なアプリ管理へ</h2>
 
       <div class="block">
         <div class="block-title">📖 これまでのあらすじ・前提</div>
-        <p>Microsoft Intuneでは、組織内のデバイスやアプリケーションの効率的なプロビジョニングが管理者の長年の課題でした。特にリモートワーク環境の拡大に伴い、初期セットアップからアプリ配信までの自動化・確実性が強く求められています。こうした背景から、Intuneは宣言型デバイス管理（DDM）を軸とした新しいアプローチへの移行を進めています。管理者は、エンドユーザーの手間を最小限に抑えつつ、一貫したセキュリティポリシーを適用する必要がありました。</p>
+        <p>Microsoft Intuneにおけるアプリケーション管理は、管理者にとってもエンドユーザーにとっても生産性を左右する極めて重要なワークロードです。これまで、利用可能なアプリの展開やそのステータス表示にはいくつかの制約や改善の余地がありました。近年のクラウド管理への移行加速に伴い、よりスムーズで直感的な管理体験が求められていました。</p>
       </div>
 
       <div class="block">
         <div class="block-title">🔍 何が起きたか・構造の解説</div>
-        <p>今回、Intuneにおいて「DDM available app experience」や「Windows Autopilot device preparationのデスクトップオンボーディング」といった新機能が相次いで発表されました。これらは従来のポーリング方式ベースの管理から脱却し、OS側の自律的な状態管理を活用する仕組みへシフトするものです。ユーザーがデスクトップ画面に到達した際、必要なアプリの導入状況が可視化され、セットアップの進行度を直感的に把握できるようになります。結果として、ヘルプデスクへの問い合わせ削減とデバイス展開スピードの劇的な向上が実現します。</p>
+        <p>今回発表された新しいDDM（Declarative Device Management）を活用した可用アプリ体験により、ユーザーがアプリのインストール状況や必要性をより明確に把握できるようになります。管理者は、デバイス側の自律的な状態管理をベースにしつつ、ユーザーへ的確にアプリを提供することが可能です。これにより、展開時のブラックボックス感が軽減され、トラブルシューティングの効率も向上します。</p>
       </div>
 
       <div class="block">
@@ -391,17 +391,17 @@
           
           <div class="flow-step">
             <span class="flow-num">STEP 1</span>
-            IntuneがDDM（宣言型デバイス管理）や新しいAutopilot機能を導入
+            IntuneでのDDM活用によりデバイス側の自律管理が進化
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 2</span>
-            OS側でアプリのインストール状況やポリシーの適用状態を自律的に同期・監視
+            ユーザーがアプリの導入状況や必要アクションを直感的に把握可能に
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 3</span>
-            ユーザーはデスクトップ到達時にセットアップ状況を正確に把握でき、管理負荷が激減
+            ヘルプデスクへの問い合わせ削減と管理負荷の軽減を実現
           </div>
           
         </div>
@@ -410,34 +410,34 @@
       
       <div class="glossary">
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-1-1')">📘 DDM (Declarative Device Management)</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-1-1')">📘 DDM</button>
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-1-2')">📘 Windows Autopilot</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-1-2')">📘 Intune</button>
         
       </div>
       
       <div id="g-1-1" class="glossary-box">
-        <strong>DDM (Declarative Device Management)：</strong>デバイス側が自らの状態を監視し、クラウドからの指示通りに自律的な管理を行う最新のマネジメント手法。
+        <strong>DDM：</strong>Declarative Device Managementの略。デバイス側が自律的に状態を判断・維持する最新の管理プロトコル。
       </div>
       
       <div id="g-1-2" class="glossary-box">
-        <strong>Windows Autopilot：</strong>新しいWindowsデバイスをIT管理者が事前に手を加えることなく、インターネット経由で自動キッティング・展開できる仕組み。
+        <strong>Intune：</strong>マイクロソフトが提供するクラウドベースのエンドポイント・モバイルデバイス管理（MDM/MAM）サービス。
       </div>
       
       
 
       <div class="contrarian">
         <div class="block-title">⚡ 逆張り・リスク・実務上の注意点</div>
-        <p>新しいDDMや Autopilotの拡張機能は非常に強力ですが、展開初期のプロファイル設計やグループ割り当てを誤ると、大規模な展開時に予期せぬアプリ配信エラーを引き起こすリスクがあります。必ずテストリングで十分な検証を行ってから本番環境へ適用してください。</p>
+        <p>新しい機能やポリシーを導入する際は、既存の割り当てグループやエンドユーザーの体感変化に注意が必要です。事前のパイロット環境での検証を怠ると、予期せぬアプリ配信の遅延やユーザーからの混乱を招くリスクがあります。</p>
       </div>
 
       <textarea hidden id="ai-prompt-dd-1">以下のニュースについて深掘りして壁打ちしたいです。
 
-【タイトル】Microsoft Intuneにおける新世代アプリ管理（DDM）とデバイス準備機能の全貌
-【カテゴリ】Microsoft基盤・セキュリティ
-【前提・あらすじ】Microsoft Intuneでは、組織内のデバイスやアプリケーションの効率的なプロビジョニングが管理者の長年の課題でした。特にリモートワーク環境の拡大に伴い、初期セットアップからアプリ配信までの自動化・確実性が強く求められています。こうした背景から、Intuneは宣言型デバイス管理（DDM）を軸とした新しいアプローチへの移行を進めています。管理者は、エンドユーザーの手間を最小限に抑えつつ、一貫したセキュリティポリシーを適用する必要がありました。
-【構造・要点】今回、Intuneにおいて「DDM available app experience」や「Windows Autopilot device preparationのデスクトップオンボーディング」といった新機能が相次いで発表されました。これらは従来のポーリング方式ベースの管理から脱却し、OS側の自律的な状態管理を活用する仕組みへシフトするものです。ユーザーがデスクトップ画面に到達した際、必要なアプリの導入状況が可視化され、セットアップの進行度を直感的に把握できるようになります。結果として、ヘルプデスクへの問い合わせ削減とデバイス展開スピードの劇的な向上が実現します。
-【注意点・逆張り視点】新しいDDMや Autopilotの拡張機能は非常に強力ですが、展開初期のプロファイル設計やグループ割り当てを誤ると、大規模な展開時に予期せぬアプリ配信エラーを引き起こすリスクがあります。必ずテストリングで十分な検証を行ってから本番環境へ適用してください。
+【タイトル】Microsoft Intuneに新しい「DDM available app」体験が登場、柔軟なアプリ管理へ
+【カテゴリ】Microsoft 基盤・セキュリティ
+【前提・あらすじ】Microsoft Intuneにおけるアプリケーション管理は、管理者にとってもエンドユーザーにとっても生産性を左右する極めて重要なワークロードです。これまで、利用可能なアプリの展開やそのステータス表示にはいくつかの制約や改善の余地がありました。近年のクラウド管理への移行加速に伴い、よりスムーズで直感的な管理体験が求められていました。
+【構造・要点】今回発表された新しいDDM（Declarative Device Management）を活用した可用アプリ体験により、ユーザーがアプリのインストール状況や必要性をより明確に把握できるようになります。管理者は、デバイス側の自律的な状態管理をベースにしつつ、ユーザーへ的確にアプリを提供することが可能です。これにより、展開時のブラックボックス感が軽減され、トラブルシューティングの効率も向上します。
+【注意点・逆張り視点】新しい機能やポリシーを導入する際は、既存の割り当てグループやエンドユーザーの体感変化に注意が必要です。事前のパイロット環境での検証を怠ると、予期せぬアプリ配信の遅延やユーザーからの混乱を招くリスクがあります。
 【元記事URL】https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-the-new-ddm-available-app-experience-in-microsoft/ba-p/4580816
 
 上記を踏まえて、以下の観点でさらに踏み込んで解説してください。
@@ -449,7 +449,7 @@
         <a href="https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-the-new-ddm-available-app-experience-in-microsoft/ba-p/4580816" target="_blank" rel="noopener">元記事を読む ↗</a>
         <div class="footer-actions">
           <button class="ai-btn" onclick="openDeepDive('ai-prompt-dd-1')">🤖 AIで深掘り</button>
-          <button class="memo-btn" data-title="Microsoft Intuneにおける新世代アプリ管理（DDM）とデバイス準備機能の全貌" data-url="https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-the-new-ddm-available-app-experience-in-microsoft/ba-p/4580816" onclick="toggleMemo(this)">🔖 メモに追加</button>
+          <button class="memo-btn" data-title="Microsoft Intuneに新しい「DDM available app」体験が登場、柔軟なアプリ管理へ" data-url="https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-the-new-ddm-available-app-experience-in-microsoft/ba-p/4580816" onclick="toggleMemo(this)">🔖 メモに追加</button>
         </div>
       </div>
     </article>
@@ -459,25 +459,23 @@
       <div class="card-meta">
         <span class="badge badge-ms">Microsoft AI・クラウド・モダンワーク</span>
         
-        <span class="tag">#Copilot</span>
-        
-        <span class="tag">#Excel</span>
-        
         <span class="tag">#GitHub Copilot</span>
         
         <span class="tag">#Microsoft IQ</span>
         
+        <span class="tag">#Teams</span>
+        
       </div>
-      <h2 class="article-title">ExcelのCopilot個別取り消し機能とGitHub CopilotのMicrosoft IQ統合がもたらす実務の進化</h2>
+      <h2 class="article-title">GitHub CopilotがMicrosoft IQと統合、TeamsやWordの社内情報を直接参照してコード生成へ</h2>
 
       <div class="block">
         <div class="block-title">📖 これまでのあらすじ・前提</div>
-        <p>生成AIの業務利用が急速に進む中、Copilotが自動生成したデータやコードに対して、ユーザーが細かく制御・修正を行いたいというニーズが高まっていました。特にExcelでの一括変更の巻き戻しや、開発現場でのドキュメント参照の煩雑さが、業務効率化のボトルネックとなっていました。Microsoftはこうした現場のフィードバックを受け、各アプリケーションにおけるAIとのインタラクション機能を急速に洗練させています。</p>
+        <p>開発現場において、コーディングアシスタントの活用は標準的になっていますが、コードそのものだけでなく「仕様書の意図」や「チャットでの議論内容」をコンテキストとして取り込むことには壁がありました。開発者とビジネス部門のサイロ化が、仕様把握の遅れや手戻りを引き起こす要因となっていました。</p>
       </div>
 
       <div class="block">
         <div class="block-title">🔍 何が起きたか・構造の解説</div>
-        <p>今回のアップデートにより、ExcelではCopilotが加えた変更に対して「リクエスト単位での個別取り消し」が可能になり、全変更をやり直す必要がなくなりました。さらに開発者向けには、GitHub CopilotがMicrosoft IQと統合され、Teamsのチャット履歴やWordの仕様書などを直接参照してコード生成を行えるようになっています。これにより、AIが単なる汎用的なアシスタントから、組織内の文脈を深く理解した実務パートナーへと進化しています。</p>
+        <p>今回の統合により、GitHub CopilotはMicrosoft IQを介してTeamsのチャットログやWordの仕様書などの社内データを直接参照できるようになります。これにより、開発者は開発環境から離れることなく、要件定義の背景や議論された仕様を反映したコードを素早く生成可能になります。AIが単なるコード補完を超え、組織全体のナレッジと結びついた高度なアシスタントへと進化しています。</p>
       </div>
 
       <div class="block">
@@ -486,17 +484,17 @@
           
           <div class="flow-step">
             <span class="flow-num">STEP 1</span>
-            Microsoftが各Copilotツールに細やかな制御機能（個別取り消しや文脈参照）を実装
+            Microsoft IQとGitHub Copilotのデータ連携が実現
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 2</span>
-            ユーザーや開発者は、AIの出力を部分的に修正したり組織内データと連携させたりすることが容易になる
+            TeamsチャットやWord仕様書などのコンテキストをAIが直接取得
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 3</span>
-            AIによる作業の信頼性と実用性が飛躍的に向上し、業務への本格導入がさらに加速する
+            仕様書を探す手間が省け、要件に合致した高精度なコード生成が可能に
           </div>
           
         </div>
@@ -512,28 +510,28 @@
       </div>
       
       <div id="g-2-1" class="glossary-box">
-        <strong>Microsoft IQ：</strong>Microsoft 365上のメール、チャット、ドキュメントなどの組織内データを横断して文脈を理解するAI基盤技術。
+        <strong>Microsoft IQ：</strong>Microsoft 365全体のデータを横断してコンテキストや関係性を理解し、AI活用を支えるインテリジェンス基盤。
       </div>
       
       <div id="g-2-2" class="glossary-box">
-        <strong>GitHub Copilot：</strong>開発者のコーディングをAIがリアルタイムで補完・支援するプログラミング支援ツール。
+        <strong>GitHub Copilot：</strong>AIを活用してコードの補完や生成を行い、開発者の生産性を飛躍的に高めるツール。
       </div>
       
       
 
       <div class="contrarian">
         <div class="block-title">⚡ 逆張り・リスク・実務上の注意点</div>
-        <p>Copilotの利便性がどれほど向上しても、AIが生成したコードや数値データにはハルシネーション（幻覚）や意図しない変更のリスクが常に残ります。過度な信頼は禁物であり、最終的なレビューと責任は必ず人間が持つ運用ルールが不可欠です。</p>
+        <p>社内のあらゆるチャットやドキュメントがコード生成の参照元になるため、アクセス権限の管理が不十分な環境では情報漏洩や不適切な機密データの混入リスクが高まります。事前の適切なアクセス権整理が不可欠です。</p>
       </div>
 
       <textarea hidden id="ai-prompt-dd-2">以下のニュースについて深掘りして壁打ちしたいです。
 
-【タイトル】ExcelのCopilot個別取り消し機能とGitHub CopilotのMicrosoft IQ統合がもたらす実務の進化
+【タイトル】GitHub CopilotがMicrosoft IQと統合、TeamsやWordの社内情報を直接参照してコード生成へ
 【カテゴリ】Microsoft AI・クラウド・モダンワーク
-【前提・あらすじ】生成AIの業務利用が急速に進む中、Copilotが自動生成したデータやコードに対して、ユーザーが細かく制御・修正を行いたいというニーズが高まっていました。特にExcelでの一括変更の巻き戻しや、開発現場でのドキュメント参照の煩雑さが、業務効率化のボトルネックとなっていました。Microsoftはこうした現場のフィードバックを受け、各アプリケーションにおけるAIとのインタラクション機能を急速に洗練させています。
-【構造・要点】今回のアップデートにより、ExcelではCopilotが加えた変更に対して「リクエスト単位での個別取り消し」が可能になり、全変更をやり直す必要がなくなりました。さらに開発者向けには、GitHub CopilotがMicrosoft IQと統合され、Teamsのチャット履歴やWordの仕様書などを直接参照してコード生成を行えるようになっています。これにより、AIが単なる汎用的なアシスタントから、組織内の文脈を深く理解した実務パートナーへと進化しています。
-【注意点・逆張り視点】Copilotの利便性がどれほど向上しても、AIが生成したコードや数値データにはハルシネーション（幻覚）や意図しない変更のリスクが常に残ります。過度な信頼は禁物であり、最終的なレビューと責任は必ず人間が持つ運用ルールが不可欠です。
-【元記事URL】https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvcEdQRzdYc1IxdUVuaFRxdTR2YlpGdmJVbklUbXJ4SDRwY1dJRnEyRHNDZ0ppalhpNzNxYVlKcU4xVm9rNE16TzFpbTQxWmZqeHpr?oc=5
+【前提・あらすじ】開発現場において、コーディングアシスタントの活用は標準的になっていますが、コードそのものだけでなく「仕様書の意図」や「チャットでの議論内容」をコンテキストとして取り込むことには壁がありました。開発者とビジネス部門のサイロ化が、仕様把握の遅れや手戻りを引き起こす要因となっていました。
+【構造・要点】今回の統合により、GitHub CopilotはMicrosoft IQを介してTeamsのチャットログやWordの仕様書などの社内データを直接参照できるようになります。これにより、開発者は開発環境から離れることなく、要件定義の背景や議論された仕様を反映したコードを素早く生成可能になります。AIが単なるコード補完を超え、組織全体のナレッジと結びついた高度なアシスタントへと進化しています。
+【注意点・逆張り視点】社内のあらゆるチャットやドキュメントがコード生成の参照元になるため、アクセス権限の管理が不十分な環境では情報漏洩や不適切な機密データの混入リスクが高まります。事前の適切なアクセス権整理が不可欠です。
+【元記事URL】https://news.google.com/rss/articles/CBMibkFVX3lxTE5MRHcxSGJBR2ozQUI1dDMzcEl4WG1Xei1ZYTYtV3R0dy1CQjVORzlZM29Fb3ZKWlhhZjI0R3dtWkhLbjdrcGZnWWp6TFRMcDBlZVRfMUFUdnhYX1lFOTFucmxtTkZnc3c3bXB2SEFR?oc=5
 
 上記を踏まえて、以下の観点でさらに踏み込んで解説してください。
 1. エンタープライズ環境（Microsoft 365 / Azure / Intune / Entra ID等）の実務・設計への具体的な影響
@@ -541,10 +539,10 @@
 3. 次に私が深掘り・確認すべき論点（3つ）</textarea>
 
       <div class="card-footer">
-        <a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvcEdQRzdYc1IxdUVuaFRxdTR2YlpGdmJVbklUbXJ4SDRwY1dJRnEyRHNDZ0ppalhpNzNxYVlKcU4xVm9rNE16TzFpbTQxWmZqeHpr?oc=5" target="_blank" rel="noopener">元記事を読む ↗</a>
+        <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE5MRHcxSGJBR2ozQUI1dDMzcEl4WG1Xei1ZYTYtV3R0dy1CQjVORzlZM29Fb3ZKWlhhZjI0R3dtWkhLbjdrcGZnWWp6TFRMcDBlZVRfMUFUdnhYX1lFOTFucmxtTkZnc3c3bXB2SEFR?oc=5" target="_blank" rel="noopener">元記事を読む ↗</a>
         <div class="footer-actions">
           <button class="ai-btn" onclick="openDeepDive('ai-prompt-dd-2')">🤖 AIで深掘り</button>
-          <button class="memo-btn" data-title="ExcelのCopilot個別取り消し機能とGitHub CopilotのMicrosoft IQ統合がもたらす実務の進化" data-url="https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvcEdQRzdYc1IxdUVuaFRxdTR2YlpGdmJVbklUbXJ4SDRwY1dJRnEyRHNDZ0ppalhpNzNxYVlKcU4xVm9rNE16TzFpbTQxWmZqeHpr?oc=5" onclick="toggleMemo(this)">🔖 メモに追加</button>
+          <button class="memo-btn" data-title="GitHub CopilotがMicrosoft IQと統合、TeamsやWordの社内情報を直接参照してコード生成へ" data-url="https://news.google.com/rss/articles/CBMibkFVX3lxTE5MRHcxSGJBR2ozQUI1dDMzcEl4WG1Xei1ZYTYtV3R0dy1CQjVORzlZM29Fb3ZKWlhhZjI0R3dtWkhLbjdrcGZnWWp6TFRMcDBlZVRfMUFUdnhYX1lFOTFucmxtTkZnc3c3bXB2SEFR?oc=5" onclick="toggleMemo(this)">🔖 メモに追加</button>
         </div>
       </div>
     </article>
@@ -557,28 +555,28 @@
       <article class="radar-card">
         <div>
           <div class="card-meta">
-            <span class="badge badge-ms">MS小ネタ</span>
+            <span class="badge badge-ms">セキュリティ・脅威</span>
           </div>
-          <h3 class="radar-title">Outlook Classicのサポートが2035年まで延長、新Outlookへの強制移行が一時見送りへ</h3>
-          <p class="radar-body">Microsoftは従来のOutlook Classicから新しいOutlookへの強制切り替えの計画を見直し、サポート期間を2035年まで大幅に延長することを発表しました。アドインの互換性やレガシー機能に依存する企業にとって、移行計画を再検討する時間的余裕が生まれました。</p>
-          <div class="radar-why"><strong>なぜ今話題？：</strong>企業の移行負荷への配慮から方針が大きく転換されたため、IT管理者のスケジュールに直結する重要ニュースです。</div>
+          <h3 class="radar-title">M365を狙うフィッシングキット「Hostile Harbor」が確認、短時間でMFA突破の危険性</h3>
+          <p class="radar-body">Microsoft 365の認証情報を狙う新たなフィッシングキット「Hostile Harbor」の観測が報じられました。多数の組織やIDに対して短時間での不正ログインおよびMFA（多要素認証）の登録成功が確認されています。高度化する標的型攻撃に対して、条件付きアクセスやフィッシング耐性のある認証方式の徹底が急務となっています。</p>
+          <div class="radar-why"><strong>なぜ今話題？：</strong>巧妙な攻撃手法による認証突破リスクが現実化しており、管理者が直ちに対策状況を見直すべき重大なインシデントトレンドだからです。</div>
         </div>
 
         <textarea hidden id="ai-prompt-qr-1">以下のトピックについて、もう少し詳しく教えてください。
 
-【タイトル】Outlook Classicのサポートが2035年まで延長、新Outlookへの強制移行が一時見送りへ
-【カテゴリ】MS小ネタ
-【概要】Microsoftは従来のOutlook Classicから新しいOutlookへの強制切り替えの計画を見直し、サポート期間を2035年まで大幅に延長することを発表しました。アドインの互換性やレガシー機能に依存する企業にとって、移行計画を再検討する時間的余裕が生まれました。
-【なぜ今話題か】企業の移行負荷への配慮から方針が大きく転換されたため、IT管理者のスケジュールに直結する重要ニュースです。
-【元記事URL】https://news.google.com/rss/articles/CBMijwFBVV95cUxNcFJqY00tblM2YUp0NEtXTmthc0ljdDZwXzczTjNObnVVME5raEsxVkJVXzFEYzJyNFRGajRzbXlab2tUZTdKSnFIV2xuOWF1b052UW5tblhxZU5hejNwTDVmOUdqUUJKMVpPclJKY3N6b2pMRmxCeTFwbnZQZlg4SDRuU3pMR2Nlck84WjhDSQ?oc=5
+【タイトル】M365を狙うフィッシングキット「Hostile Harbor」が確認、短時間でMFA突破の危険性
+【カテゴリ】セキュリティ・脅威
+【概要】Microsoft 365の認証情報を狙う新たなフィッシングキット「Hostile Harbor」の観測が報じられました。多数の組織やIDに対して短時間での不正ログインおよびMFA（多要素認証）の登録成功が確認されています。高度化する標的型攻撃に対して、条件付きアクセスやフィッシング耐性のある認証方式の徹底が急務となっています。
+【なぜ今話題か】巧妙な攻撃手法による認証突破リスクが現実化しており、管理者が直ちに対策状況を見直すべき重大なインシデントトレンドだからです。
+【元記事URL】https://news.google.com/rss/articles/CBMminAFBVV95cUxNRjIwdHc2UWFIb0VVQUZWbFYzcFNMNlo4MU56bFNRWjFjVnNKeDE4WFZvN0NvVlozaFNiaDc3WkMweXk0dzRWMjNvX3YtZGp0alZNMUs4cFJQWDlHc29SSkozTjBsVjlfcktxSjBwSEwwY0xMTzlIbGNaUzJLdVV0STZRMnVucjhTN0RVV1U0VmRNcE5vbTVxdFVKQXU?oc=5
 
 前提知識がなくてもわかるように背景を整理したうえで、今後注目すべきポイントを3点挙げてください。</textarea>
 
         <div class="card-footer">
-          <a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxNcFJqY00tblM2YUp0NEtXTmthc0ljdDZwXzczTjNObnVVME5raEsxVkJVXzFEYzJyNFRGajRzbXlab2tUZTdKSnFIV2xuOWF1b052UW5tblhxZU5hejNwTDVmOUdqUUJKMVpPclJKY3N6b2pMRmxCeTFwbnZQZlg4SDRuU3pMR2Nlck84WjhDSQ?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
+          <a href="https://news.google.com/rss/articles/CBMminAFBVV95cUxNRjIwdHc2UWFIb0VVQUZWbFYzcFNMNlo4MU56bFNRWjFjVnNKeDE4WFZvN0NvVlozaFNiaDc3WkMweXk0dzRWMjNvX3YtZGp0alZNMUs4cFJQWDlHc29SSkozTjBsVjlfcktxSjBwSEwwY0xMTzlIbGNaUzJLdVV0STZRMnVucjhTN0RVV1U0VmRNcE5vbTVxdFVKQXU?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
           <div class="footer-actions">
             <button class="ai-btn" onclick="openDeepDive('ai-prompt-qr-1')">🤖 深掘り</button>
-            <button class="memo-btn" data-title="Outlook Classicのサポートが2035年まで延長、新Outlookへの強制移行が一時見送りへ" data-url="https://news.google.com/rss/articles/CBMijwFBVV95cUxNcFJqY00tblM2YUp0NEtXTmthc0ljdDZwXzczTjNObnVVME5raEsxVkJVXzFEYzJyNFRGajRzbXlab2tUZTdKSnFIV2xuOWF1b052UW5tblhxZU5hejNwTDVmOUdqUUJKMVpPclJKY3N6b2pMRmxCeTFwbnZQZlg4SDRuU3pMR2Nlck84WjhDSQ?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
+            <button class="memo-btn" data-title="M365を狙うフィッシングキット「Hostile Harbor」が確認、短時間でMFA突破の危険性" data-url="https://news.google.com/rss/articles/CBMminAFBVV95cUxNRjIwdHc2UWFIb0VVQUZWbFYzcFNMNlo4MU56bFNRWjFjVnNKeDE4WFZvN0NvVlozaFNiaDc3WkMweXk0dzRWMjNvX3YtZGp0alZNMUs4cFJQWDlHc29SSkozTjBsVjlfcktxSjBwSEwwY0xMTzlIbGNaUzJLdVV0STZRMnVucjhTN0RVV1U0VmRNcE5vbTVxdFVKQXU?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
           </div>
         </div>
       </article>
@@ -586,28 +584,28 @@
       <article class="radar-card">
         <div>
           <div class="card-meta">
-            <span class="badge badge-ms">MS小ネタ</span>
+            <span class="badge badge-ms">アップデート・運用</span>
           </div>
-          <h3 class="radar-title">Exchange OnlineのSMTP AUTH基本認証がまもなくデフォルトで完全無効化へ</h3>
-          <p class="radar-body">セキュリティ強化の一環として、Exchange OnlineにおけるSMTP AUTHの基本認証（Basic Authentication）がいよいよデフォルトで無効化されるリマインダーが発令されました。古いスキャナーや基幹システムからのメール送信で基本認証を使っている場合は早急なOAuth対応や代替手段の検討が必要です。</p>
-          <div class="radar-why"><strong>なぜ今話題？：</strong>セキュリティインシデント対策として長年予告されてきた仕様変更がいよいよ本格化するため、システム管理者の点検が急務です。</div>
+          <h3 class="radar-title">米シティがマイクロソフトの目標株価を引き下げ、短期的なAI懸念と中長期の展望</h3>
+          <p class="radar-body">米シティがマイクロソフトの目標株価を650ドルに引き下げたと報じられました。短期的なAI関連の投資負担や懸念が意識されているものの、2027年通期にかけての上昇余地自体は維持されています。巨額のAI投資とリターンのバランスを巡る市場の評価が引き続き注目を集めています。</p>
+          <div class="radar-why"><strong>なぜ今話題？：</strong>ビッグテックのAI投資フェーズにおける市場の冷静な見方と、今後の株価動向を占う上で重要な金融アナリストの見解だからです。</div>
         </div>
 
         <textarea hidden id="ai-prompt-qr-2">以下のトピックについて、もう少し詳しく教えてください。
 
-【タイトル】Exchange OnlineのSMTP AUTH基本認証がまもなくデフォルトで完全無効化へ
-【カテゴリ】MS小ネタ
-【概要】セキュリティ強化の一環として、Exchange OnlineにおけるSMTP AUTHの基本認証（Basic Authentication）がいよいよデフォルトで無効化されるリマインダーが発令されました。古いスキャナーや基幹システムからのメール送信で基本認証を使っている場合は早急なOAuth対応や代替手段の検討が必要です。
-【なぜ今話題か】セキュリティインシデント対策として長年予告されてきた仕様変更がいよいよ本格化するため、システム管理者の点検が急務です。
-【元記事URL】https://techcommunity.microsoft.com/t5/exchange-team-blog/reminder-smtp-auth-basic-authentication-will-be-disabled-by/ba-p/4583078
+【タイトル】米シティがマイクロソフトの目標株価を引き下げ、短期的なAI懸念と中長期の展望
+【カテゴリ】アップデート・運用
+【概要】米シティがマイクロソフトの目標株価を650ドルに引き下げたと報じられました。短期的なAI関連の投資負担や懸念が意識されているものの、2027年通期にかけての上昇余地自体は維持されています。巨額のAI投資とリターンのバランスを巡る市場の評価が引き続き注目を集めています。
+【なぜ今話題か】ビッグテックのAI投資フェーズにおける市場の冷静な見方と、今後の株価動向を占う上で重要な金融アナリストの見解だからです。
+【元記事URL】https://news.google.com/rss/articles/CBMidEFVX3lxTE1fZ1VqYUdGNkhUeWljNFF5dklZYXNtSUhrV0g5R1VDckhEaUMybmdzUmVOZmlvLV9LZ05JNnVyWVM5MVdwaklpLTJyLVdIQm5zRjNSd3JyeE9CcDMyM1lHeEpmQVRxSXZMRmIwY0d1WG1YZHJ5?oc=5
 
 前提知識がなくてもわかるように背景を整理したうえで、今後注目すべきポイントを3点挙げてください。</textarea>
 
         <div class="card-footer">
-          <a href="https://techcommunity.microsoft.com/t5/exchange-team-blog/reminder-smtp-auth-basic-authentication-will-be-disabled-by/ba-p/4583078" target="_blank" rel="noopener">元記事 ↗</a>
+          <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE1fZ1VqYUdGNkhUeWljNFF5dklZYXNtSUhrV0g5R1VDckhEaUMybmdzUmVOZmlvLV9LZ05JNnVyWVM5MVdwaklpLTJyLVdIQm5zRjNSd3JyeE9CcDMyM1lHeEpmQVRxSXZMRmIwY0d1WG1YZHJ5?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
           <div class="footer-actions">
             <button class="ai-btn" onclick="openDeepDive('ai-prompt-qr-2')">🤖 深掘り</button>
-            <button class="memo-btn" data-title="Exchange OnlineのSMTP AUTH基本認証がまもなくデフォルトで完全無効化へ" data-url="https://techcommunity.microsoft.com/t5/exchange-team-blog/reminder-smtp-auth-basic-authentication-will-be-disabled-by/ba-p/4583078" onclick="toggleMemo(this)">🔖 メモ</button>
+            <button class="memo-btn" data-title="米シティがマイクロソフトの目標株価を引き下げ、短期的なAI懸念と中長期の展望" data-url="https://news.google.com/rss/articles/CBMidEFVX3lxTE1fZ1VqYUdGNkhUeWljNFF5dklZYXNtSUhrV0g5R1VDckhEaUMybmdzUmVOZmlvLV9LZ05JNnVyWVM5MVdwaklpLTJyLVdIQm5zRjNSd3JyeE9CcDMyM1lHeEpmQVRxSXZMRmIwY0d1WG1YZHJ5?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
           </div>
         </div>
       </article>
@@ -617,8 +615,8 @@
 
     <div class="section-label">Cross Analysis — 編集長コラム</div>
     <section class="column-card">
-      <h2 class="article-title">IT基盤の自動化とAI統合が進む中、管理者に求められる「設計の統制」</h2>
-      <p style="margin:0;">本日はIntuneによるモダンなアプリ管理やAutopilotの拡張、そしてExcelやGitHubにおけるCopilotの機能深化など、クラウドとAIを融合させたアップデートが目立ちます。これらは日々の運用負荷を劇的に軽減する一方で、システム全体の見えない複雑性を高める要因にもなり得ます。Outlookの移行期間延長やSMTP AUTHの無効化といったレガシー整理の動きとあわせ、IT管理者は「どこまでをAIやクラウドに自動化させ、どこを厳格にガバナンスするか」の境界線を再設計する時期にきています。</p>
+      <h2 class="article-title">エンドポイント管理の進化とAI統合がもたらす、これからのIT管理者の役割</h2>
+      <p style="margin:0;">本日のニュースでは、Intuneによる高度なアプリ管理やデバイス展開の効率化といった基盤強化の動きと、GitHub CopilotとMicrosoft IQの統合に見られるようなAIによる業務プロセスの変革が同時に進行しています。管理者はもはやデバイスやOSを単に維持するだけでなく、ローカルAIエージェントの統制や社内ナレッジを安全に活用するための権限設計までを見据える必要があります。クラウドとAIが深く結びつく現代において、セキュリティと利便性のバランスをどう取るかがエンジニアの最大の腕の見所となっています。</p>
     </section>
   </main>
 
@@ -691,7 +689,7 @@
     }
 
     function copyMemos() {
-      const lines = ["**📌 気になったトピック (2026/12/19 (Sat))**"];
+      const lines = ["**📌 気になったトピック (2026/12/20 (Sun))**"];
       for (const [title, url] of savedMemos.entries()) {
         lines.push(`- ${title}\n  ${url}`);
       }
