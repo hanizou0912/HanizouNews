@@ -347,7 +347,7 @@
     <div class="header-inner">
       <div class="brand">
         <span class="brand-title">DAILY SIGNAL — MS WORK EDITION</span>
-        <span class="brand-sub">2026/12/20 (Sun) 発行</span>
+        <span class="brand-sub">2026/12/21 (Mon) 発行</span>
       </div>
       <div class="nav-group">
         <a class="tab-link active" href="./work.html">💼 MS仕事用</a>
@@ -364,25 +364,25 @@
     
     <article class="card">
       <div class="card-meta">
-        <span class="badge badge-ms">Microsoft 基盤・セキュリティ</span>
+        <span class="badge badge-ms">Microsoft基盤・セキュリティ・管理系</span>
         
         <span class="tag">#Intune</span>
         
+        <span class="tag">#アプリ管理</span>
+        
         <span class="tag">#DDM</span>
         
-        <span class="tag">#アプリ配信</span>
-        
       </div>
-      <h2 class="article-title">Microsoft Intuneに新しい「DDM available app」体験が登場、柔軟なアプリ管理へ</h2>
+      <h2 class="article-title">Microsoft Intuneにおける新しいDDM利用可能アプリ機能の登場</h2>
 
       <div class="block">
         <div class="block-title">📖 これまでのあらすじ・前提</div>
-        <p>Microsoft Intuneにおけるアプリケーション管理は、管理者にとってもエンドユーザーにとっても生産性を左右する極めて重要なワークロードです。これまで、利用可能なアプリの展開やそのステータス表示にはいくつかの制約や改善の余地がありました。近年のクラウド管理への移行加速に伴い、よりスムーズで直感的な管理体験が求められていました。</p>
+        <p>Microsoft Intuneでのアプリケーション管理は、管理者およびエンドユーザーの双方にとって生産性を左右する極めて重要なワークロードです。従来のアプリ配信から、よりモダンで効率的なアプローチへの移行が求められてきました。特にデバイス管理の自動化と確実な同期は、大規模運用において長年の課題となっています。今回、Declarative Device Management（DDM）を活用した新しいアプリ体験が導入されることになりました。</p>
       </div>
 
       <div class="block">
         <div class="block-title">🔍 何が起きたか・構造の解説</div>
-        <p>今回発表された新しいDDM（Declarative Device Management）を活用した可用アプリ体験により、ユーザーがアプリのインストール状況や必要性をより明確に把握できるようになります。管理者は、デバイス側の自律的な状態管理をベースにしつつ、ユーザーへ的確にアプリを提供することが可能です。これにより、展開時のブラックボックス感が軽減され、トラブルシューティングの効率も向上します。</p>
+        <p>この新機能では、Intune上で管理されるアプリの展開においてDDMの仕組みをフル活用し、デバイス側での自律的な状態管理と高速な同期を実現しています。管理者は配信状況をより正確に把握でき、エンドユーザー側もインストール状態を迷うことなく確認可能です。クラウド主導の強固な基盤の上で、デバイス側が主体的にポリシーを評価・適用するモダンなアーキテクチャへと進化しています。</p>
       </div>
 
       <div class="block">
@@ -391,17 +391,17 @@
           
           <div class="flow-step">
             <span class="flow-num">STEP 1</span>
-            IntuneでのDDM活用によりデバイス側の自律管理が進化
+            IntuneへのDDMアプリ機能の統合により、デバイス側での自律的な状態同期が有効化される
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 2</span>
-            ユーザーがアプリの導入状況や必要アクションを直感的に把握可能に
+            ヘルプデスクや管理者への問い合わせが減少し、アプリ配備の信頼性とスピードが向上する
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 3</span>
-            ヘルプデスクへの問い合わせ削減と管理負荷の軽減を実現
+            組織全体のエンドポイント管理工数が削減され、モダンワークの利便性が底上げされる
           </div>
           
         </div>
@@ -417,27 +417,27 @@
       </div>
       
       <div id="g-1-1" class="glossary-box">
-        <strong>DDM：</strong>Declarative Device Managementの略。デバイス側が自律的に状態を判断・維持する最新の管理プロトコル。
+        <strong>DDM：</strong>Declarative Device Managementの略。Appleプラットフォーム等で導入されている、デバイス側が自律的に状態を維持するモダンな管理手法。
       </div>
       
       <div id="g-1-2" class="glossary-box">
-        <strong>Intune：</strong>マイクロソフトが提供するクラウドベースのエンドポイント・モバイルデバイス管理（MDM/MAM）サービス。
+        <strong>Intune：</strong>マイクロソフトが提供するクラウドベースのエンドポイント管理（MDM/MAM）サービス。
       </div>
       
       
 
       <div class="contrarian">
         <div class="block-title">⚡ 逆張り・リスク・実務上の注意点</div>
-        <p>新しい機能やポリシーを導入する際は、既存の割り当てグループやエンドユーザーの体感変化に注意が必要です。事前のパイロット環境での検証を怠ると、予期せぬアプリ配信の遅延やユーザーからの混乱を招くリスクがあります。</p>
+        <p>新しい配信メカニズムやDDMの挙動は従来のグループポリシーやクラシックなMDMコマンドとは異なるため、既存のカスタムスクリプトや旧来のパッケージング手法に依存している環境では事前の入念な検証が不可欠です。</p>
       </div>
 
       <textarea hidden id="ai-prompt-dd-1">以下のニュースについて深掘りして壁打ちしたいです。
 
-【タイトル】Microsoft Intuneに新しい「DDM available app」体験が登場、柔軟なアプリ管理へ
-【カテゴリ】Microsoft 基盤・セキュリティ
-【前提・あらすじ】Microsoft Intuneにおけるアプリケーション管理は、管理者にとってもエンドユーザーにとっても生産性を左右する極めて重要なワークロードです。これまで、利用可能なアプリの展開やそのステータス表示にはいくつかの制約や改善の余地がありました。近年のクラウド管理への移行加速に伴い、よりスムーズで直感的な管理体験が求められていました。
-【構造・要点】今回発表された新しいDDM（Declarative Device Management）を活用した可用アプリ体験により、ユーザーがアプリのインストール状況や必要性をより明確に把握できるようになります。管理者は、デバイス側の自律的な状態管理をベースにしつつ、ユーザーへ的確にアプリを提供することが可能です。これにより、展開時のブラックボックス感が軽減され、トラブルシューティングの効率も向上します。
-【注意点・逆張り視点】新しい機能やポリシーを導入する際は、既存の割り当てグループやエンドユーザーの体感変化に注意が必要です。事前のパイロット環境での検証を怠ると、予期せぬアプリ配信の遅延やユーザーからの混乱を招くリスクがあります。
+【タイトル】Microsoft Intuneにおける新しいDDM利用可能アプリ機能の登場
+【カテゴリ】Microsoft基盤・セキュリティ・管理系
+【前提・あらすじ】Microsoft Intuneでのアプリケーション管理は、管理者およびエンドユーザーの双方にとって生産性を左右する極めて重要なワークロードです。従来のアプリ配信から、よりモダンで効率的なアプローチへの移行が求められてきました。特にデバイス管理の自動化と確実な同期は、大規模運用において長年の課題となっています。今回、Declarative Device Management（DDM）を活用した新しいアプリ体験が導入されることになりました。
+【構造・要点】この新機能では、Intune上で管理されるアプリの展開においてDDMの仕組みをフル活用し、デバイス側での自律的な状態管理と高速な同期を実現しています。管理者は配信状況をより正確に把握でき、エンドユーザー側もインストール状態を迷うことなく確認可能です。クラウド主導の強固な基盤の上で、デバイス側が主体的にポリシーを評価・適用するモダンなアーキテクチャへと進化しています。
+【注意点・逆張り視点】新しい配信メカニズムやDDMの挙動は従来のグループポリシーやクラシックなMDMコマンドとは異なるため、既存のカスタムスクリプトや旧来のパッケージング手法に依存している環境では事前の入念な検証が不可欠です。
 【元記事URL】https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-the-new-ddm-available-app-experience-in-microsoft/ba-p/4580816
 
 上記を踏まえて、以下の観点でさらに踏み込んで解説してください。
@@ -449,7 +449,7 @@
         <a href="https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-the-new-ddm-available-app-experience-in-microsoft/ba-p/4580816" target="_blank" rel="noopener">元記事を読む ↗</a>
         <div class="footer-actions">
           <button class="ai-btn" onclick="openDeepDive('ai-prompt-dd-1')">🤖 AIで深掘り</button>
-          <button class="memo-btn" data-title="Microsoft Intuneに新しい「DDM available app」体験が登場、柔軟なアプリ管理へ" data-url="https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-the-new-ddm-available-app-experience-in-microsoft/ba-p/4580816" onclick="toggleMemo(this)">🔖 メモに追加</button>
+          <button class="memo-btn" data-title="Microsoft Intuneにおける新しいDDM利用可能アプリ機能の登場" data-url="https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-the-new-ddm-available-app-experience-in-microsoft/ba-p/4580816" onclick="toggleMemo(this)">🔖 メモに追加</button>
         </div>
       </div>
     </article>
@@ -457,25 +457,25 @@
     
     <article class="card">
       <div class="card-meta">
-        <span class="badge badge-ms">Microsoft AI・クラウド・モダンワーク</span>
+        <span class="badge badge-ms">Microsoft AI・クラウド・モダンワーク系</span>
         
-        <span class="tag">#GitHub Copilot</span>
+        <span class="tag">#Copilot</span>
         
-        <span class="tag">#Microsoft IQ</span>
+        <span class="tag">#OneNote</span>
         
-        <span class="tag">#Teams</span>
+        <span class="tag">#Aptos</span>
         
       </div>
-      <h2 class="article-title">GitHub CopilotがMicrosoft IQと統合、TeamsやWordの社内情報を直接参照してコード生成へ</h2>
+      <h2 class="article-title">OneNoteのデザイン刷新とCopilot強化、既定フォントのAptos移行がInsider向けに展開</h2>
 
       <div class="block">
         <div class="block-title">📖 これまでのあらすじ・前提</div>
-        <p>開発現場において、コーディングアシスタントの活用は標準的になっていますが、コードそのものだけでなく「仕様書の意図」や「チャットでの議論内容」をコンテキストとして取り込むことには壁がありました。開発者とビジネス部門のサイロ化が、仕様把握の遅れや手戻りを引き起こす要因となっていました。</p>
+        <p>マイクロソフトは、M365全体のUIモダン化とAI統合を加速させています。その一環として、ノートテイキングの中核であるOneNoteのデザイン刷新や、標準フォントの変更、さらにCopilot機能の拡張が順次進められています。日々の業務や資料作成で利用頻度の高いアプリの仕様変更は、ユーザーの利便性に直接影響を与える重要なトピックです。</p>
       </div>
 
       <div class="block">
         <div class="block-title">🔍 何が起きたか・構造の解説</div>
-        <p>今回の統合により、GitHub CopilotはMicrosoft IQを介してTeamsのチャットログやWordの仕様書などの社内データを直接参照できるようになります。これにより、開発者は開発環境から離れることなく、要件定義の背景や議論された仕様を反映したコードを素早く生成可能になります。AIが単なるコード補完を超え、組織全体のナレッジと結びついた高度なアシスタントへと進化しています。</p>
+        <p>今回のアップデートでは、視認性を高めた新しいデザインの採用に加え、既定のフォントが長年親しまれたCalibriからモダンな「Aptos」へと切り替わります。同時に、AI機能であるCopilotの統合がさらに深まり、メモの整理や要約などのアシスト機能が強化されています。まずはInsiderプログラム参加者向けに展開され、フィードバックを反映しながら一般公開へと向かうスケジュールです。</p>
       </div>
 
       <div class="block">
@@ -484,17 +484,17 @@
           
           <div class="flow-step">
             <span class="flow-num">STEP 1</span>
-            Microsoft IQとGitHub Copilotのデータ連携が実現
+            M365全体でのデザイン言語およびフォントの標準化（Aptosへの移行）が進む
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 2</span>
-            TeamsチャットやWord仕様書などのコンテキストをAIが直接取得
+            OneNote上のCopilotによる文章生成や要約の精度・使い勝手が向上する
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 3</span>
-            仕様書を探す手間が省け、要件に合致した高精度なコード生成が可能に
+            組織全体のドキュメント作成・ナレッジ共有の効率が底上げされる
           </div>
           
         </div>
@@ -503,35 +503,35 @@
       
       <div class="glossary">
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-2-1')">📘 Microsoft IQ</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-2-1')">📘 Aptos</button>
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-2-2')">📘 GitHub Copilot</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-2-2')">📘 Insider</button>
         
       </div>
       
       <div id="g-2-1" class="glossary-box">
-        <strong>Microsoft IQ：</strong>Microsoft 365全体のデータを横断してコンテキストや関係性を理解し、AI活用を支えるインテリジェンス基盤。
+        <strong>Aptos：</strong>マイクロソフトが新しいM365の既定フォントとして採用したサンセリフ体のフォント。
       </div>
       
       <div id="g-2-2" class="glossary-box">
-        <strong>GitHub Copilot：</strong>AIを活用してコードの補完や生成を行い、開発者の生産性を飛躍的に高めるツール。
+        <strong>Insider：</strong>新機能を正式リリース前にいち早く試すことができるプレビュープログラムのこと。
       </div>
       
       
 
       <div class="contrarian">
         <div class="block-title">⚡ 逆張り・リスク・実務上の注意点</div>
-        <p>社内のあらゆるチャットやドキュメントがコード生成の参照元になるため、アクセス権限の管理が不十分な環境では情報漏洩や不適切な機密データの混入リスクが高まります。事前の適切なアクセス権整理が不可欠です。</p>
+        <p>フォントやUIの刷新は視覚的なリフレッシュになる一方で、長年使い慣れた既存フォーマットとの見た目の互換性や、社内テンプレートへの影響に注意する必要があります。</p>
       </div>
 
       <textarea hidden id="ai-prompt-dd-2">以下のニュースについて深掘りして壁打ちしたいです。
 
-【タイトル】GitHub CopilotがMicrosoft IQと統合、TeamsやWordの社内情報を直接参照してコード生成へ
-【カテゴリ】Microsoft AI・クラウド・モダンワーク
-【前提・あらすじ】開発現場において、コーディングアシスタントの活用は標準的になっていますが、コードそのものだけでなく「仕様書の意図」や「チャットでの議論内容」をコンテキストとして取り込むことには壁がありました。開発者とビジネス部門のサイロ化が、仕様把握の遅れや手戻りを引き起こす要因となっていました。
-【構造・要点】今回の統合により、GitHub CopilotはMicrosoft IQを介してTeamsのチャットログやWordの仕様書などの社内データを直接参照できるようになります。これにより、開発者は開発環境から離れることなく、要件定義の背景や議論された仕様を反映したコードを素早く生成可能になります。AIが単なるコード補完を超え、組織全体のナレッジと結びついた高度なアシスタントへと進化しています。
-【注意点・逆張り視点】社内のあらゆるチャットやドキュメントがコード生成の参照元になるため、アクセス権限の管理が不十分な環境では情報漏洩や不適切な機密データの混入リスクが高まります。事前の適切なアクセス権整理が不可欠です。
-【元記事URL】https://news.google.com/rss/articles/CBMibkFVX3lxTE5MRHcxSGJBR2ozQUI1dDMzcEl4WG1Xei1ZYTYtV3R0dy1CQjVORzlZM29Fb3ZKWlhhZjI0R3dtWkhLbjdrcGZnWWp6TFRMcDBlZVRfMUFUdnhYX1lFOTFucmxtTkZnc3c3bXB2SEFR?oc=5
+【タイトル】OneNoteのデザイン刷新とCopilot強化、既定フォントのAptos移行がInsider向けに展開
+【カテゴリ】Microsoft AI・クラウド・モダンワーク系
+【前提・あらすじ】マイクロソフトは、M365全体のUIモダン化とAI統合を加速させています。その一環として、ノートテイキングの中核であるOneNoteのデザイン刷新や、標準フォントの変更、さらにCopilot機能の拡張が順次進められています。日々の業務や資料作成で利用頻度の高いアプリの仕様変更は、ユーザーの利便性に直接影響を与える重要なトピックです。
+【構造・要点】今回のアップデートでは、視認性を高めた新しいデザインの採用に加え、既定のフォントが長年親しまれたCalibriからモダンな「Aptos」へと切り替わります。同時に、AI機能であるCopilotの統合がさらに深まり、メモの整理や要約などのアシスト機能が強化されています。まずはInsiderプログラム参加者向けに展開され、フィードバックを反映しながら一般公開へと向かうスケジュールです。
+【注意点・逆張り視点】フォントやUIの刷新は視覚的なリフレッシュになる一方で、長年使い慣れた既存フォーマットとの見た目の互換性や、社内テンプレートへの影響に注意する必要があります。
+【元記事URL】https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xVDlGakROTFp4Qng1UVZVM0ZMNlF0cUR1M3RqRXJmcHlJV2NkekcyM1FVVTBOQmpEWWstbkUtWGdma01oS0NNTU16Zm9TbXB4cTVOLUNhUkVkZHRIbHgtXzBETHFPclRX?oc=5
 
 上記を踏まえて、以下の観点でさらに踏み込んで解説してください。
 1. エンタープライズ環境（Microsoft 365 / Azure / Intune / Entra ID等）の実務・設計への具体的な影響
@@ -539,10 +539,10 @@
 3. 次に私が深掘り・確認すべき論点（3つ）</textarea>
 
       <div class="card-footer">
-        <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE5MRHcxSGJBR2ozQUI1dDMzcEl4WG1Xei1ZYTYtV3R0dy1CQjVORzlZM29Fb3ZKWlhhZjI0R3dtWkhLbjdrcGZnWWp6TFRMcDBlZVRfMUFUdnhYX1lFOTFucmxtTkZnc3c3bXB2SEFR?oc=5" target="_blank" rel="noopener">元記事を読む ↗</a>
+        <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xVDlGakROTFp4Qng1UVZVM0ZMNlF0cUR1M3RqRXJmcHlJV2NkekcyM1FVVTBOQmpEWWstbkUtWGdma01oS0NNTU16Zm9TbXB4cTVOLUNhUkVkZHRIbHgtXzBETHFPclRX?oc=5" target="_blank" rel="noopener">元記事を読む ↗</a>
         <div class="footer-actions">
           <button class="ai-btn" onclick="openDeepDive('ai-prompt-dd-2')">🤖 AIで深掘り</button>
-          <button class="memo-btn" data-title="GitHub CopilotがMicrosoft IQと統合、TeamsやWordの社内情報を直接参照してコード生成へ" data-url="https://news.google.com/rss/articles/CBMibkFVX3lxTE5MRHcxSGJBR2ozQUI1dDMzcEl4WG1Xei1ZYTYtV3R0dy1CQjVORzlZM29Fb3ZKWlhhZjI0R3dtWkhLbjdrcGZnWWp6TFRMcDBlZVRfMUFUdnhYX1lFOTFucmxtTkZnc3c3bXB2SEFR?oc=5" onclick="toggleMemo(this)">🔖 メモに追加</button>
+          <button class="memo-btn" data-title="OneNoteのデザイン刷新とCopilot強化、既定フォントのAptos移行がInsider向けに展開" data-url="https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xVDlGakROTFp4Qng1UVZVM0ZMNlF0cUR1M3RqRXJmcHlJV2NkekcyM1FVVTBOQmpEWWstbkUtWGdma01oS0NNTU16Zm9TbXB4cTVOLUNhUkVkZHRIbHgtXzBETHFPclRX?oc=5" onclick="toggleMemo(this)">🔖 メモに追加</button>
         </div>
       </div>
     </article>
@@ -555,28 +555,28 @@
       <article class="radar-card">
         <div>
           <div class="card-meta">
-            <span class="badge badge-ms">セキュリティ・脅威</span>
+            <span class="badge badge-ms">MS小ネタ</span>
           </div>
-          <h3 class="radar-title">M365を狙うフィッシングキット「Hostile Harbor」が確認、短時間でMFA突破の危険性</h3>
-          <p class="radar-body">Microsoft 365の認証情報を狙う新たなフィッシングキット「Hostile Harbor」の観測が報じられました。多数の組織やIDに対して短時間での不正ログインおよびMFA（多要素認証）の登録成功が確認されています。高度化する標的型攻撃に対して、条件付きアクセスやフィッシング耐性のある認証方式の徹底が急務となっています。</p>
-          <div class="radar-why"><strong>なぜ今話題？：</strong>巧妙な攻撃手法による認証突破リスクが現実化しており、管理者が直ちに対策状況を見直すべき重大なインシデントトレンドだからです。</div>
+          <h3 class="radar-title">SMTP AUTHの基本認証が間もなく既定で無効化</h3>
+          <p class="radar-body">Exchange OnlineにおけるSMTP AUTHの基本認証が、まもなくデフォルトで完全に無効化されます。レガシーな認証方式に依存している古い複合機や社内システムは動作しなくなるリスクがあります。現代のセキュリティ基準に合わせたOAuthやモダン認証への移行が急務となっています。</p>
+          <div class="radar-why"><strong>なぜ今話題？：</strong>セキュリティリスクの高いレガシー認証を排除するマイクロソフトの方針が最終段階に達しているため。</div>
         </div>
 
         <textarea hidden id="ai-prompt-qr-1">以下のトピックについて、もう少し詳しく教えてください。
 
-【タイトル】M365を狙うフィッシングキット「Hostile Harbor」が確認、短時間でMFA突破の危険性
-【カテゴリ】セキュリティ・脅威
-【概要】Microsoft 365の認証情報を狙う新たなフィッシングキット「Hostile Harbor」の観測が報じられました。多数の組織やIDに対して短時間での不正ログインおよびMFA（多要素認証）の登録成功が確認されています。高度化する標的型攻撃に対して、条件付きアクセスやフィッシング耐性のある認証方式の徹底が急務となっています。
-【なぜ今話題か】巧妙な攻撃手法による認証突破リスクが現実化しており、管理者が直ちに対策状況を見直すべき重大なインシデントトレンドだからです。
-【元記事URL】https://news.google.com/rss/articles/CBMminAFBVV95cUxNRjIwdHc2UWFIb0VVQUZWbFYzcFNMNlo4MU56bFNRWjFjVnNKeDE4WFZvN0NvVlozaFNiaDc3WkMweXk0dzRWMjNvX3YtZGp0alZNMUs4cFJQWDlHc29SSkozTjBsVjlfcktxSjBwSEwwY0xMTzlIbGNaUzJLdVV0STZRMnVucjhTN0RVV1U0VmRNcE5vbTVxdFVKQXU?oc=5
+【タイトル】SMTP AUTHの基本認証が間もなく既定で無効化
+【カテゴリ】MS小ネタ
+【概要】Exchange OnlineにおけるSMTP AUTHの基本認証が、まもなくデフォルトで完全に無効化されます。レガシーな認証方式に依存している古い複合機や社内システムは動作しなくなるリスクがあります。現代のセキュリティ基準に合わせたOAuthやモダン認証への移行が急務となっています。
+【なぜ今話題か】セキュリティリスクの高いレガシー認証を排除するマイクロソフトの方針が最終段階に達しているため。
+【元記事URL】https://techcommunity.microsoft.com/t5/exchange-team-blog/reminder-smtp-auth-basic-authentication-will-be-disabled-by/ba-p/4583078
 
 前提知識がなくてもわかるように背景を整理したうえで、今後注目すべきポイントを3点挙げてください。</textarea>
 
         <div class="card-footer">
-          <a href="https://news.google.com/rss/articles/CBMminAFBVV95cUxNRjIwdHc2UWFIb0VVQUZWbFYzcFNMNlo4MU56bFNRWjFjVnNKeDE4WFZvN0NvVlozaFNiaDc3WkMweXk0dzRWMjNvX3YtZGp0alZNMUs4cFJQWDlHc29SSkozTjBsVjlfcktxSjBwSEwwY0xMTzlIbGNaUzJLdVV0STZRMnVucjhTN0RVV1U0VmRNcE5vbTVxdFVKQXU?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
+          <a href="https://techcommunity.microsoft.com/t5/exchange-team-blog/reminder-smtp-auth-basic-authentication-will-be-disabled-by/ba-p/4583078" target="_blank" rel="noopener">元記事 ↗</a>
           <div class="footer-actions">
             <button class="ai-btn" onclick="openDeepDive('ai-prompt-qr-1')">🤖 深掘り</button>
-            <button class="memo-btn" data-title="M365を狙うフィッシングキット「Hostile Harbor」が確認、短時間でMFA突破の危険性" data-url="https://news.google.com/rss/articles/CBMminAFBVV95cUxNRjIwdHc2UWFIb0VVQUZWbFYzcFNMNlo4MU56bFNRWjFjVnNKeDE4WFZvN0NvVlozaFNiaDc3WkMweXk0dzRWMjNvX3YtZGp0alZNMUs4cFJQWDlHc29SSkozTjBsVjlfcktxSjBwSEwwY0xMTzlIbGNaUzJLdVV0STZRMnVucjhTN0RVV1U0VmRNcE5vbTVxdFVKQXU?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
+            <button class="memo-btn" data-title="SMTP AUTHの基本認証が間もなく既定で無効化" data-url="https://techcommunity.microsoft.com/t5/exchange-team-blog/reminder-smtp-auth-basic-authentication-will-be-disabled-by/ba-p/4583078" onclick="toggleMemo(this)">🔖 メモ</button>
           </div>
         </div>
       </article>
@@ -584,28 +584,28 @@
       <article class="radar-card">
         <div>
           <div class="card-meta">
-            <span class="badge badge-ms">アップデート・運用</span>
+            <span class="badge badge-ms">MS小ネタ</span>
           </div>
-          <h3 class="radar-title">米シティがマイクロソフトの目標株価を引き下げ、短期的なAI懸念と中長期の展望</h3>
-          <p class="radar-body">米シティがマイクロソフトの目標株価を650ドルに引き下げたと報じられました。短期的なAI関連の投資負担や懸念が意識されているものの、2027年通期にかけての上昇余地自体は維持されています。巨額のAI投資とリターンのバランスを巡る市場の評価が引き続き注目を集めています。</p>
-          <div class="radar-why"><strong>なぜ今話題？：</strong>ビッグテックのAI投資フェーズにおける市場の冷静な見方と、今後の株価動向を占う上で重要な金融アナリストの見解だからです。</div>
+          <h3 class="radar-title">Microsoft、ポスト量子暗号への移行を2027年末へ前倒し</h3>
+          <p class="radar-body">AI技術の急速な進化に伴い、暗号解読のリスクが現実味を帯びてきています。これに対抗するため、マイクロソフトはポスト量子暗号へのシステム移行スケジュールを2027年末へと大幅に前倒ししました。インフラやセキュリティ設計に大きな影響を与える変更です。</p>
+          <div class="radar-why"><strong>なぜ今話題？：</strong>AIの進化による暗号脅威の加速が、従来のセキュリティタイムラインの短縮を余儀なくしているため。</div>
         </div>
 
         <textarea hidden id="ai-prompt-qr-2">以下のトピックについて、もう少し詳しく教えてください。
 
-【タイトル】米シティがマイクロソフトの目標株価を引き下げ、短期的なAI懸念と中長期の展望
-【カテゴリ】アップデート・運用
-【概要】米シティがマイクロソフトの目標株価を650ドルに引き下げたと報じられました。短期的なAI関連の投資負担や懸念が意識されているものの、2027年通期にかけての上昇余地自体は維持されています。巨額のAI投資とリターンのバランスを巡る市場の評価が引き続き注目を集めています。
-【なぜ今話題か】ビッグテックのAI投資フェーズにおける市場の冷静な見方と、今後の株価動向を占う上で重要な金融アナリストの見解だからです。
-【元記事URL】https://news.google.com/rss/articles/CBMidEFVX3lxTE1fZ1VqYUdGNkhUeWljNFF5dklZYXNtSUhrV0g5R1VDckhEaUMybmdzUmVOZmlvLV9LZ05JNnVyWVM5MVdwaklpLTJyLVdIQm5zRjNSd3JyeE9CcDMyM1lHeEpmQVRxSXZMRmIwY0d1WG1YZHJ5?oc=5
+【タイトル】Microsoft、ポスト量子暗号への移行を2027年末へ前倒し
+【カテゴリ】MS小ネタ
+【概要】AI技術の急速な進化に伴い、暗号解読のリスクが現実味を帯びてきています。これに対抗するため、マイクロソフトはポスト量子暗号へのシステム移行スケジュールを2027年末へと大幅に前倒ししました。インフラやセキュリティ設計に大きな影響を与える変更です。
+【なぜ今話題か】AIの進化による暗号脅威の加速が、従来のセキュリティタイムラインの短縮を余儀なくしているため。
+【元記事URL】https://news.google.com/rss/articles/CBMiO0FVX3lxTE01OXJBOW9JQ1p6elRjS2JidENYRUJ4STJxMzJqZFBxckdqZXZLV2RsQ0laS0w2VFhmU1Z3?oc=5
 
 前提知識がなくてもわかるように背景を整理したうえで、今後注目すべきポイントを3点挙げてください。</textarea>
 
         <div class="card-footer">
-          <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE1fZ1VqYUdGNkhUeWljNFF5dklZYXNtSUhrV0g5R1VDckhEaUMybmdzUmVOZmlvLV9LZ05JNnVyWVM5MVdwaklpLTJyLVdIQm5zRjNSd3JyeE9CcDMyM1lHeEpmQVRxSXZMRmIwY0d1WG1YZHJ5?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
+          <a href="https://news.google.com/rss/articles/CBMiO0FVX3lxTE01OXJBOW9JQ1p6elRjS2JidENYRUJ4STJxMzJqZFBxckdqZXZLV2RsQ0laS0w2VFhmU1Z3?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
           <div class="footer-actions">
             <button class="ai-btn" onclick="openDeepDive('ai-prompt-qr-2')">🤖 深掘り</button>
-            <button class="memo-btn" data-title="米シティがマイクロソフトの目標株価を引き下げ、短期的なAI懸念と中長期の展望" data-url="https://news.google.com/rss/articles/CBMidEFVX3lxTE1fZ1VqYUdGNkhUeWljNFF5dklZYXNtSUhrV0g5R1VDckhEaUMybmdzUmVOZmlvLV9LZ05JNnVyWVM5MVdwaklpLTJyLVdIQm5zRjNSd3JyeE9CcDMyM1lHeEpmQVRxSXZMRmIwY0d1WG1YZHJ5?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
+            <button class="memo-btn" data-title="Microsoft、ポスト量子暗号への移行を2027年末へ前倒し" data-url="https://news.google.com/rss/articles/CBMiO0FVX3lxTE01OXJBOW9JQ1p6elRjS2JidENYRUJ4STJxMzJqZFBxckdqZXZLV2RsQ0laS0w2VFhmU1Z3?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
           </div>
         </div>
       </article>
@@ -615,8 +615,8 @@
 
     <div class="section-label">Cross Analysis — 編集長コラム</div>
     <section class="column-card">
-      <h2 class="article-title">エンドポイント管理の進化とAI統合がもたらす、これからのIT管理者の役割</h2>
-      <p style="margin:0;">本日のニュースでは、Intuneによる高度なアプリ管理やデバイス展開の効率化といった基盤強化の動きと、GitHub CopilotとMicrosoft IQの統合に見られるようなAIによる業務プロセスの変革が同時に進行しています。管理者はもはやデバイスやOSを単に維持するだけでなく、ローカルAIエージェントの統制や社内ナレッジを安全に活用するための権限設計までを見据える必要があります。クラウドとAIが深く結びつく現代において、セキュリティと利便性のバランスをどう取るかがエンジニアの最大の腕の見所となっています。</p>
+      <h2 class="article-title">エンドポイント管理の自動化と次世代セキュリティへの備え</h2>
+      <p style="margin:0;">本日のニュースでは、Intuneによる最新のアプリ管理やDDMの導入、さらにSMTP AUTHの廃止や量子暗号への移行前倒しなど、インフラのモダン化とセキュリティ強化の動きが同時に起きています。単なる機能追加にとどまらず、デバイス側の自律的な管理やレガシー認証の排除といった「クラウド・AI時代に合わせた土台の作り直し」が急速に進んでいます。管理者は個別対応ではなく、組織全体を見据えた長期的なアーキテクチャの見直しが求められています。</p>
     </section>
   </main>
 
@@ -689,7 +689,7 @@
     }
 
     function copyMemos() {
-      const lines = ["**📌 気になったトピック (2026/12/20 (Sun))**"];
+      const lines = ["**📌 気になったトピック (2026/12/21 (Mon))**"];
       for (const [title, url] of savedMemos.entries()) {
         lines.push(`- ${title}\n  ${url}`);
       }
