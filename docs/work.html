@@ -347,7 +347,7 @@
     <div class="header-inner">
       <div class="brand">
         <span class="brand-title">DAILY SIGNAL — MS WORK EDITION</span>
-        <span class="brand-sub">2026/12/22 (Tue) 発行</span>
+        <span class="brand-sub">2026/12/23 (Wed) 発行</span>
       </div>
       <div class="nav-group">
         <a class="tab-link active" href="./work.html">💼 MS仕事用</a>
@@ -366,23 +366,23 @@
       <div class="card-meta">
         <span class="badge badge-ms">Microsoft 基盤・セキュリティ</span>
         
-        <span class="tag">#Intune</span>
+        <span class="tag">#Ivanti</span>
         
-        <span class="tag">#Windows Server</span>
+        <span class="tag">#セキュリティインシデント</span>
         
-        <span class="tag">#クラウド管理</span>
+        <span class="tag">#M365不正アクセス</span>
         
       </div>
-      <h2 class="article-title">Microsoft IntuneによるWindows Serverのクラウド管理と展開</h2>
+      <h2 class="article-title">IvantiのITSMクラウド被害と、連携認証情報を悪用したM365不正アクセスの脅威</h2>
 
       <div class="block">
         <div class="block-title">📖 これまでのあらすじ・前提</div>
-        <p>これまでオンプレミス環境のWindows Server管理にはActive Directoryや専用の管理ツールが利用されてきました。しかし、企業のクラウドシフトが進むにつれて、サーバーとクライアントPCを統合して一元管理したいというニーズが急速に高まっています。Microsoft Intuneでは、こうしたワークロードのクラウド移行を段階的に進めるための機能拡張が進められてきました。</p>
+        <p>Ivantiのクラウド型ITSM製品において、AI駆動型攻撃を含む深刻なサイバー攻撃が発生し、サービスが全面停止する事態となりました。攻撃者はシステムの脆弱性を突くだけでなく、保存されていた外部サービスとの連携認証情報までを標的にしました。その結果、連携先であるMicrosoft 365環境への不正アクセスへと被害が拡大し、認証情報の流出や悪用が確認されています。管理者にとって、外部SaaSとM365を繋ぐ「クレデンシャル（認証情報）」の管理リスクが改めて浮き彫りになりました。</p>
       </div>
 
       <div class="block">
         <div class="block-title">🔍 何が起きたか・構造の解説</div>
-        <p>本記事では、Intuneを活用してWindows Serverを通常のPC端末と同様にクラウド側から直接管理する手法について解説されています。サーバーとしての特殊な役割を持つ端末に対しても、ポリシー適用やセキュリティ構成の統一をクラウド経由で行うことが可能になります。これにより、管理者はインフラの維持コストを削減しつつ、セキュリティガバナンスを均一に保つことができます。</p>
+        <p>今回の攻撃の核心は、単一のクラウドサービス（Ivanti ITSM）の踏み台化にとどまらず、そこに紐づくマルチテナントやAPI連携の認証情報が芋づる式に悪用された点にあります。攻撃者はAIツール「ARTEX」などを活用して侵入の自動化・効率化を図り、クラウド間の信頼関係や連携設定の隙を突き破りました。M365側から見れば正当な認証情報を用いたアクセスとして処理されてしまうため、標準的なログ監視だけでは不正の検知が遅れやすいという構造的な弱点があります。組織横断的なシステム連携が、そのままセキュリティ上のアタックサーフェス（攻撃面）を広げるリスクを示唆しています。</p>
       </div>
 
       <div class="block">
@@ -391,17 +391,17 @@
           
           <div class="flow-step">
             <span class="flow-num">STEP 1</span>
-            Windows ServerをIntuneにオンボードし、PCと同等の管理対象として登録する
+            Ivanti ITSMクラウドへのAI駆動型サイバー攻撃とサービス停止が発生
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 2</span>
-            クラウドベースのセキュリティポリシーや構成プロファイルを一括で適用する
+            システム内に保持されていたMicrosoft 365との連携用認証情報が搾取される
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 3</span>
-            オンプレミスとクラウドが混在する環境全体の管理工数を大幅に削減する
+            搾取された正当なクレデンシャルを悪用し、M365テナントへの不正アクセスとデータ流出が引き起こされる
           </div>
           
         </div>
@@ -410,35 +410,35 @@
       
       <div class="glossary">
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-1-1')">📘 Microsoft Intune</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-1-1')">📘 ITSMクラウド</button>
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-1-2')">📘 ワークロード</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-1-2')">📘 アタックサーフェス</button>
         
       </div>
       
       <div id="g-1-1" class="glossary-box">
-        <strong>Microsoft Intune：</strong>クラウドベースのエンドポイント管理サービスで、PCやモバイル端末のポリシー適用やアプリ配信を一元管理する仕組み。
+        <strong>ITSMクラウド：</strong>ITサービスマネジメント（IT Service Management）機能をクラウド上で提供するシステムの総称。
       </div>
       
       <div id="g-1-2" class="glossary-box">
-        <strong>ワークロード：</strong>システム上で処理される業務負荷や、サーバー・アプリケーションが担う具体的な処理の単位。
+        <strong>アタックサーフェス：</strong>攻撃者がシステムに対して侵入を試みるために利用可能な、脆弱性や露出ポイントの総表面積。
       </div>
       
       
 
       <div class="contrarian">
         <div class="block-title">⚡ 逆張り・リスク・実務上の注意点</div>
-        <p>サーバー固有の運用要件やレガシーなスクリプト依存がある環境では、いきなり全てのワークロードをクラウド管理に移行すると予期せぬ不具合を生むリスクがあります。段階的な検証リングを設けたテスト運用が不可欠です。</p>
+        <p>「自社のM365テナントのセキュリティ設定を完璧にしているから安全だ」という思い込みは極めて危険です。どれほどM365側の多要素認証（MFA）を強固にしても、外部の連携システム側からAPIキーや特権認証情報が漏洩すれば、正面突破で侵入を許してしまいます。SaaS連携の棚卸しと、最小権限の原則に基づくAPI権限の厳格な見直しが急務です。</p>
       </div>
 
       <textarea hidden id="ai-prompt-dd-1">以下のニュースについて深掘りして壁打ちしたいです。
 
-【タイトル】Microsoft IntuneによるWindows Serverのクラウド管理と展開
+【タイトル】IvantiのITSMクラウド被害と、連携認証情報を悪用したM365不正アクセスの脅威
 【カテゴリ】Microsoft 基盤・セキュリティ
-【前提・あらすじ】これまでオンプレミス環境のWindows Server管理にはActive Directoryや専用の管理ツールが利用されてきました。しかし、企業のクラウドシフトが進むにつれて、サーバーとクライアントPCを統合して一元管理したいというニーズが急速に高まっています。Microsoft Intuneでは、こうしたワークロードのクラウド移行を段階的に進めるための機能拡張が進められてきました。
-【構造・要点】本記事では、Intuneを活用してWindows Serverを通常のPC端末と同様にクラウド側から直接管理する手法について解説されています。サーバーとしての特殊な役割を持つ端末に対しても、ポリシー適用やセキュリティ構成の統一をクラウド経由で行うことが可能になります。これにより、管理者はインフラの維持コストを削減しつつ、セキュリティガバナンスを均一に保つことができます。
-【注意点・逆張り視点】サーバー固有の運用要件やレガシーなスクリプト依存がある環境では、いきなり全てのワークロードをクラウド管理に移行すると予期せぬ不具合を生むリスクがあります。段階的な検証リングを設けたテスト運用が不可欠です。
-【元記事URL】https://techcommunity.microsoft.com/t5/intune-customer-success/manage-windows-servers-alongside-pcs-with-microsoft-intune/ba-p/4572643
+【前提・あらすじ】Ivantiのクラウド型ITSM製品において、AI駆動型攻撃を含む深刻なサイバー攻撃が発生し、サービスが全面停止する事態となりました。攻撃者はシステムの脆弱性を突くだけでなく、保存されていた外部サービスとの連携認証情報までを標的にしました。その結果、連携先であるMicrosoft 365環境への不正アクセスへと被害が拡大し、認証情報の流出や悪用が確認されています。管理者にとって、外部SaaSとM365を繋ぐ「クレデンシャル（認証情報）」の管理リスクが改めて浮き彫りになりました。
+【構造・要点】今回の攻撃の核心は、単一のクラウドサービス（Ivanti ITSM）の踏み台化にとどまらず、そこに紐づくマルチテナントやAPI連携の認証情報が芋づる式に悪用された点にあります。攻撃者はAIツール「ARTEX」などを活用して侵入の自動化・効率化を図り、クラウド間の信頼関係や連携設定の隙を突き破りました。M365側から見れば正当な認証情報を用いたアクセスとして処理されてしまうため、標準的なログ監視だけでは不正の検知が遅れやすいという構造的な弱点があります。組織横断的なシステム連携が、そのままセキュリティ上のアタックサーフェス（攻撃面）を広げるリスクを示唆しています。
+【注意点・逆張り視点】「自社のM365テナントのセキュリティ設定を完璧にしているから安全だ」という思い込みは極めて危険です。どれほどM365側の多要素認証（MFA）を強固にしても、外部の連携システム側からAPIキーや特権認証情報が漏洩すれば、正面突破で侵入を許してしまいます。SaaS連携の棚卸しと、最小権限の原則に基づくAPI権限の厳格な見直しが急務です。
+【元記事URL】https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcGIyblFkSVMyQ3U4V29oNVExNDloWHJMa3p1bG1pRTM4WmNuV1BZdi1CTG9Ic3BNbjR4TnRHWDBPZHdxek41XzhFdWJVSTBUY3luUDNSdDBPWEtjY3Q0cEdaa0llUkJoRXJnbmp0cHN1VnhuRVNhS1lwR2JaNnVNY19iUzhSUkdoMU1PNUtEMmpEU1VzYVNnaFV2Y3A4eVBRYXYzU3cyOUVlZw?oc=5
 
 上記を踏まえて、以下の観点でさらに踏み込んで解説してください。
 1. エンタープライズ環境（Microsoft 365 / Azure / Intune / Entra ID等）の実務・設計への具体的な影響
@@ -446,10 +446,10 @@
 3. 次に私が深掘り・確認すべき論点（3つ）</textarea>
 
       <div class="card-footer">
-        <a href="https://techcommunity.microsoft.com/t5/intune-customer-success/manage-windows-servers-alongside-pcs-with-microsoft-intune/ba-p/4572643" target="_blank" rel="noopener">元記事を読む ↗</a>
+        <a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcGIyblFkSVMyQ3U4V29oNVExNDloWHJMa3p1bG1pRTM4WmNuV1BZdi1CTG9Ic3BNbjR4TnRHWDBPZHdxek41XzhFdWJVSTBUY3luUDNSdDBPWEtjY3Q0cEdaa0llUkJoRXJnbmp0cHN1VnhuRVNhS1lwR2JaNnVNY19iUzhSUkdoMU1PNUtEMmpEU1VzYVNnaFV2Y3A4eVBRYXYzU3cyOUVlZw?oc=5" target="_blank" rel="noopener">元記事を読む ↗</a>
         <div class="footer-actions">
           <button class="ai-btn" onclick="openDeepDive('ai-prompt-dd-1')">🤖 AIで深掘り</button>
-          <button class="memo-btn" data-title="Microsoft IntuneによるWindows Serverのクラウド管理と展開" data-url="https://techcommunity.microsoft.com/t5/intune-customer-success/manage-windows-servers-alongside-pcs-with-microsoft-intune/ba-p/4572643" onclick="toggleMemo(this)">🔖 メモに追加</button>
+          <button class="memo-btn" data-title="IvantiのITSMクラウド被害と、連携認証情報を悪用したM365不正アクセスの脅威" data-url="https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcGIyblFkSVMyQ3U4V29oNVExNDloWHJMa3p1bG1pRTM4WmNuV1BZdi1CTG9Ic3BNbjR4TnRHWDBPZHdxek41XzhFdWJVSTBUY3luUDNSdDBPWEtjY3Q0cEdaa0llUkJoRXJnbmp0cHN1VnhuRVNhS1lwR2JaNnVNY19iUzhSUkdoMU1PNUtEMmpEU1VzYVNnaFV2Y3A4eVBRYXYzU3cyOUVlZw?oc=5" onclick="toggleMemo(this)">🔖 メモに追加</button>
         </div>
       </div>
     </article>
@@ -461,21 +461,21 @@
         
         <span class="tag">#Copilot</span>
         
-        <span class="tag">#OneNote</span>
+        <span class="tag">#OpenAI</span>
         
-        <span class="tag">#Aptos</span>
+        <span class="tag">#新機能アップデート</span>
         
       </div>
-      <h2 class="article-title">OneNoteのデザイン刷新とAptosフォント標準化、さらに強化されるCopilot連携</h2>
+      <h2 class="article-title">Microsoft CopilotにGPT-6.3 Astraが実装、主要アプリでの利用が可能に</h2>
 
       <div class="block">
         <div class="block-title">📖 これまでのあらすじ・前提</div>
-        <p>Microsoft 365の主要なノートアプリであるOneNoteにおいて、現代のワークスタイルに合わせた大規模なデザインリニューアルが進行しています。これに合わせて、長年親しまれてきた既定フォントから新しいフォントへの移行や、AI機能であるCopilotの統合強化が順次図られています。</p>
+        <p>Microsoftは、同社の生成AIサービスであるMicrosoft Copilotにおいて、OpenAIの最新かつ高度なモデル「GPT-6.3 Astra」の提供を開始しました。これに伴い、日常的に利用される主要なMicrosoft 365アプリケーション内からもシームレスに同モデルへのアクセスが可能となります。企業におけるAI活用のハードルが下がる一方で、利用者は新しいモデルの特性や機能変化へのキャッチアップを迫られることになります。</p>
       </div>
 
       <div class="block">
         <div class="block-title">🔍 何が起きたか・構造の解説</div>
-        <p>今回のアップデートでは、アプリ全体のUIが洗練され、視認性と操作性が大きく向上しています。また、既定のフォントとして『Aptos』が採用されたことで、ドキュメントやノート全体の一貫性とモダンな印象が強まりました。さらにCopilotの機能が内部に深く組み込まれることで、ノートテイキングや情報の要約、アイデア出しの効率が劇的に向上する仕様となっています。</p>
+        <p>今回のアップデートの最大のポイントは、単なるチャットインターフェースの刷新に留まらず、業務アプリ（Word、Excel、Teamsなど）の内部で最先端の推論能力を持つLLMが直接駆動する点にあります。GPT-6.3 Astraの導入により、複雑なデータ分析や長文の要約、高度なコード生成などの精度が大幅に向上し、実務におけるAIの「壁」を一つ押し上げます。管理者の視点では、新モデルの導入によって情報漏洩リスクやプロンプトインジェクションへの対策を再確認する必要があり、機能拡張とガバナンスの両立が問われる局面となります。</p>
       </div>
 
       <div class="block">
@@ -484,17 +484,17 @@
           
           <div class="flow-step">
             <span class="flow-num">STEP 1</span>
-            OneNoteのUI刷新および既定フォントのAptosへの切り替えがInsider向けに展開される
+            OpenAIの最新大規模言語モデル「GPT-6.3 Astra」がMicrosoft Copilotへ統合される
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 2</span>
-            組み込みのCopilot機能が強化され、ノート内の情報整理や要約をAIが自動サポートする
+            ユーザーが利用する主要なM365アプリから最先端のAI機能が直接呼び出せるようになる
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 3</span>
-            日常的なドキュメント作成やナレッジ共有の生産性が向上し、業務効率化が進む
+            業務効率化の爆発的な加速と同時に、組織内でのAI利用ガバナンスの見直しが必要になる
           </div>
           
         </div>
@@ -503,35 +503,35 @@
       
       <div class="glossary">
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-2-1')">📘 Aptos</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-2-1')">📘 GPT-6.3 Astra</button>
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-2-2')">📘 Insider向け</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-2-2')">📘 LLM</button>
         
       </div>
       
       <div id="g-2-1" class="glossary-box">
-        <strong>Aptos：</strong>Microsoft 365の新しい既定フォントとして採用された、高解像度画面でも読みやすいサンセリフ体のフォント。
+        <strong>GPT-6.3 Astra：</strong>高度な推論能力とマルチモーダル処理を備えた、OpenAIが開発した最新鋭の大規模言語モデル。
       </div>
       
       <div id="g-2-2" class="glossary-box">
-        <strong>Insider向け：</strong>正式リリース前の新機能をいち早く体験し、フィードバックを提供するためのテストユーザー向けプログラム。
+        <strong>LLM：</strong>大規模言語モデル（Large Language Models）の略。膨大なテキストデータを学習したAIの基盤技術。
       </div>
       
       
 
       <div class="contrarian">
         <div class="block-title">⚡ 逆張り・リスク・実務上の注意点</div>
-        <p>UIやフォントの変更は初期段階で現場のユーザーに戸惑いを与える可能性があるため、組織全体へ展開する前には社内マニュアルの整備や変更管理の周知を丁寧に行う必要があります。</p>
+        <p>AIの性能が向上するほど「何でも自動でやってくれる」という過度な期待が生じがちですが、ハルシネーション（誤情報の生成）や機密データの不適切利用のリスクはモデルが進化してもゼロにはなりません。機能追加に飛びつくだけでなく、サンドボックス環境でのテストや、利用部門ごとのガイドライン策定を同時に進めることが実務上不可欠です。</p>
       </div>
 
       <textarea hidden id="ai-prompt-dd-2">以下のニュースについて深掘りして壁打ちしたいです。
 
-【タイトル】OneNoteのデザイン刷新とAptosフォント標準化、さらに強化されるCopilot連携
+【タイトル】Microsoft CopilotにGPT-6.3 Astraが実装、主要アプリでの利用が可能に
 【カテゴリ】Microsoft AI・クラウド・モダンワーク
-【前提・あらすじ】Microsoft 365の主要なノートアプリであるOneNoteにおいて、現代のワークスタイルに合わせた大規模なデザインリニューアルが進行しています。これに合わせて、長年親しまれてきた既定フォントから新しいフォントへの移行や、AI機能であるCopilotの統合強化が順次図られています。
-【構造・要点】今回のアップデートでは、アプリ全体のUIが洗練され、視認性と操作性が大きく向上しています。また、既定のフォントとして『Aptos』が採用されたことで、ドキュメントやノート全体の一貫性とモダンな印象が強まりました。さらにCopilotの機能が内部に深く組み込まれることで、ノートテイキングや情報の要約、アイデア出しの効率が劇的に向上する仕様となっています。
-【注意点・逆張り視点】UIやフォントの変更は初期段階で現場のユーザーに戸惑いを与える可能性があるため、組織全体へ展開する前には社内マニュアルの整備や変更管理の周知を丁寧に行う必要があります。
-【元記事URL】https://techcommunity.microsoft.com/t5/exchange-team-blog/released-exchange-subscription-edition-cumulative-update-1/ba-p/4581076
+【前提・あらすじ】Microsoftは、同社の生成AIサービスであるMicrosoft Copilotにおいて、OpenAIの最新かつ高度なモデル「GPT-6.3 Astra」の提供を開始しました。これに伴い、日常的に利用される主要なMicrosoft 365アプリケーション内からもシームレスに同モデルへのアクセスが可能となります。企業におけるAI活用のハードルが下がる一方で、利用者は新しいモデルの特性や機能変化へのキャッチアップを迫られることになります。
+【構造・要点】今回のアップデートの最大のポイントは、単なるチャットインターフェースの刷新に留まらず、業務アプリ（Word、Excel、Teamsなど）の内部で最先端の推論能力を持つLLMが直接駆動する点にあります。GPT-6.3 Astraの導入により、複雑なデータ分析や長文の要約、高度なコード生成などの精度が大幅に向上し、実務におけるAIの「壁」を一つ押し上げます。管理者の視点では、新モデルの導入によって情報漏洩リスクやプロンプトインジェクションへの対策を再確認する必要があり、機能拡張とガバナンスの両立が問われる局面となります。
+【注意点・逆張り視点】AIの性能が向上するほど「何でも自動でやってくれる」という過度な期待が生じがちですが、ハルシネーション（誤情報の生成）や機密データの不適切利用のリスクはモデルが進化してもゼロにはなりません。機能追加に飛びつくだけでなく、サンドボックス環境でのテストや、利用部門ごとのガイドライン策定を同時に進めることが実務上不可欠です。
+【元記事URL】https://news.google.com/rss/articles/CBMirwFBVV95cUxNdVJpRE5zRTFpT3V2czc1YTV0TXJBckttcVJHNEd0VGYxbnQtbkNVMjJ3Z19EeVFneldtYlZSS1QyQ1pRX21FUm0tYXd1SjNpdzBOMEZfLWJfSHQtNEQwazJEVzRKVEU3a1RoWUtZS3JGR0xZZm1CS2ZGdHkyWnNqeENneVpJUDF6ejRjYThnMHY3ZUM1TklvVXRraHo4X0tSbGRaY1daakxjbzJXN3Vn?oc=5
 
 上記を踏まえて、以下の観点でさらに踏み込んで解説してください。
 1. エンタープライズ環境（Microsoft 365 / Azure / Intune / Entra ID等）の実務・設計への具体的な影響
@@ -539,10 +539,10 @@
 3. 次に私が深掘り・確認すべき論点（3つ）</textarea>
 
       <div class="card-footer">
-        <a href="https://techcommunity.microsoft.com/t5/exchange-team-blog/released-exchange-subscription-edition-cumulative-update-1/ba-p/4581076" target="_blank" rel="noopener">元記事を読む ↗</a>
+        <a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxNdVJpRE5zRTFpT3V2czc1YTV0TXJBckttcVJHNEd0VGYxbnQtbkNVMjJ3Z19EeVFneldtYlZSS1QyQ1pRX21FUm0tYXd1SjNpdzBOMEZfLWJfSHQtNEQwazJEVzRKVEU3a1RoWUtZS3JGR0xZZm1CS2ZGdHkyWnNqeENneVpJUDF6ejRjYThnMHY3ZUM1TklvVXRraHo4X0tSbGRaY1daakxjbzJXN3Vn?oc=5" target="_blank" rel="noopener">元記事を読む ↗</a>
         <div class="footer-actions">
           <button class="ai-btn" onclick="openDeepDive('ai-prompt-dd-2')">🤖 AIで深掘り</button>
-          <button class="memo-btn" data-title="OneNoteのデザイン刷新とAptosフォント標準化、さらに強化されるCopilot連携" data-url="https://techcommunity.microsoft.com/t5/exchange-team-blog/released-exchange-subscription-edition-cumulative-update-1/ba-p/4581076" onclick="toggleMemo(this)">🔖 メモに追加</button>
+          <button class="memo-btn" data-title="Microsoft CopilotにGPT-6.3 Astraが実装、主要アプリでの利用が可能に" data-url="https://news.google.com/rss/articles/CBMirwFBVV95cUxNdVJpRE5zRTFpT3V2czc1YTV0TXJBckttcVJHNEd0VGYxbnQtbkNVMjJ3Z19EeVFneldtYlZSS1QyQ1pRX21FUm0tYXd1SjNpdzBOMEZfLWJfSHQtNEQwazJEVzRKVEU3a1RoWUtZS3JGR0xZZm1CS2ZGdHkyWnNqeENneVpJUDF6ejRjYThnMHY3ZUM1TklvVXRraHo4X0tSbGRaY1daakxjbzJXN3Vn?oc=5" onclick="toggleMemo(this)">🔖 メモに追加</button>
         </div>
       </div>
     </article>
@@ -557,26 +557,26 @@
           <div class="card-meta">
             <span class="badge badge-ms">MS小ネタ</span>
           </div>
-          <h3 class="radar-title">Exchange Online SMTP AUTHの基本認証廃止に向けた最終リマインダー</h3>
-          <p class="radar-body">Exchange OnlineにおけるSMTP AUTHの基本認証が、まもなく既定で完全に無効化されます。安全性の低い認証方式を利用しているレガシーシステムは、OAuthやモダン認証への移行が急務となっています。</p>
-          <div class="radar-why"><strong>なぜ今話題？：</strong>セキュリティリスクの高い古い認証方式を排除し、組織全体のゼロトラストセキュリティを底上げするために必須の変更だからです。</div>
+          <h3 class="radar-title">Microsoft Copilotのサインイン期限に関する直近の注意事項</h3>
+          <p class="radar-body">Microsoft Copilotの利用において特定のサインイン期限が設定されており、未対応の場合はこれまでのチャット履歴が喪失する恐れがあります。企業ユーザーや個人利用者を問わず、期日までにアカウントの再認証や規定の対応を済ませることが強く推奨されています。予期せぬデータ消失を防ぐため、管理者から社内ユーザーへの注意喚起が必要です。</p>
+          <div class="radar-why"><strong>なぜ今話題？：</strong>期日目前に迫った仕様変更であり、見落とすと業務上のチャット資産が失われる実害があるため。</div>
         </div>
 
         <textarea hidden id="ai-prompt-qr-1">以下のトピックについて、もう少し詳しく教えてください。
 
-【タイトル】Exchange Online SMTP AUTHの基本認証廃止に向けた最終リマインダー
+【タイトル】Microsoft Copilotのサインイン期限に関する直近の注意事項
 【カテゴリ】MS小ネタ
-【概要】Exchange OnlineにおけるSMTP AUTHの基本認証が、まもなく既定で完全に無効化されます。安全性の低い認証方式を利用しているレガシーシステムは、OAuthやモダン認証への移行が急務となっています。
-【なぜ今話題か】セキュリティリスクの高い古い認証方式を排除し、組織全体のゼロトラストセキュリティを底上げするために必須の変更だからです。
-【元記事URL】https://techcommunity.microsoft.com/t5/exchange-team-blog/reminder-smtp-auth-basic-authentication-will-be-disabled-by/ba-p/4583078
+【概要】Microsoft Copilotの利用において特定のサインイン期限が設定されており、未対応の場合はこれまでのチャット履歴が喪失する恐れがあります。企業ユーザーや個人利用者を問わず、期日までにアカウントの再認証や規定の対応を済ませることが強く推奨されています。予期せぬデータ消失を防ぐため、管理者から社内ユーザーへの注意喚起が必要です。
+【なぜ今話題か】期日目前に迫った仕様変更であり、見落とすと業務上のチャット資産が失われる実害があるため。
+【元記事URL】https://news.google.com/rss/articles/CBMidEFVX3lxTE94Ykc2LW5jT25GX0pvZmRzSTdWVTNxZmpadWQyNk9mbTE3c05Ta2ZCNDhJN1ZqM0dQZ3c0Q2tiNnZmT0pURzRybXJ3TnY5bTRqNXFaMGpWLUp1S0ktd3BhNkE1NjdlNXJMQVFRcUhQVjJWOF82?oc=5
 
 前提知識がなくてもわかるように背景を整理したうえで、今後注目すべきポイントを3点挙げてください。</textarea>
 
         <div class="card-footer">
-          <a href="https://techcommunity.microsoft.com/t5/exchange-team-blog/reminder-smtp-auth-basic-authentication-will-be-disabled-by/ba-p/4583078" target="_blank" rel="noopener">元記事 ↗</a>
+          <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE94Ykc2LW5jT25GX0pvZmRzSTdWVTNxZmpadWQyNk9mbTE3c05Ta2ZCNDhJN1ZqM0dQZ3c0Q2tiNnZmT0pURzRybXJ3TnY5bTRqNXFaMGpWLUp1S0ktd3BhNkE1NjdlNXJMQVFRcUhQVjJWOF82?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
           <div class="footer-actions">
             <button class="ai-btn" onclick="openDeepDive('ai-prompt-qr-1')">🤖 深掘り</button>
-            <button class="memo-btn" data-title="Exchange Online SMTP AUTHの基本認証廃止に向けた最終リマインダー" data-url="https://techcommunity.microsoft.com/t5/exchange-team-blog/reminder-smtp-auth-basic-authentication-will-be-disabled-by/ba-p/4583078" onclick="toggleMemo(this)">🔖 メモ</button>
+            <button class="memo-btn" data-title="Microsoft Copilotのサインイン期限に関する直近の注意事項" data-url="https://news.google.com/rss/articles/CBMidEFVX3lxTE94Ykc2LW5jT25GX0pvZmRzSTdWVTNxZmpadWQyNk9mbTE3c05Ta2ZCNDhJN1ZqM0dQZ3c0Q2tiNnZmT0pURzRybXJ3TnY5bTRqNXFaMGpWLUp1S0ktd3BhNkE1NjdlNXJMQVFRcUhQVjJWOF82?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
           </div>
         </div>
       </article>
@@ -586,26 +586,26 @@
           <div class="card-meta">
             <span class="badge badge-ms">MS小ネタ</span>
           </div>
-          <h3 class="radar-title">Windows Autopilotのデスクトップオンボーディング機能</h3>
-          <p class="radar-body">Windows Autopilotによるデバイス展開時に、必須アプリのインストール進捗状況をデスクトップ画面で視覚的にわかりやすく表示する新機能が紹介されました。</p>
-          <div class="radar-why"><strong>なぜ今話題？：</strong>キッティング完了までの待ち時間におけるユーザーの不安や問い合わせを減らし、スムーズな初期セットアップを実現するためです。</div>
+          <h3 class="radar-title">Microsoft IntuneによるローカルAIエージェントのガバナンス手法</h3>
+          <p class="radar-body">従業員がマネージドデバイス上でローカルAIエージェントを利用し、ファイル分析や外部サービス連携を行う動きが広がっています。これに対し、Microsoft Intuneを活用して社内端末上のAIエージェントの動作や権限を統制するガイドラインが公開されました。野良AIの暴走を防ぎつつ安全に生産性を高めるための管理手法として注目されています。</p>
+          <div class="radar-why"><strong>なぜ今話題？：</strong>端末上で動くローカルAIの普及に伴い、情シス部門における新たなシャドーAI対策が急務となっているため。</div>
         </div>
 
         <textarea hidden id="ai-prompt-qr-2">以下のトピックについて、もう少し詳しく教えてください。
 
-【タイトル】Windows Autopilotのデスクトップオンボーディング機能
+【タイトル】Microsoft IntuneによるローカルAIエージェントのガバナンス手法
 【カテゴリ】MS小ネタ
-【概要】Windows Autopilotによるデバイス展開時に、必須アプリのインストール進捗状況をデスクトップ画面で視覚的にわかりやすく表示する新機能が紹介されました。
-【なぜ今話題か】キッティング完了までの待ち時間におけるユーザーの不安や問い合わせを減らし、スムーズな初期セットアップを実現するためです。
-【元記事URL】https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-desktop-onboarding-for-windows-autopilot-device/ba-p/4580811
+【概要】従業員がマネージドデバイス上でローカルAIエージェントを利用し、ファイル分析や外部サービス連携を行う動きが広がっています。これに対し、Microsoft Intuneを活用して社内端末上のAIエージェントの動作や権限を統制するガイドラインが公開されました。野良AIの暴走を防ぎつつ安全に生産性を高めるための管理手法として注目されています。
+【なぜ今話題か】端末上で動くローカルAIの普及に伴い、情シス部門における新たなシャドーAI対策が急務となっているため。
+【元記事URL】https://techcommunity.microsoft.com/t5/intune-customer-success/a-guide-to-governing-local-ai-agents-with-intune/ba-p/4573284
 
 前提知識がなくてもわかるように背景を整理したうえで、今後注目すべきポイントを3点挙げてください。</textarea>
 
         <div class="card-footer">
-          <a href="https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-desktop-onboarding-for-windows-autopilot-device/ba-p/4580811" target="_blank" rel="noopener">元記事 ↗</a>
+          <a href="https://techcommunity.microsoft.com/t5/intune-customer-success/a-guide-to-governing-local-ai-agents-with-intune/ba-p/4573284" target="_blank" rel="noopener">元記事 ↗</a>
           <div class="footer-actions">
             <button class="ai-btn" onclick="openDeepDive('ai-prompt-qr-2')">🤖 深掘り</button>
-            <button class="memo-btn" data-title="Windows Autopilotのデスクトップオンボーディング機能" data-url="https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-desktop-onboarding-for-windows-autopilot-device/ba-p/4580811" onclick="toggleMemo(this)">🔖 メモ</button>
+            <button class="memo-btn" data-title="Microsoft IntuneによるローカルAIエージェントのガバナンス手法" data-url="https://techcommunity.microsoft.com/t5/intune-customer-success/a-guide-to-governing-local-ai-agents-with-intune/ba-p/4573284" onclick="toggleMemo(this)">🔖 メモ</button>
           </div>
         </div>
       </article>
@@ -615,8 +615,8 @@
 
     <div class="section-label">Cross Analysis — 編集長コラム</div>
     <section class="column-card">
-      <h2 class="article-title">エンドポイント管理のクラウドシフトとモダンワーク体験の融合</h2>
-      <p style="margin:0;">本日はIntuneによるサーバー管理や Autopilot の視覚化、さらにOneNoteとCopilotの連携強化といった、管理基盤からエンドユーザー向けツールに至るまでの幅広いアップデートが確認できました。インフラ管理者にとってはセキュリティの厳格化とクラウド統合を進める一方で、エンドユーザーの体験価値もAIやUI刷新によって同時に引き上げられています。これら一連の進化は、組織全体のIT効率を根本からアップデートするための重要なピースとなります。</p>
+      <h2 class="article-title">SaaS連携の便利さと裏腹に拡大する「認証・AIガバナンス」の盲点</h2>
+      <p style="margin:0;">本日のニュースでは、Ivantiのインシデントに代表される外部SaaS連携を狙った認証情報の悪用と、IntuneによるローカルAIのガバナンス、そしてCopilotのアップデートやサインイン期限というAI・クラウド実務の話題が並びました。これらに共通するのは、「利便性を求めてシステムやAIを接続・拡張するほど、管理者の目が届かないアタックサーフェスやデータ消失リスクが膨らむ」という構造です。単なる機能の導入やバージョンアップの追従だけでなく、どこにクレデンシャルが保持され、誰がどの権限でAIを動かしているのかという『接続点』の把握こそが、今のIT管理者に求められる最大の防衛策と言えます。</p>
     </section>
   </main>
 
@@ -689,7 +689,7 @@
     }
 
     function copyMemos() {
-      const lines = ["**📌 気になったトピック (2026/12/22 (Tue))**"];
+      const lines = ["**📌 気になったトピック (2026/12/23 (Wed))**"];
       for (const [title, url] of savedMemos.entries()) {
         lines.push(`- ${title}\n  ${url}`);
       }
