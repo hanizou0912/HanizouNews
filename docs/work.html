@@ -347,7 +347,7 @@
     <div class="header-inner">
       <div class="brand">
         <span class="brand-title">DAILY SIGNAL — MS WORK EDITION</span>
-        <span class="brand-sub">2026/12/23 (Wed) 発行</span>
+        <span class="brand-sub">2026/12/24 (Thu) 発行</span>
       </div>
       <div class="nav-group">
         <a class="tab-link active" href="./work.html">💼 MS仕事用</a>
@@ -366,23 +366,23 @@
       <div class="card-meta">
         <span class="badge badge-ms">Microsoft 基盤・セキュリティ</span>
         
-        <span class="tag">#Ivanti</span>
+        <span class="tag">#Exchange Online</span>
         
-        <span class="tag">#セキュリティインシデント</span>
+        <span class="tag">#セキュリティ</span>
         
-        <span class="tag">#M365不正アクセス</span>
+        <span class="tag">#脆弱性</span>
         
       </div>
-      <h2 class="article-title">IvantiのITSMクラウド被害と、連携認証情報を悪用したM365不正アクセスの脅威</h2>
+      <h2 class="article-title">Ivanti ITSM経由の不正アクセスとExchange Serverを狙う最新セキュリティ動向</h2>
 
       <div class="block">
         <div class="block-title">📖 これまでのあらすじ・前提</div>
-        <p>Ivantiのクラウド型ITSM製品において、AI駆動型攻撃を含む深刻なサイバー攻撃が発生し、サービスが全面停止する事態となりました。攻撃者はシステムの脆弱性を突くだけでなく、保存されていた外部サービスとの連携認証情報までを標的にしました。その結果、連携先であるMicrosoft 365環境への不正アクセスへと被害が拡大し、認証情報の流出や悪用が確認されています。管理者にとって、外部SaaSとM365を繋ぐ「クレデンシャル（認証情報）」の管理リスクが改めて浮き彫りになりました。</p>
+        <p>近年、企業のITインフラストラクチャを標的にしたサプライチェーン攻撃や、オンプレミスとクラウドの境界を突いた高度なサイバー攻撃が相次いで報告されている。特にIvantiのITSM製品における連携認証情報の悪用や、Microsoftが「Storm-3429」として追跡する攻撃グループの動向は、多くの組織で警戒されている。管理者にとって、M365やオンプレミス環境の双方を横断したセキュリティ・ガバナンスの強化は喫緊の課題となっている。</p>
       </div>
 
       <div class="block">
         <div class="block-title">🔍 何が起きたか・構造の解説</div>
-        <p>今回の攻撃の核心は、単一のクラウドサービス（Ivanti ITSM）の踏み台化にとどまらず、そこに紐づくマルチテナントやAPI連携の認証情報が芋づる式に悪用された点にあります。攻撃者はAIツール「ARTEX」などを活用して侵入の自動化・効率化を図り、クラウド間の信頼関係や連携設定の隙を突き破りました。M365側から見れば正当な認証情報を用いたアクセスとして処理されてしまうため、標準的なログ監視だけでは不正の検知が遅れやすいという構造的な弱点があります。組織横断的なシステム連携が、そのままセキュリティ上のアタックサーフェス（攻撃面）を広げるリスクを示唆しています。</p>
+        <p>今回のインシデントでは、Ivanti ITSM製品の脆弱性や連携設定の不備が悪用され、攻撃者がM365環境への不正サインインや共有メールボックスへのアクセスを試みる手口が確認されている。オンプレミスのExchange ServerにおいてもDecember 2026のセキュリティアップデートやCVE-2026-145693への対応が必要となるなど、ハイブリッド環境特有の隙を突かれるリスクが顕在化した。単一のシステムだけでなく、外部連携サービスも含めた包括的なアクセス権限の監査が求められる構造にある。</p>
       </div>
 
       <div class="block">
@@ -391,17 +391,17 @@
           
           <div class="flow-step">
             <span class="flow-num">STEP 1</span>
-            Ivanti ITSMクラウドへのAI駆動型サイバー攻撃とサービス停止が発生
+            サードパーティ製品（Ivanti ITSM等）の脆弱性や連携認証情報が攻撃者に悪用される
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 2</span>
-            システム内に保持されていたMicrosoft 365との連携用認証情報が搾取される
+            奪取された認証情報やセッションを足がかりに、組織のM365テナントや共有メールボックスへ侵入する
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 3</span>
-            搾取された正当なクレデンシャルを悪用し、M365テナントへの不正アクセスとデータ流出が引き起こされる
+            Exchange Serverのセキュリティ更新適用漏れや古い認証方式の放置が被害を拡大させるリスクとなる
           </div>
           
         </div>
@@ -410,35 +410,35 @@
       
       <div class="glossary">
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-1-1')">📘 ITSMクラウド</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-1-1')">📘 Storm-3429</button>
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-1-2')">📘 アタックサーフェス</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-1-2')">📘 共有メールボックス</button>
         
       </div>
       
       <div id="g-1-1" class="glossary-box">
-        <strong>ITSMクラウド：</strong>ITサービスマネジメント（IT Service Management）機能をクラウド上で提供するシステムの総称。
+        <strong>Storm-3429：</strong>Microsoftが特定のサイバー攻撃グループや活動パターンを追跡するために付与している一時的な脅威グループ名。
       </div>
       
       <div id="g-1-2" class="glossary-box">
-        <strong>アタックサーフェス：</strong>攻撃者がシステムに対して侵入を試みるために利用可能な、脆弱性や露出ポイントの総表面積。
+        <strong>共有メールボックス：</strong>複数のユーザーが共同でメールの送受信や閲覧を行うためのExchange Online上のメールボックス。適切な管理がないと不正アクセスの温床になりやすい。
       </div>
       
       
 
       <div class="contrarian">
         <div class="block-title">⚡ 逆張り・リスク・実務上の注意点</div>
-        <p>「自社のM365テナントのセキュリティ設定を完璧にしているから安全だ」という思い込みは極めて危険です。どれほどM365側の多要素認証（MFA）を強固にしても、外部の連携システム側からAPIキーや特権認証情報が漏洩すれば、正面突破で侵入を許してしまいます。SaaS連携の棚卸しと、最小権限の原則に基づくAPI権限の厳格な見直しが急務です。</p>
+        <p>「クラウドだから安全」という神話を過信し、SaaSと連携するオンプレミス側や外部ツールの管理を軽視していると、予期せぬ踏み台攻撃を受ける。単にパッチを当てるだけでなく、テナント間の連携アプリの権限（APIアクセス権など）を定期的に棚卸しするゼロトラストの徹底が不可欠である。</p>
       </div>
 
       <textarea hidden id="ai-prompt-dd-1">以下のニュースについて深掘りして壁打ちしたいです。
 
-【タイトル】IvantiのITSMクラウド被害と、連携認証情報を悪用したM365不正アクセスの脅威
+【タイトル】Ivanti ITSM経由の不正アクセスとExchange Serverを狙う最新セキュリティ動向
 【カテゴリ】Microsoft 基盤・セキュリティ
-【前提・あらすじ】Ivantiのクラウド型ITSM製品において、AI駆動型攻撃を含む深刻なサイバー攻撃が発生し、サービスが全面停止する事態となりました。攻撃者はシステムの脆弱性を突くだけでなく、保存されていた外部サービスとの連携認証情報までを標的にしました。その結果、連携先であるMicrosoft 365環境への不正アクセスへと被害が拡大し、認証情報の流出や悪用が確認されています。管理者にとって、外部SaaSとM365を繋ぐ「クレデンシャル（認証情報）」の管理リスクが改めて浮き彫りになりました。
-【構造・要点】今回の攻撃の核心は、単一のクラウドサービス（Ivanti ITSM）の踏み台化にとどまらず、そこに紐づくマルチテナントやAPI連携の認証情報が芋づる式に悪用された点にあります。攻撃者はAIツール「ARTEX」などを活用して侵入の自動化・効率化を図り、クラウド間の信頼関係や連携設定の隙を突き破りました。M365側から見れば正当な認証情報を用いたアクセスとして処理されてしまうため、標準的なログ監視だけでは不正の検知が遅れやすいという構造的な弱点があります。組織横断的なシステム連携が、そのままセキュリティ上のアタックサーフェス（攻撃面）を広げるリスクを示唆しています。
-【注意点・逆張り視点】「自社のM365テナントのセキュリティ設定を完璧にしているから安全だ」という思い込みは極めて危険です。どれほどM365側の多要素認証（MFA）を強固にしても、外部の連携システム側からAPIキーや特権認証情報が漏洩すれば、正面突破で侵入を許してしまいます。SaaS連携の棚卸しと、最小権限の原則に基づくAPI権限の厳格な見直しが急務です。
-【元記事URL】https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcGIyblFkSVMyQ3U4V29oNVExNDloWHJMa3p1bG1pRTM4WmNuV1BZdi1CTG9Ic3BNbjR4TnRHWDBPZHdxek41XzhFdWJVSTBUY3luUDNSdDBPWEtjY3Q0cEdaa0llUkJoRXJnbmp0cHN1VnhuRVNhS1lwR2JaNnVNY19iUzhSUkdoMU1PNUtEMmpEU1VzYVNnaFV2Y3A4eVBRYXYzU3cyOUVlZw?oc=5
+【前提・あらすじ】近年、企業のITインフラストラクチャを標的にしたサプライチェーン攻撃や、オンプレミスとクラウドの境界を突いた高度なサイバー攻撃が相次いで報告されている。特にIvantiのITSM製品における連携認証情報の悪用や、Microsoftが「Storm-3429」として追跡する攻撃グループの動向は、多くの組織で警戒されている。管理者にとって、M365やオンプレミス環境の双方を横断したセキュリティ・ガバナンスの強化は喫緊の課題となっている。
+【構造・要点】今回のインシデントでは、Ivanti ITSM製品の脆弱性や連携設定の不備が悪用され、攻撃者がM365環境への不正サインインや共有メールボックスへのアクセスを試みる手口が確認されている。オンプレミスのExchange ServerにおいてもDecember 2026のセキュリティアップデートやCVE-2026-145693への対応が必要となるなど、ハイブリッド環境特有の隙を突かれるリスクが顕在化した。単一のシステムだけでなく、外部連携サービスも含めた包括的なアクセス権限の監査が求められる構造にある。
+【注意点・逆張り視点】「クラウドだから安全」という神話を過信し、SaaSと連携するオンプレミス側や外部ツールの管理を軽視していると、予期せぬ踏み台攻撃を受ける。単にパッチを当てるだけでなく、テナント間の連携アプリの権限（APIアクセス権など）を定期的に棚卸しするゼロトラストの徹底が不可欠である。
+【元記事URL】https://news.google.com/rss/articles/CBMirAFBVV95cUxNTG1GRVZINWdOQ1MzS0Z4RzZqd3RWcFRiWVNZZnlVM3NGbTZxQThubFJ5MTAzUjdtbE5wbFlsMUpLR3pYNG9WLUJFb29SWU1GM0t6a1F4LTEyMVpYSUs5S1VxOGZ5MmgxQlpsSzRkYmtOZHh6czYyUGNMVkFZRVItTnRJWUpVemtaOXlRYUJaRDJhZDBtUnlvRVNNSTVGd2pRcDUtYk94MVhBTlc5?oc=5
 
 上記を踏まえて、以下の観点でさらに踏み込んで解説してください。
 1. エンタープライズ環境（Microsoft 365 / Azure / Intune / Entra ID等）の実務・設計への具体的な影響
@@ -446,10 +446,10 @@
 3. 次に私が深掘り・確認すべき論点（3つ）</textarea>
 
       <div class="card-footer">
-        <a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcGIyblFkSVMyQ3U4V29oNVExNDloWHJMa3p1bG1pRTM4WmNuV1BZdi1CTG9Ic3BNbjR4TnRHWDBPZHdxek41XzhFdWJVSTBUY3luUDNSdDBPWEtjY3Q0cEdaa0llUkJoRXJnbmp0cHN1VnhuRVNhS1lwR2JaNnVNY19iUzhSUkdoMU1PNUtEMmpEU1VzYVNnaFV2Y3A4eVBRYXYzU3cyOUVlZw?oc=5" target="_blank" rel="noopener">元記事を読む ↗</a>
+        <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxNTG1GRVZINWdOQ1MzS0Z4RzZqd3RWcFRiWVNZZnlVM3NGbTZxQThubFJ5MTAzUjdtbE5wbFlsMUpLR3pYNG9WLUJFb29SWU1GM0t6a1F4LTEyMVpYSUs5S1VxOGZ5MmgxQlpsSzRkYmtOZHh6czYyUGNMVkFZRVItTnRJWUpVemtaOXlRYUJaRDJhZDBtUnlvRVNNSTVGd2pRcDUtYk94MVhBTlc5?oc=5" target="_blank" rel="noopener">元記事を読む ↗</a>
         <div class="footer-actions">
           <button class="ai-btn" onclick="openDeepDive('ai-prompt-dd-1')">🤖 AIで深掘り</button>
-          <button class="memo-btn" data-title="IvantiのITSMクラウド被害と、連携認証情報を悪用したM365不正アクセスの脅威" data-url="https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcGIyblFkSVMyQ3U4V29oNVExNDloWHJMa3p1bG1pRTM4WmNuV1BZdi1CTG9Ic3BNbjR4TnRHWDBPZHdxek41XzhFdWJVSTBUY3luUDNSdDBPWEtjY3Q0cEdaa0llUkJoRXJnbmp0cHN1VnhuRVNhS1lwR2JaNnVNY19iUzhSUkdoMU1PNUtEMmpEU1VzYVNnaFV2Y3A4eVBRYXYzU3cyOUVlZw?oc=5" onclick="toggleMemo(this)">🔖 メモに追加</button>
+          <button class="memo-btn" data-title="Ivanti ITSM経由の不正アクセスとExchange Serverを狙う最新セキュリティ動向" data-url="https://news.google.com/rss/articles/CBMirAFBVV95cUxNTG1GRVZINWdOQ1MzS0Z4RzZqd3RWcFRiWVNZZnlVM3NGbTZxQThubFJ5MTAzUjdtbE5wbFlsMUpLR3pYNG9WLUJFb29SWU1GM0t6a1F4LTEyMVpYSUs5S1VxOGZ5MmgxQlpsSzRkYmtOZHh6czYyUGNMVkFZRVItTnRJWUpVemtaOXlRYUJaRDJhZDBtUnlvRVNNSTVGd2pRcDUtYk94MVhBTlc5?oc=5" onclick="toggleMemo(this)">🔖 メモに追加</button>
         </div>
       </div>
     </article>
@@ -461,21 +461,21 @@
         
         <span class="tag">#Copilot</span>
         
-        <span class="tag">#OpenAI</span>
+        <span class="tag">#アプリ移行</span>
         
-        <span class="tag">#新機能アップデート</span>
+        <span class="tag">#ライセンス</span>
         
       </div>
-      <h2 class="article-title">Microsoft CopilotにGPT-6.3 Astraが実装、主要アプリでの利用が可能に</h2>
+      <h2 class="article-title">Microsoft Copilotの移行期限とチャット履歴保存の重要性</h2>
 
       <div class="block">
         <div class="block-title">📖 これまでのあらすじ・前提</div>
-        <p>Microsoftは、同社の生成AIサービスであるMicrosoft Copilotにおいて、OpenAIの最新かつ高度なモデル「GPT-6.3 Astra」の提供を開始しました。これに伴い、日常的に利用される主要なMicrosoft 365アプリケーション内からもシームレスに同モデルへのアクセスが可能となります。企業におけるAI活用のハードルが下がる一方で、利用者は新しいモデルの特性や機能変化へのキャッチアップを迫られることになります。</p>
+        <p>MicrosoftはAI機能の統合とユーザーエクスペリエンスの刷新を進めており、主要なAIアシスタントである「Microsoft Copilot」においてもアプリの統合や仕様変更を急ピッチで進めている。ユーザーや管理者は、従来の利用方法から新しい統合アプリケーション環境への移行を余儀なくされており、適切な手順を踏まないとこれまでのデータや利便性が損なわれるリスクがある。</p>
       </div>
 
       <div class="block">
         <div class="block-title">🔍 何が起きたか・構造の解説</div>
-        <p>今回のアップデートの最大のポイントは、単なるチャットインターフェースの刷新に留まらず、業務アプリ（Word、Excel、Teamsなど）の内部で最先端の推論能力を持つLLMが直接駆動する点にあります。GPT-6.3 Astraの導入により、複雑なデータ分析や長文の要約、高度なコード生成などの精度が大幅に向上し、実務におけるAIの「壁」を一つ押し上げます。管理者の視点では、新モデルの導入によって情報漏洩リスクやプロンプトインジェクションへの対策を再確認する必要があり、機能拡張とガバナンスの両立が問われる局面となります。</p>
+        <p>MicrosoftはCopilotのチャット履歴を維持するための移行期限を年末に設定しており、指定された統合アプリへ期日までにサインインしてアクセスしない場合、過去のチャット履歴が消失する可能性があることをアナウンスしている。企業ユーザーにおいても、個人用アカウントと組織用アカウントの混在や、クライアントアプリのアップデート遅延によって意図せず履歴が失われるトラブルが懸念される。単なるツールの変更ではなく、従業員の利用継続性とデータ継承を担保するための管理者側の周知が急務となっている。</p>
       </div>
 
       <div class="block">
@@ -484,17 +484,17 @@
           
           <div class="flow-step">
             <span class="flow-num">STEP 1</span>
-            OpenAIの最新大規模言語モデル「GPT-6.3 Astra」がMicrosoft Copilotへ統合される
+            MicrosoftによるCopilotアプリの統合およびプラットフォームの仕様変更が実施される
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 2</span>
-            ユーザーが利用する主要なM365アプリから最先端のAI機能が直接呼び出せるようになる
+            ユーザーが指定期限までに新アプリへのサインインやデータ同期を行わない事態が発生する
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 3</span>
-            業務効率化の爆発的な加速と同時に、組織内でのAI利用ガバナンスの見直しが必要になる
+            これまでの貴重なチャット履歴や文脈情報が失われ、業務効率やUXに悪影響を及ぼす
           </div>
           
         </div>
@@ -503,35 +503,35 @@
       
       <div class="glossary">
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-2-1')">📘 GPT-6.3 Astra</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-2-1')">📘 統合Copilotアプリ</button>
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-2-2')">📘 LLM</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-2-2')">📘 チャット履歴の維持</button>
         
       </div>
       
       <div id="g-2-1" class="glossary-box">
-        <strong>GPT-6.3 Astra：</strong>高度な推論能力とマルチモーダル処理を備えた、OpenAIが開発した最新鋭の大規模言語モデル。
+        <strong>統合Copilotアプリ：</strong>これ分散していたCopilotの機能やアクセス口を一本化し、一貫したAI体験を提供するMicrosoftの公式アプリケーション。
       </div>
       
       <div id="g-2-2" class="glossary-box">
-        <strong>LLM：</strong>大規模言語モデル（Large Language Models）の略。膨大なテキストデータを学習したAIの基盤技術。
+        <strong>チャット履歴の維持：</strong>過去にAIとやり取りしたコンテキストをクラウド上に保持し、継続的なタスクに活用できるようにするための仕組み。
       </div>
       
       
 
       <div class="contrarian">
         <div class="block-title">⚡ 逆張り・リスク・実務上の注意点</div>
-        <p>AIの性能が向上するほど「何でも自動でやってくれる」という過度な期待が生じがちですが、ハルシネーション（誤情報の生成）や機密データの不適切利用のリスクはモデルが進化してもゼロにはなりません。機能追加に飛びつくだけでなく、サンドボックス環境でのテストや、利用部門ごとのガイドライン策定を同時に進めることが実務上不可欠です。</p>
+        <p>「単なるUIのアップデートだから放置しても大丈夫だろう」と軽く見ていると、ユーザーが蓄積してきたAIとの対話資産（プロンプトの履歴など）が一瞬で消え去り、社内からの問い合わせや業務の停滞を招く。情シスとしては、単なる告知の転送にとどまらず、利用推奨アプリの強制やキャッチアップ支援をセットで計画すべきである。</p>
       </div>
 
       <textarea hidden id="ai-prompt-dd-2">以下のニュースについて深掘りして壁打ちしたいです。
 
-【タイトル】Microsoft CopilotにGPT-6.3 Astraが実装、主要アプリでの利用が可能に
+【タイトル】Microsoft Copilotの移行期限とチャット履歴保存の重要性
 【カテゴリ】Microsoft AI・クラウド・モダンワーク
-【前提・あらすじ】Microsoftは、同社の生成AIサービスであるMicrosoft Copilotにおいて、OpenAIの最新かつ高度なモデル「GPT-6.3 Astra」の提供を開始しました。これに伴い、日常的に利用される主要なMicrosoft 365アプリケーション内からもシームレスに同モデルへのアクセスが可能となります。企業におけるAI活用のハードルが下がる一方で、利用者は新しいモデルの特性や機能変化へのキャッチアップを迫られることになります。
-【構造・要点】今回のアップデートの最大のポイントは、単なるチャットインターフェースの刷新に留まらず、業務アプリ（Word、Excel、Teamsなど）の内部で最先端の推論能力を持つLLMが直接駆動する点にあります。GPT-6.3 Astraの導入により、複雑なデータ分析や長文の要約、高度なコード生成などの精度が大幅に向上し、実務におけるAIの「壁」を一つ押し上げます。管理者の視点では、新モデルの導入によって情報漏洩リスクやプロンプトインジェクションへの対策を再確認する必要があり、機能拡張とガバナンスの両立が問われる局面となります。
-【注意点・逆張り視点】AIの性能が向上するほど「何でも自動でやってくれる」という過度な期待が生じがちですが、ハルシネーション（誤情報の生成）や機密データの不適切利用のリスクはモデルが進化してもゼロにはなりません。機能追加に飛びつくだけでなく、サンドボックス環境でのテストや、利用部門ごとのガイドライン策定を同時に進めることが実務上不可欠です。
-【元記事URL】https://news.google.com/rss/articles/CBMirwFBVV95cUxNdVJpRE5zRTFpT3V2czc1YTV0TXJBckttcVJHNEd0VGYxbnQtbkNVMjJ3Z19EeVFneldtYlZSS1QyQ1pRX21FUm0tYXd1SjNpdzBOMEZfLWJfSHQtNEQwazJEVzRKVEU3a1RoWUtZS3JGR0xZZm1CS2ZGdHkyWnNqeENneVpJUDF6ejRjYThnMHY3ZUM1TklvVXRraHo4X0tSbGRaY1daakxjbzJXN3Vn?oc=5
+【前提・あらすじ】MicrosoftはAI機能の統合とユーザーエクスペリエンスの刷新を進めており、主要なAIアシスタントである「Microsoft Copilot」においてもアプリの統合や仕様変更を急ピッチで進めている。ユーザーや管理者は、従来の利用方法から新しい統合アプリケーション環境への移行を余儀なくされており、適切な手順を踏まないとこれまでのデータや利便性が損なわれるリスクがある。
+【構造・要点】MicrosoftはCopilotのチャット履歴を維持するための移行期限を年末に設定しており、指定された統合アプリへ期日までにサインインしてアクセスしない場合、過去のチャット履歴が消失する可能性があることをアナウンスしている。企業ユーザーにおいても、個人用アカウントと組織用アカウントの混在や、クライアントアプリのアップデート遅延によって意図せず履歴が失われるトラブルが懸念される。単なるツールの変更ではなく、従業員の利用継続性とデータ継承を担保するための管理者側の周知が急務となっている。
+【注意点・逆張り視点】「単なるUIのアップデートだから放置しても大丈夫だろう」と軽く見ていると、ユーザーが蓄積してきたAIとの対話資産（プロンプトの履歴など）が一瞬で消え去り、社内からの問い合わせや業務の停滞を招く。情シスとしては、単なる告知の転送にとどまらず、利用推奨アプリの強制やキャッチアップ支援をセットで計画すべきである。
+【元記事URL】https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wZFJud256V1BRS0R2ZDRlOGNCRUtfZWJyQUEtajRpRGZBLXU2MnVtV2dOSldzMTFPLTV6dmtjMWZMbkl4V1kzUUxZa1VTQVBaOTRKek9zSmFhZjdjX3ZkSnFSTDJ1Qlh4?oc=5
 
 上記を踏まえて、以下の観点でさらに踏み込んで解説してください。
 1. エンタープライズ環境（Microsoft 365 / Azure / Intune / Entra ID等）の実務・設計への具体的な影響
@@ -539,10 +539,10 @@
 3. 次に私が深掘り・確認すべき論点（3つ）</textarea>
 
       <div class="card-footer">
-        <a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxNdVJpRE5zRTFpT3V2czc1YTV0TXJBckttcVJHNEd0VGYxbnQtbkNVMjJ3Z19EeVFneldtYlZSS1QyQ1pRX21FUm0tYXd1SjNpdzBOMEZfLWJfSHQtNEQwazJEVzRKVEU3a1RoWUtZS3JGR0xZZm1CS2ZGdHkyWnNqeENneVpJUDF6ejRjYThnMHY3ZUM1TklvVXRraHo4X0tSbGRaY1daakxjbzJXN3Vn?oc=5" target="_blank" rel="noopener">元記事を読む ↗</a>
+        <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wZFJud256V1BRS0R2ZDRlOGNCRUtfZWJyQUEtajRpRGZBLXU2MnVtV2dOSldzMTFPLTV6dmtjMWZMbkl4V1kzUUxZa1VTQVBaOTRKek9zSmFhZjdjX3ZkSnFSTDJ1Qlh4?oc=5" target="_blank" rel="noopener">元記事を読む ↗</a>
         <div class="footer-actions">
           <button class="ai-btn" onclick="openDeepDive('ai-prompt-dd-2')">🤖 AIで深掘り</button>
-          <button class="memo-btn" data-title="Microsoft CopilotにGPT-6.3 Astraが実装、主要アプリでの利用が可能に" data-url="https://news.google.com/rss/articles/CBMirwFBVV95cUxNdVJpRE5zRTFpT3V2czc1YTV0TXJBckttcVJHNEd0VGYxbnQtbkNVMjJ3Z19EeVFneldtYlZSS1QyQ1pRX21FUm0tYXd1SjNpdzBOMEZfLWJfSHQtNEQwazJEVzRKVEU3a1RoWUtZS3JGR0xZZm1CS2ZGdHkyWnNqeENneVpJUDF6ejRjYThnMHY3ZUM1TklvVXRraHo4X0tSbGRaY1daakxjbzJXN3Vn?oc=5" onclick="toggleMemo(this)">🔖 メモに追加</button>
+          <button class="memo-btn" data-title="Microsoft Copilotの移行期限とチャット履歴保存の重要性" data-url="https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wZFJud256V1BRS0R2ZDRlOGNCRUtfZWJyQUEtajRpRGZBLXU2MnVtV2dOSldzMTFPLTV6dmtjMWZMbkl4V1kzUUxZa1VTQVBaOTRKek9zSmFhZjdjX3ZkSnFSTDJ1Qlh4?oc=5" onclick="toggleMemo(this)">🔖 メモに追加</button>
         </div>
       </div>
     </article>
@@ -557,26 +557,26 @@
           <div class="card-meta">
             <span class="badge badge-ms">MS小ネタ</span>
           </div>
-          <h3 class="radar-title">Microsoft Copilotのサインイン期限に関する直近の注意事項</h3>
-          <p class="radar-body">Microsoft Copilotの利用において特定のサインイン期限が設定されており、未対応の場合はこれまでのチャット履歴が喪失する恐れがあります。企業ユーザーや個人利用者を問わず、期日までにアカウントの再認証や規定の対応を済ませることが強く推奨されています。予期せぬデータ消失を防ぐため、管理者から社内ユーザーへの注意喚起が必要です。</p>
-          <div class="radar-why"><strong>なぜ今話題？：</strong>期日目前に迫った仕様変更であり、見落とすと業務上のチャット資産が失われる実害があるため。</div>
+          <h3 class="radar-title">Mac標準「メール」アプリでのExchange Online利用に関する注意点</h3>
+          <p class="radar-body">Exchange OnlineのEWS（Exchange Web Services）のサポートが2027年4月1日に終了予定。Macの標準メールアプリなどで影響が出るため、情シス部門による事前のクライアント環境の確認と移行計画の策定が急務となっている。</p>
+          <div class="radar-why"><strong>なぜ今話題？：</strong>長期的なレガシープロトコル廃止の流れの一環であり、今から代替手段の検証を進めないと直前に現場でトラブルが多発するため。</div>
         </div>
 
         <textarea hidden id="ai-prompt-qr-1">以下のトピックについて、もう少し詳しく教えてください。
 
-【タイトル】Microsoft Copilotのサインイン期限に関する直近の注意事項
+【タイトル】Mac標準「メール」アプリでのExchange Online利用に関する注意点
 【カテゴリ】MS小ネタ
-【概要】Microsoft Copilotの利用において特定のサインイン期限が設定されており、未対応の場合はこれまでのチャット履歴が喪失する恐れがあります。企業ユーザーや個人利用者を問わず、期日までにアカウントの再認証や規定の対応を済ませることが強く推奨されています。予期せぬデータ消失を防ぐため、管理者から社内ユーザーへの注意喚起が必要です。
-【なぜ今話題か】期日目前に迫った仕様変更であり、見落とすと業務上のチャット資産が失われる実害があるため。
-【元記事URL】https://news.google.com/rss/articles/CBMidEFVX3lxTE94Ykc2LW5jT25GX0pvZmRzSTdWVTNxZmpadWQyNk9mbTE3c05Ta2ZCNDhJN1ZqM0dQZ3c0Q2tiNnZmT0pURzRybXJ3TnY5bTRqNXFaMGpWLUp1S0ktd3BhNkE1NjdlNXJMQVFRcUhQVjJWOF82?oc=5
+【概要】Exchange OnlineのEWS（Exchange Web Services）のサポートが2027年4月1日に終了予定。Macの標準メールアプリなどで影響が出るため、情シス部門による事前のクライアント環境の確認と移行計画の策定が急務となっている。
+【なぜ今話題か】長期的なレガシープロトコル廃止の流れの一環であり、今から代替手段の検証を進めないと直前に現場でトラブルが多発するため。
+【元記事URL】https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4X0Zka2tXaXVEX0c1UWxvMUgwMmtRYVZTWDlvZnFjQWdBNFpCSHBNLWc5blgxQ1VtMVBGVlg5LTQ5MDJiLVFDaWF2d0Fvc0hXZFQ3RUZBTHI3TjE2emdpa01sakJ1ajZt?oc=5
 
 前提知識がなくてもわかるように背景を整理したうえで、今後注目すべきポイントを3点挙げてください。</textarea>
 
         <div class="card-footer">
-          <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE94Ykc2LW5jT25GX0pvZmRzSTdWVTNxZmpadWQyNk9mbTE3c05Ta2ZCNDhJN1ZqM0dQZ3c0Q2tiNnZmT0pURzRybXJ3TnY5bTRqNXFaMGpWLUp1S0ktd3BhNkE1NjdlNXJMQVFRcUhQVjJWOF82?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
+          <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4X0Zka2tXaXVEX0c1UWxvMUgwMmtRYVZTWDlvZnFjQWdBNFpCSHBNLWc5blgxQ1VtMVBGVlg5LTQ5MDJiLVFDaWF2d0Fvc0hXZFQ3RUZBTHI3TjE2emdpa01sakJ1ajZt?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
           <div class="footer-actions">
             <button class="ai-btn" onclick="openDeepDive('ai-prompt-qr-1')">🤖 深掘り</button>
-            <button class="memo-btn" data-title="Microsoft Copilotのサインイン期限に関する直近の注意事項" data-url="https://news.google.com/rss/articles/CBMidEFVX3lxTE94Ykc2LW5jT25GX0pvZmRzSTdWVTNxZmpadWQyNk9mbTE3c05Ta2ZCNDhJN1ZqM0dQZ3c0Q2tiNnZmT0pURzRybXJ3TnY5bTRqNXFaMGpWLUp1S0ktd3BhNkE1NjdlNXJMQVFRcUhQVjJWOF82?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
+            <button class="memo-btn" data-title="Mac標準「メール」アプリでのExchange Online利用に関する注意点" data-url="https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4X0Zka2tXaXVEX0c1UWxvMUgwMmtRYVZTWDlvZnFjQWdBNFpCSHBNLWc5blgxQ1VtMVBGVlg5LTQ5MDJiLVFDaWF2d0Fvc0hXZFQ3RUZBTHI3TjE2emdpa01sakJ1ajZt?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
           </div>
         </div>
       </article>
@@ -586,26 +586,26 @@
           <div class="card-meta">
             <span class="badge badge-ms">MS小ネタ</span>
           </div>
-          <h3 class="radar-title">Microsoft IntuneによるローカルAIエージェントのガバナンス手法</h3>
-          <p class="radar-body">従業員がマネージドデバイス上でローカルAIエージェントを利用し、ファイル分析や外部サービス連携を行う動きが広がっています。これに対し、Microsoft Intuneを活用して社内端末上のAIエージェントの動作や権限を統制するガイドラインが公開されました。野良AIの暴走を防ぎつつ安全に生産性を高めるための管理手法として注目されています。</p>
-          <div class="radar-why"><strong>なぜ今話題？：</strong>端末上で動くローカルAIの普及に伴い、情シス部門における新たなシャドーAI対策が急務となっているため。</div>
+          <h3 class="radar-title">Microsoft IntuneでのWindows Server管理機能の拡充</h3>
+          <p class="radar-body">これまでPC中心だったMicrosoft Intuneを用いたクラウド管理の対象が、ワークステーション等で利用されるWindows Serverにも拡大。クラウド側から一元的にポリシーやセキュリティを統括できるようになり、インフラ管理の柔軟性が向上する。</p>
+          <div class="radar-why"><strong>なぜ今話題？：</strong>オンプレミスサーバーのクラウド統合を進める企業が増える中、管理工数を削減する現実的なアプローチとして注目されているため。</div>
         </div>
 
         <textarea hidden id="ai-prompt-qr-2">以下のトピックについて、もう少し詳しく教えてください。
 
-【タイトル】Microsoft IntuneによるローカルAIエージェントのガバナンス手法
+【タイトル】Microsoft IntuneでのWindows Server管理機能の拡充
 【カテゴリ】MS小ネタ
-【概要】従業員がマネージドデバイス上でローカルAIエージェントを利用し、ファイル分析や外部サービス連携を行う動きが広がっています。これに対し、Microsoft Intuneを活用して社内端末上のAIエージェントの動作や権限を統制するガイドラインが公開されました。野良AIの暴走を防ぎつつ安全に生産性を高めるための管理手法として注目されています。
-【なぜ今話題か】端末上で動くローカルAIの普及に伴い、情シス部門における新たなシャドーAI対策が急務となっているため。
-【元記事URL】https://techcommunity.microsoft.com/t5/intune-customer-success/a-guide-to-governing-local-ai-agents-with-intune/ba-p/4573284
+【概要】これまでPC中心だったMicrosoft Intuneを用いたクラウド管理の対象が、ワークステーション等で利用されるWindows Serverにも拡大。クラウド側から一元的にポリシーやセキュリティを統括できるようになり、インフラ管理の柔軟性が向上する。
+【なぜ今話題か】オンプレミスサーバーのクラウド統合を進める企業が増える中、管理工数を削減する現実的なアプローチとして注目されているため。
+【元記事URL】https://techcommunity.microsoft.com/t5/intune-customer-success/manage-windows-servers-alongside-pcs-with-microsoft-intune/ba-p/4572643
 
 前提知識がなくてもわかるように背景を整理したうえで、今後注目すべきポイントを3点挙げてください。</textarea>
 
         <div class="card-footer">
-          <a href="https://techcommunity.microsoft.com/t5/intune-customer-success/a-guide-to-governing-local-ai-agents-with-intune/ba-p/4573284" target="_blank" rel="noopener">元記事 ↗</a>
+          <a href="https://techcommunity.microsoft.com/t5/intune-customer-success/manage-windows-servers-alongside-pcs-with-microsoft-intune/ba-p/4572643" target="_blank" rel="noopener">元記事 ↗</a>
           <div class="footer-actions">
             <button class="ai-btn" onclick="openDeepDive('ai-prompt-qr-2')">🤖 深掘り</button>
-            <button class="memo-btn" data-title="Microsoft IntuneによるローカルAIエージェントのガバナンス手法" data-url="https://techcommunity.microsoft.com/t5/intune-customer-success/a-guide-to-governing-local-ai-agents-with-intune/ba-p/4573284" onclick="toggleMemo(this)">🔖 メモ</button>
+            <button class="memo-btn" data-title="Microsoft IntuneでのWindows Server管理機能の拡充" data-url="https://techcommunity.microsoft.com/t5/intune-customer-success/manage-windows-servers-alongside-pcs-with-microsoft-intune/ba-p/4572643" onclick="toggleMemo(this)">🔖 メモ</button>
           </div>
         </div>
       </article>
@@ -615,8 +615,8 @@
 
     <div class="section-label">Cross Analysis — 編集長コラム</div>
     <section class="column-card">
-      <h2 class="article-title">SaaS連携の便利さと裏腹に拡大する「認証・AIガバナンス」の盲点</h2>
-      <p style="margin:0;">本日のニュースでは、Ivantiのインシデントに代表される外部SaaS連携を狙った認証情報の悪用と、IntuneによるローカルAIのガバナンス、そしてCopilotのアップデートやサインイン期限というAI・クラウド実務の話題が並びました。これらに共通するのは、「利便性を求めてシステムやAIを接続・拡張するほど、管理者の目が届かないアタックサーフェスやデータ消失リスクが膨らむ」という構造です。単なる機能の導入やバージョンアップの追従だけでなく、どこにクレデンシャルが保持され、誰がどの権限でAIを動かしているのかという『接続点』の把握こそが、今のIT管理者に求められる最大の防衛策と言えます。</p>
+      <h2 class="article-title">境界防御の崩壊とクラウド管理の統合：情シスが今直面しているパラダイムシフト</h2>
+      <p style="margin:0;">本日のニュースでは、サードパーティ製ITSMツールやレガシープロトコルを狙った不正アクセスと、IntuneやCopilotに見られるクラウド基盤の統合・仕様変更が同時にクローズアップされています。これらは一見異なる事象に見えますが、「従来のオンプレミスや個別ツールの境界線が曖昧になり、クラウド側の厳格なガバナンスと一本化された管理が不可欠になっている」という共通の文脈で繋がっています。エンジニアや管理者は、単体のパッチ適用やアプリ更新に終始するのではなく、組織全体の認証経路とデバイス・データのライフサイクルを一気通貫で見直す視点を持たなければなりません。</p>
     </section>
   </main>
 
@@ -689,7 +689,7 @@
     }
 
     function copyMemos() {
-      const lines = ["**📌 気になったトピック (2026/12/23 (Wed))**"];
+      const lines = ["**📌 気になったトピック (2026/12/24 (Thu))**"];
       for (const [title, url] of savedMemos.entries()) {
         lines.push(`- ${title}\n  ${url}`);
       }
