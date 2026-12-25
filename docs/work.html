@@ -347,7 +347,7 @@
     <div class="header-inner">
       <div class="brand">
         <span class="brand-title">DAILY SIGNAL — MS WORK EDITION</span>
-        <span class="brand-sub">2026/12/24 (Thu) 発行</span>
+        <span class="brand-sub">2026/12/25 (Fri) 発行</span>
       </div>
       <div class="nav-group">
         <a class="tab-link active" href="./work.html">💼 MS仕事用</a>
@@ -366,23 +366,23 @@
       <div class="card-meta">
         <span class="badge badge-ms">Microsoft 基盤・セキュリティ</span>
         
-        <span class="tag">#Exchange Online</span>
+        <span class="tag">#Intune</span>
         
-        <span class="tag">#セキュリティ</span>
+        <span class="tag">#Windows Autopilot</span>
         
-        <span class="tag">#脆弱性</span>
+        <span class="tag">#エンドポイント管理</span>
         
       </div>
-      <h2 class="article-title">Ivanti ITSM経由の不正アクセスとExchange Serverを狙う最新セキュリティ動向</h2>
+      <h2 class="article-title">Windows Autopilotデバイス準備におけるデスクトップオンボーディングの導入</h2>
 
       <div class="block">
         <div class="block-title">📖 これまでのあらすじ・前提</div>
-        <p>近年、企業のITインフラストラクチャを標的にしたサプライチェーン攻撃や、オンプレミスとクラウドの境界を突いた高度なサイバー攻撃が相次いで報告されている。特にIvantiのITSM製品における連携認証情報の悪用や、Microsoftが「Storm-3429」として追跡する攻撃グループの動向は、多くの組織で警戒されている。管理者にとって、M365やオンプレミス環境の双方を横断したセキュリティ・ガバナンスの強化は喫緊の課題となっている。</p>
+        <p>Windows Autopilotによるデバイスのプロビジョニングは、企業のキッティング自動化において不可欠な基盤となっています。しかし、従来の仕組みでは、必要なアプリのインストールが完了してデスクトップ画面に到達するまでの進捗が不透明であり、ユーザーや管理者がやきもきする場面が少なくありませんでした。こうした「ブラックボックス化」しがちな初期セットアップの体験を改善するため、Microsoftは新たなオンボーディング機能を展開しました。</p>
       </div>
 
       <div class="block">
         <div class="block-title">🔍 何が起きたか・構造の解説</div>
-        <p>今回のインシデントでは、Ivanti ITSM製品の脆弱性や連携設定の不備が悪用され、攻撃者がM365環境への不正サインインや共有メールボックスへのアクセスを試みる手口が確認されている。オンプレミスのExchange ServerにおいてもDecember 2026のセキュリティアップデートやCVE-2026-145693への対応が必要となるなど、ハイブリッド環境特有の隙を突かれるリスクが顕在化した。単一のシステムだけでなく、外部連携サービスも含めた包括的なアクセス権限の監査が求められる構造にある。</p>
+        <p>今回導入されたデスクトップオンボーディング機能では、ユーザーがWindowsのデスクトップ画面に到達したあとのアプリインストール状況を、より直感的かつ透明性高く可視化します。何がインストール中で、何がすでに準備完了しており、追加のアクションが必要かどうかが明確になります。これにより、展開プロセスの途中で管理者に問い合わせが殺到するのを防ぎ、ユーザー自身が現在の状態を正しく把握できるようになります。</p>
       </div>
 
       <div class="block">
@@ -391,17 +391,17 @@
           
           <div class="flow-step">
             <span class="flow-num">STEP 1</span>
-            サードパーティ製品（Ivanti ITSM等）の脆弱性や連携認証情報が攻撃者に悪用される
+            デバイス準備のプロセスにおいてデスクトップ画面への到達タイミングが前倒しされる
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 2</span>
-            奪取された認証情報やセッションを足がかりに、組織のM365テナントや共有メールボックスへ侵入する
+            バックグラウンドでのアプリインストール状況がユーザーインターフェース上で可視化される
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 3</span>
-            Exchange Serverのセキュリティ更新適用漏れや古い認証方式の放置が被害を拡大させるリスクとなる
+            ヘルプデスクへの問い合わせが削減され、スムーズな初日セットアップが実現する
           </div>
           
         </div>
@@ -410,35 +410,35 @@
       
       <div class="glossary">
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-1-1')">📘 Storm-3429</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-1-1')">📘 Windows Autopilot</button>
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-1-2')">📘 共有メールボックス</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-1-2')">📘 プロビジョニング</button>
         
       </div>
       
       <div id="g-1-1" class="glossary-box">
-        <strong>Storm-3429：</strong>Microsoftが特定のサイバー攻撃グループや活動パターンを追跡するために付与している一時的な脅威グループ名。
+        <strong>Windows Autopilot：</strong>PCの初期セットアップやキッティングをクラウド経由で自動化し、工場出荷状態から社内利用可能な状態へ素早く展開するMicrosoftの仕組み。
       </div>
       
       <div id="g-1-2" class="glossary-box">
-        <strong>共有メールボックス：</strong>複数のユーザーが共同でメールの送受信や閲覧を行うためのExchange Online上のメールボックス。適切な管理がないと不正アクセスの温床になりやすい。
+        <strong>プロビジョニング：</strong>ITリソースやデバイスを利用可能な状態にセットアップし、ユーザーに引き渡すまでの構築・準備プロセスのこと。
       </div>
       
       
 
       <div class="contrarian">
         <div class="block-title">⚡ 逆張り・リスク・実務上の注意点</div>
-        <p>「クラウドだから安全」という神話を過信し、SaaSと連携するオンプレミス側や外部ツールの管理を軽視していると、予期せぬ踏み台攻撃を受ける。単にパッチを当てるだけでなく、テナント間の連携アプリの権限（APIアクセス権など）を定期的に棚卸しするゼロトラストの徹底が不可欠である。</p>
+        <p>デスクトップ画面に早く到達できるようになる反面、必要な業務アプリが揃う前にユーザーが操作を開始してしまい、かえって初期トラブルの問い合わせが増えるリスクがあります。運用時には事前のアナウンスや必須アプリの優先順位付けが重要になります。</p>
       </div>
 
       <textarea hidden id="ai-prompt-dd-1">以下のニュースについて深掘りして壁打ちしたいです。
 
-【タイトル】Ivanti ITSM経由の不正アクセスとExchange Serverを狙う最新セキュリティ動向
+【タイトル】Windows Autopilotデバイス準備におけるデスクトップオンボーディングの導入
 【カテゴリ】Microsoft 基盤・セキュリティ
-【前提・あらすじ】近年、企業のITインフラストラクチャを標的にしたサプライチェーン攻撃や、オンプレミスとクラウドの境界を突いた高度なサイバー攻撃が相次いで報告されている。特にIvantiのITSM製品における連携認証情報の悪用や、Microsoftが「Storm-3429」として追跡する攻撃グループの動向は、多くの組織で警戒されている。管理者にとって、M365やオンプレミス環境の双方を横断したセキュリティ・ガバナンスの強化は喫緊の課題となっている。
-【構造・要点】今回のインシデントでは、Ivanti ITSM製品の脆弱性や連携設定の不備が悪用され、攻撃者がM365環境への不正サインインや共有メールボックスへのアクセスを試みる手口が確認されている。オンプレミスのExchange ServerにおいてもDecember 2026のセキュリティアップデートやCVE-2026-145693への対応が必要となるなど、ハイブリッド環境特有の隙を突かれるリスクが顕在化した。単一のシステムだけでなく、外部連携サービスも含めた包括的なアクセス権限の監査が求められる構造にある。
-【注意点・逆張り視点】「クラウドだから安全」という神話を過信し、SaaSと連携するオンプレミス側や外部ツールの管理を軽視していると、予期せぬ踏み台攻撃を受ける。単にパッチを当てるだけでなく、テナント間の連携アプリの権限（APIアクセス権など）を定期的に棚卸しするゼロトラストの徹底が不可欠である。
-【元記事URL】https://news.google.com/rss/articles/CBMirAFBVV95cUxNTG1GRVZINWdOQ1MzS0Z4RzZqd3RWcFRiWVNZZnlVM3NGbTZxQThubFJ5MTAzUjdtbE5wbFlsMUpLR3pYNG9WLUJFb29SWU1GM0t6a1F4LTEyMVpYSUs5S1VxOGZ5MmgxQlpsSzRkYmtOZHh6czYyUGNMVkFZRVItTnRJWUpVemtaOXlRYUJaRDJhZDBtUnlvRVNNSTVGd2pRcDUtYk94MVhBTlc5?oc=5
+【前提・あらすじ】Windows Autopilotによるデバイスのプロビジョニングは、企業のキッティング自動化において不可欠な基盤となっています。しかし、従来の仕組みでは、必要なアプリのインストールが完了してデスクトップ画面に到達するまでの進捗が不透明であり、ユーザーや管理者がやきもきする場面が少なくありませんでした。こうした「ブラックボックス化」しがちな初期セットアップの体験を改善するため、Microsoftは新たなオンボーディング機能を展開しました。
+【構造・要点】今回導入されたデスクトップオンボーディング機能では、ユーザーがWindowsのデスクトップ画面に到達したあとのアプリインストール状況を、より直感的かつ透明性高く可視化します。何がインストール中で、何がすでに準備完了しており、追加のアクションが必要かどうかが明確になります。これにより、展開プロセスの途中で管理者に問い合わせが殺到するのを防ぎ、ユーザー自身が現在の状態を正しく把握できるようになります。
+【注意点・逆張り視点】デスクトップ画面に早く到達できるようになる反面、必要な業務アプリが揃う前にユーザーが操作を開始してしまい、かえって初期トラブルの問い合わせが増えるリスクがあります。運用時には事前のアナウンスや必須アプリの優先順位付けが重要になります。
+【元記事URL】https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-desktop-onboarding-for-windows-autopilot-device/ba-p/4580811
 
 上記を踏まえて、以下の観点でさらに踏み込んで解説してください。
 1. エンタープライズ環境（Microsoft 365 / Azure / Intune / Entra ID等）の実務・設計への具体的な影響
@@ -446,10 +446,10 @@
 3. 次に私が深掘り・確認すべき論点（3つ）</textarea>
 
       <div class="card-footer">
-        <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxNTG1GRVZINWdOQ1MzS0Z4RzZqd3RWcFRiWVNZZnlVM3NGbTZxQThubFJ5MTAzUjdtbE5wbFlsMUpLR3pYNG9WLUJFb29SWU1GM0t6a1F4LTEyMVpYSUs5S1VxOGZ5MmgxQlpsSzRkYmtOZHh6czYyUGNMVkFZRVItTnRJWUpVemtaOXlRYUJaRDJhZDBtUnlvRVNNSTVGd2pRcDUtYk94MVhBTlc5?oc=5" target="_blank" rel="noopener">元記事を読む ↗</a>
+        <a href="https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-desktop-onboarding-for-windows-autopilot-device/ba-p/4580811" target="_blank" rel="noopener">元記事を読む ↗</a>
         <div class="footer-actions">
           <button class="ai-btn" onclick="openDeepDive('ai-prompt-dd-1')">🤖 AIで深掘り</button>
-          <button class="memo-btn" data-title="Ivanti ITSM経由の不正アクセスとExchange Serverを狙う最新セキュリティ動向" data-url="https://news.google.com/rss/articles/CBMirAFBVV95cUxNTG1GRVZINWdOQ1MzS0Z4RzZqd3RWcFRiWVNZZnlVM3NGbTZxQThubFJ5MTAzUjdtbE5wbFlsMUpLR3pYNG9WLUJFb29SWU1GM0t6a1F4LTEyMVpYSUs5S1VxOGZ5MmgxQlpsSzRkYmtOZHh6czYyUGNMVkFZRVItTnRJWUpVemtaOXlRYUJaRDJhZDBtUnlvRVNNSTVGd2pRcDUtYk94MVhBTlc5?oc=5" onclick="toggleMemo(this)">🔖 メモに追加</button>
+          <button class="memo-btn" data-title="Windows Autopilotデバイス準備におけるデスクトップオンボーディングの導入" data-url="https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-desktop-onboarding-for-windows-autopilot-device/ba-p/4580811" onclick="toggleMemo(this)">🔖 メモに追加</button>
         </div>
       </div>
     </article>
@@ -461,21 +461,23 @@
         
         <span class="tag">#Copilot</span>
         
-        <span class="tag">#アプリ移行</span>
+        <span class="tag">#Edge</span>
         
-        <span class="tag">#ライセンス</span>
+        <span class="tag">#データ同期</span>
+        
+        <span class="tag">#新機能</span>
         
       </div>
-      <h2 class="article-title">Microsoft Copilotの移行期限とチャット履歴保存の重要性</h2>
+      <h2 class="article-title">Microsoft CopilotとEdgeにおけるパスワードおよび閲覧履歴の同期機能の提供へ</h2>
 
       <div class="block">
         <div class="block-title">📖 これまでのあらすじ・前提</div>
-        <p>MicrosoftはAI機能の統合とユーザーエクスペリエンスの刷新を進めており、主要なAIアシスタントである「Microsoft Copilot」においてもアプリの統合や仕様変更を急ピッチで進めている。ユーザーや管理者は、従来の利用方法から新しい統合アプリケーション環境への移行を余儀なくされており、適切な手順を踏まないとこれまでのデータや利便性が損なわれるリスクがある。</p>
+        <p>Microsoftは、生成AIアシスタントである「Microsoft Copilot」とWebブラウザー「Microsoft Edge」の連携を急速に強化しています。これまで両者の間で分断されがちだったデータやコンテキストの共有をスムーズにすることが、ユーザー体験の向上において急務となっていました。こうした背景のもと、ユーザーの利便性を高めるための新たなクロスプラットフォーム同期のロードマップが発表されました。</p>
       </div>
 
       <div class="block">
         <div class="block-title">🔍 何が起きたか・構造の解説</div>
-        <p>MicrosoftはCopilotのチャット履歴を維持するための移行期限を年末に設定しており、指定された統合アプリへ期日までにサインインしてアクセスしない場合、過去のチャット履歴が消失する可能性があることをアナウンスしている。企業ユーザーにおいても、個人用アカウントと組織用アカウントの混在や、クライアントアプリのアップデート遅延によって意図せず履歴が失われるトラブルが懸念される。単なるツールの変更ではなく、従業員の利用継続性とデータ継承を担保するための管理者側の周知が急務となっている。</p>
+        <p>2027年1月中旬より、Microsoft CopilotアプリとEdgeの間で、パスワードや閲覧履歴の同期機能が順次開始される予定です。これにより、AIとのチャットセッションやWebブラウジング時の情報がよりシームレスに統合され、ユーザーはデバイスやインターフェースを跨いだ作業を効率的に行えるようになります。特にセキュリティやプライバシーの境界を保ちつつ利便性をどこまで高められるかが、管理者にとっても注目ポイントとなります。</p>
       </div>
 
       <div class="block">
@@ -484,17 +486,17 @@
           
           <div class="flow-step">
             <span class="flow-num">STEP 1</span>
-            MicrosoftによるCopilotアプリの統合およびプラットフォームの仕様変更が実施される
+            CopilotアプリとEdgeブラウザーの間でアカウントを通じたデータ共有基盤が強化される
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 2</span>
-            ユーザーが指定期限までに新アプリへのサインインやデータ同期を行わない事態が発生する
+            パスワードや閲覧履歴が安全に同期され、AIとの対話や検索の文脈が引き継ぎやすくなる
           </div>
           
           <div class="flow-step">
             <span class="flow-num">STEP 3</span>
-            これまでの貴重なチャット履歴や文脈情報が失われ、業務効率やUXに悪影響を及ぼす
+            ユーザーの日常的なワークフローにおける生産性と利便性が向上する
           </div>
           
         </div>
@@ -503,35 +505,35 @@
       
       <div class="glossary">
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-2-1')">📘 統合Copilotアプリ</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-2-1')">📘 Microsoft Copilot</button>
         
-        <button class="chip" onclick="toggleGlossary(this, 'g-2-2')">📘 チャット履歴の維持</button>
+        <button class="chip" onclick="toggleGlossary(this, 'g-2-2')">📘 クロスプラットフォーム同期</button>
         
       </div>
       
       <div id="g-2-1" class="glossary-box">
-        <strong>統合Copilotアプリ：</strong>これ分散していたCopilotの機能やアクセス口を一本化し、一貫したAI体験を提供するMicrosoftの公式アプリケーション。
+        <strong>Microsoft Copilot：</strong>大規模言語モデル（LLM）をベースに、Microsoft 365やWindows環境全体でユーザーの業務を支援するAIアシスタント。
       </div>
       
       <div id="g-2-2" class="glossary-box">
-        <strong>チャット履歴の維持：</strong>過去にAIとやり取りしたコンテキストをクラウド上に保持し、継続的なタスクに活用できるようにするための仕組み。
+        <strong>クロスプラットフォーム同期：</strong>異なるデバイスやアプリケーション間で、設定やデータ、履歴などを自動的に一致させて共有する仕組み。
       </div>
       
       
 
       <div class="contrarian">
         <div class="block-title">⚡ 逆張り・リスク・実務上の注意点</div>
-        <p>「単なるUIのアップデートだから放置しても大丈夫だろう」と軽く見ていると、ユーザーが蓄積してきたAIとの対話資産（プロンプトの履歴など）が一瞬で消え去り、社内からの問い合わせや業務の停滞を招く。情シスとしては、単なる告知の転送にとどまらず、利用推奨アプリの強制やキャッチアップ支援をセットで計画すべきである。</p>
+        <p>利便性が向上する一方で、ブラウザーの閲覧履歴や保存パスワードといった機微な情報がAIアプリ側と同期されることに対して、企業のセキュリティ部門や情報システム部から慎重な声が上がる可能性があります。社内ポリシーに応じた制御方法の確認が必要です。</p>
       </div>
 
       <textarea hidden id="ai-prompt-dd-2">以下のニュースについて深掘りして壁打ちしたいです。
 
-【タイトル】Microsoft Copilotの移行期限とチャット履歴保存の重要性
+【タイトル】Microsoft CopilotとEdgeにおけるパスワードおよび閲覧履歴の同期機能の提供へ
 【カテゴリ】Microsoft AI・クラウド・モダンワーク
-【前提・あらすじ】MicrosoftはAI機能の統合とユーザーエクスペリエンスの刷新を進めており、主要なAIアシスタントである「Microsoft Copilot」においてもアプリの統合や仕様変更を急ピッチで進めている。ユーザーや管理者は、従来の利用方法から新しい統合アプリケーション環境への移行を余儀なくされており、適切な手順を踏まないとこれまでのデータや利便性が損なわれるリスクがある。
-【構造・要点】MicrosoftはCopilotのチャット履歴を維持するための移行期限を年末に設定しており、指定された統合アプリへ期日までにサインインしてアクセスしない場合、過去のチャット履歴が消失する可能性があることをアナウンスしている。企業ユーザーにおいても、個人用アカウントと組織用アカウントの混在や、クライアントアプリのアップデート遅延によって意図せず履歴が失われるトラブルが懸念される。単なるツールの変更ではなく、従業員の利用継続性とデータ継承を担保するための管理者側の周知が急務となっている。
-【注意点・逆張り視点】「単なるUIのアップデートだから放置しても大丈夫だろう」と軽く見ていると、ユーザーが蓄積してきたAIとの対話資産（プロンプトの履歴など）が一瞬で消え去り、社内からの問い合わせや業務の停滞を招く。情シスとしては、単なる告知の転送にとどまらず、利用推奨アプリの強制やキャッチアップ支援をセットで計画すべきである。
-【元記事URL】https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wZFJud256V1BRS0R2ZDRlOGNCRUtfZWJyQUEtajRpRGZBLXU2MnVtV2dOSldzMTFPLTV6dmtjMWZMbkl4V1kzUUxZa1VTQVBaOTRKek9zSmFhZjdjX3ZkSnFSTDJ1Qlh4?oc=5
+【前提・あらすじ】Microsoftは、生成AIアシスタントである「Microsoft Copilot」とWebブラウザー「Microsoft Edge」の連携を急速に強化しています。これまで両者の間で分断されがちだったデータやコンテキストの共有をスムーズにすることが、ユーザー体験の向上において急務となっていました。こうした背景のもと、ユーザーの利便性を高めるための新たなクロスプラットフォーム同期のロードマップが発表されました。
+【構造・要点】2027年1月中旬より、Microsoft CopilotアプリとEdgeの間で、パスワードや閲覧履歴の同期機能が順次開始される予定です。これにより、AIとのチャットセッションやWebブラウジング時の情報がよりシームレスに統合され、ユーザーはデバイスやインターフェースを跨いだ作業を効率的に行えるようになります。特にセキュリティやプライバシーの境界を保ちつつ利便性をどこまで高められるかが、管理者にとっても注目ポイントとなります。
+【注意点・逆張り視点】利便性が向上する一方で、ブラウザーの閲覧履歴や保存パスワードといった機微な情報がAIアプリ側と同期されることに対して、企業のセキュリティ部門や情報システム部から慎重な声が上がる可能性があります。社内ポリシーに応じた制御方法の確認が必要です。
+【元記事URL】https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hN19STWlvWmRmMWZFOUgzN3R3MTZvVFAxNHktOVZKRWJkOXBOOERoakI3TEFWRWtvOEdzZElub1UyVmtkblhyemwtdXhkZENvYjVuVXFJZDgwVGU3SmRxeGpwQkZFZ05H?oc=5
 
 上記を踏まえて、以下の観点でさらに踏み込んで解説してください。
 1. エンタープライズ環境（Microsoft 365 / Azure / Intune / Entra ID等）の実務・設計への具体的な影響
@@ -539,10 +541,10 @@
 3. 次に私が深掘り・確認すべき論点（3つ）</textarea>
 
       <div class="card-footer">
-        <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wZFJud256V1BRS0R2ZDRlOGNCRUtfZWJyQUEtajRpRGZBLXU2MnVtV2dOSldzMTFPLTV6dmtjMWZMbkl4V1kzUUxZa1VTQVBaOTRKek9zSmFhZjdjX3ZkSnFSTDJ1Qlh4?oc=5" target="_blank" rel="noopener">元記事を読む ↗</a>
+        <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hN19STWlvWmRmMWZFOUgzN3R3MTZvVFAxNHktOVZKRWJkOXBOOERoakI3TEFWRWtvOEdzZElub1UyVmtkblhyemwtdXhkZENvYjVuVXFJZDgwVGU3SmRxeGpwQkZFZ05H?oc=5" target="_blank" rel="noopener">元記事を読む ↗</a>
         <div class="footer-actions">
           <button class="ai-btn" onclick="openDeepDive('ai-prompt-dd-2')">🤖 AIで深掘り</button>
-          <button class="memo-btn" data-title="Microsoft Copilotの移行期限とチャット履歴保存の重要性" data-url="https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wZFJud256V1BRS0R2ZDRlOGNCRUtfZWJyQUEtajRpRGZBLXU2MnVtV2dOSldzMTFPLTV6dmtjMWZMbkl4V1kzUUxZa1VTQVBaOTRKek9zSmFhZjdjX3ZkSnFSTDJ1Qlh4?oc=5" onclick="toggleMemo(this)">🔖 メモに追加</button>
+          <button class="memo-btn" data-title="Microsoft CopilotとEdgeにおけるパスワードおよび閲覧履歴の同期機能の提供へ" data-url="https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hN19STWlvWmRmMWZFOUgzN3R3MTZvVFAxNHktOVZKRWJkOXBOOERoakI3TEFWRWtvOEdzZElub1UyVmtkblhyemwtdXhkZENvYjVuVXFJZDgwVGU3SmRxeGpwQkZFZ05H?oc=5" onclick="toggleMemo(this)">🔖 メモに追加</button>
         </div>
       </div>
     </article>
@@ -555,28 +557,28 @@
       <article class="radar-card">
         <div>
           <div class="card-meta">
-            <span class="badge badge-ms">MS小ネタ</span>
+            <span class="badge badge-ms">Microsoft小ネタ</span>
           </div>
-          <h3 class="radar-title">Mac標準「メール」アプリでのExchange Online利用に関する注意点</h3>
-          <p class="radar-body">Exchange OnlineのEWS（Exchange Web Services）のサポートが2027年4月1日に終了予定。Macの標準メールアプリなどで影響が出るため、情シス部門による事前のクライアント環境の確認と移行計画の策定が急務となっている。</p>
-          <div class="radar-why"><strong>なぜ今話題？：</strong>長期的なレガシープロトコル廃止の流れの一環であり、今から代替手段の検証を進めないと直前に現場でトラブルが多発するため。</div>
+          <h3 class="radar-title">Exchange OnlineのSMTP AUTH基本認証がまもなくデフォルト無効化へ</h3>
+          <p class="radar-body">Exchange OnlineにおけるSMTP AUTHの基本認証が、いよいよデフォルトで無効化される時期が迫っています。レガシーなアプリケーションや古い複合機などからメール送信を行っている環境では、事前のOAuth対応や代替手段への切り替えが必須となります。管理者の方は直前のトラブルを防ぐため、対象テナントの設定状況を早急に確認しましょう。</p>
+          <div class="radar-why"><strong>なぜ今話題？：</strong>セキュリティ強化の観点から長年アナウンスされてきたレガシー認証の廃止がいよいよ本格化するため。</div>
         </div>
 
         <textarea hidden id="ai-prompt-qr-1">以下のトピックについて、もう少し詳しく教えてください。
 
-【タイトル】Mac標準「メール」アプリでのExchange Online利用に関する注意点
-【カテゴリ】MS小ネタ
-【概要】Exchange OnlineのEWS（Exchange Web Services）のサポートが2027年4月1日に終了予定。Macの標準メールアプリなどで影響が出るため、情シス部門による事前のクライアント環境の確認と移行計画の策定が急務となっている。
-【なぜ今話題か】長期的なレガシープロトコル廃止の流れの一環であり、今から代替手段の検証を進めないと直前に現場でトラブルが多発するため。
-【元記事URL】https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4X0Zka2tXaXVEX0c1UWxvMUgwMmtRYVZTWDlvZnFjQWdBNFpCSHBNLWc5blgxQ1VtMVBGVlg5LTQ5MDJiLVFDaWF2d0Fvc0hXZFQ3RUZBTHI3TjE2emdpa01sakJ1ajZt?oc=5
+【タイトル】Exchange OnlineのSMTP AUTH基本認証がまもなくデフォルト無効化へ
+【カテゴリ】Microsoft小ネタ
+【概要】Exchange OnlineにおけるSMTP AUTHの基本認証が、いよいよデフォルトで無効化される時期が迫っています。レガシーなアプリケーションや古い複合機などからメール送信を行っている環境では、事前のOAuth対応や代替手段への切り替えが必須となります。管理者の方は直前のトラブルを防ぐため、対象テナントの設定状況を早急に確認しましょう。
+【なぜ今話題か】セキュリティ強化の観点から長年アナウンスされてきたレガシー認証の廃止がいよいよ本格化するため。
+【元記事URL】https://techcommunity.microsoft.com/t5/exchange-team-blog/reminder-smtp-auth-basic-authentication-will-be-disabled-by/ba-p/4583078
 
 前提知識がなくてもわかるように背景を整理したうえで、今後注目すべきポイントを3点挙げてください。</textarea>
 
         <div class="card-footer">
-          <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4X0Zka2tXaXVEX0c1UWxvMUgwMmtRYVZTWDlvZnFjQWdBNFpCSHBNLWc5blgxQ1VtMVBGVlg5LTQ5MDJiLVFDaWF2d0Fvc0hXZFQ3RUZBTHI3TjE2emdpa01sakJ1ajZt?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
+          <a href="https://techcommunity.microsoft.com/t5/exchange-team-blog/reminder-smtp-auth-basic-authentication-will-be-disabled-by/ba-p/4583078" target="_blank" rel="noopener">元記事 ↗</a>
           <div class="footer-actions">
             <button class="ai-btn" onclick="openDeepDive('ai-prompt-qr-1')">🤖 深掘り</button>
-            <button class="memo-btn" data-title="Mac標準「メール」アプリでのExchange Online利用に関する注意点" data-url="https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4X0Zka2tXaXVEX0c1UWxvMUgwMmtRYVZTWDlvZnFjQWdBNFpCSHBNLWc5blgxQ1VtMVBGVlg5LTQ5MDJiLVFDaWF2d0Fvc0hXZFQ3RUZBTHI3TjE2emdpa01sakJ1ajZt?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
+            <button class="memo-btn" data-title="Exchange OnlineのSMTP AUTH基本認証がまもなくデフォルト無効化へ" data-url="https://techcommunity.microsoft.com/t5/exchange-team-blog/reminder-smtp-auth-basic-authentication-will-be-disabled-by/ba-p/4583078" onclick="toggleMemo(this)">🔖 メモ</button>
           </div>
         </div>
       </article>
@@ -584,28 +586,28 @@
       <article class="radar-card">
         <div>
           <div class="card-meta">
-            <span class="badge badge-ms">MS小ネタ</span>
+            <span class="badge badge-ms">Microsoft小ネタ</span>
           </div>
-          <h3 class="radar-title">Microsoft IntuneでのWindows Server管理機能の拡充</h3>
-          <p class="radar-body">これまでPC中心だったMicrosoft Intuneを用いたクラウド管理の対象が、ワークステーション等で利用されるWindows Serverにも拡大。クラウド側から一元的にポリシーやセキュリティを統括できるようになり、インフラ管理の柔軟性が向上する。</p>
-          <div class="radar-why"><strong>なぜ今話題？：</strong>オンプレミスサーバーのクラウド統合を進める企業が増える中、管理工数を削減する現実的なアプローチとして注目されているため。</div>
+          <h3 class="radar-title">Microsoft Copilotのチャット履歴保存に関する注意喚起</h3>
+          <p class="radar-body">Microsoftは、従来のCopilotチャットの保存やアクセスに関して、年末に向けた重要な期限を発表しています。ユーザーは自身の大切なチャット履歴やデータを失わないよう、指定された期日までに新しいアプリ環境への移行やアクセスを行う必要があります。日常的にCopilotを活用しているユーザーや管理者は、見落としがないよう注意が必要です。</p>
+          <div class="radar-why"><strong>なぜ今話題？：</strong>移行期間の期限が迫っており、保存漏れによるデータ損失を防ぐ必要があるため。</div>
         </div>
 
         <textarea hidden id="ai-prompt-qr-2">以下のトピックについて、もう少し詳しく教えてください。
 
-【タイトル】Microsoft IntuneでのWindows Server管理機能の拡充
-【カテゴリ】MS小ネタ
-【概要】これまでPC中心だったMicrosoft Intuneを用いたクラウド管理の対象が、ワークステーション等で利用されるWindows Serverにも拡大。クラウド側から一元的にポリシーやセキュリティを統括できるようになり、インフラ管理の柔軟性が向上する。
-【なぜ今話題か】オンプレミスサーバーのクラウド統合を進める企業が増える中、管理工数を削減する現実的なアプローチとして注目されているため。
-【元記事URL】https://techcommunity.microsoft.com/t5/intune-customer-success/manage-windows-servers-alongside-pcs-with-microsoft-intune/ba-p/4572643
+【タイトル】Microsoft Copilotのチャット履歴保存に関する注意喚起
+【カテゴリ】Microsoft小ネタ
+【概要】Microsoftは、従来のCopilotチャットの保存やアクセスに関して、年末に向けた重要な期限を発表しています。ユーザーは自身の大切なチャット履歴やデータを失わないよう、指定された期日までに新しいアプリ環境への移行やアクセスを行う必要があります。日常的にCopilotを活用しているユーザーや管理者は、見落としがないよう注意が必要です。
+【なぜ今話題か】移行期間の期限が迫っており、保存漏れによるデータ損失を防ぐ必要があるため。
+【元記事URL】https://news.google.com/rss/articles/CBMid0FVX3lxTE9vbnI5dXRhME1rN3pLd2ZXUll5ZXh5MGJneFJ1ck42R0RPMUFRbDZPSWYzUFpXeVJMLXlHUk9jVUNpMkdMc2JuOXk0R1JsSUQ0RnA5NDZILUdfOGhVSkh4M21PUmdPdlo4QW1tQUFHTElfQk9Valo4?oc=5
 
 前提知識がなくてもわかるように背景を整理したうえで、今後注目すべきポイントを3点挙げてください。</textarea>
 
         <div class="card-footer">
-          <a href="https://techcommunity.microsoft.com/t5/intune-customer-success/manage-windows-servers-alongside-pcs-with-microsoft-intune/ba-p/4572643" target="_blank" rel="noopener">元記事 ↗</a>
+          <a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE9vbnI5dXRhME1rN3pLd2ZXUll5ZXh5MGJneFJ1ck42R0RPMUFRbDZPSWYzUFpXeVJMLXlHUk9jVUNpMkdMc2JuOXk0R1JsSUQ0RnA5NDZILUdfOGhVSkh4M21PUmdPdlo4QW1tQUFHTElfQk9Valo4?oc=5" target="_blank" rel="noopener">元記事 ↗</a>
           <div class="footer-actions">
             <button class="ai-btn" onclick="openDeepDive('ai-prompt-qr-2')">🤖 深掘り</button>
-            <button class="memo-btn" data-title="Microsoft IntuneでのWindows Server管理機能の拡充" data-url="https://techcommunity.microsoft.com/t5/intune-customer-success/manage-windows-servers-alongside-pcs-with-microsoft-intune/ba-p/4572643" onclick="toggleMemo(this)">🔖 メモ</button>
+            <button class="memo-btn" data-title="Microsoft Copilotのチャット履歴保存に関する注意喚起" data-url="https://news.google.com/rss/articles/CBMid0FVX3lxTE9vbnI5dXRhME1rN3pLd2ZXUll5ZXh5MGJneFJ1ck42R0RPMUFRbDZPSWYzUFpXeVJMLXlHUk9jVUNpMkdMc2JuOXk0R1JsSUQ0RnA5NDZILUdfOGhVSkh4M21PUmdPdlo4QW1tQUFHTElfQk9Valo4?oc=5" onclick="toggleMemo(this)">🔖 メモ</button>
           </div>
         </div>
       </article>
@@ -615,8 +617,8 @@
 
     <div class="section-label">Cross Analysis — 編集長コラム</div>
     <section class="column-card">
-      <h2 class="article-title">境界防御の崩壊とクラウド管理の統合：情シスが今直面しているパラダイムシフト</h2>
-      <p style="margin:0;">本日のニュースでは、サードパーティ製ITSMツールやレガシープロトコルを狙った不正アクセスと、IntuneやCopilotに見られるクラウド基盤の統合・仕様変更が同時にクローズアップされています。これらは一見異なる事象に見えますが、「従来のオンプレミスや個別ツールの境界線が曖昧になり、クラウド側の厳格なガバナンスと一本化された管理が不可欠になっている」という共通の文脈で繋がっています。エンジニアや管理者は、単体のパッチ適用やアプリ更新に終始するのではなく、組織全体の認証経路とデバイス・データのライフサイクルを一気通貫で見直す視点を持たなければなりません。</p>
+      <h2 class="article-title">エンドポイント管理の高度化とAI・クラウド機能統合がもたらす運用の変化</h2>
+      <p style="margin:0;">本日は、Windows Autopilotによるデバイス準備の透明化やIntuneの進化といった基盤レイヤーのニュースと、CopilotやEdgeの同期機能といったAI・モダンワーク寄りのトピックが並びました。これらは一見異なる領域に見えますが、「ユーザーの初期セットアップや日常のワークフローにおける迷いや分断をなくし、シームレスにつなぐ」という共通の方向性を持っています。管理者としては、単に新機能を導入するだけでなく、セキュリティポリシーとのバランスをどう取るかという視点がますます重要になってきています。</p>
     </section>
   </main>
 
@@ -689,7 +691,7 @@
     }
 
     function copyMemos() {
-      const lines = ["**📌 気になったトピック (2026/12/24 (Thu))**"];
+      const lines = ["**📌 気になったトピック (2026/12/25 (Fri))**"];
       for (const [title, url] of savedMemos.entries()) {
         lines.push(`- ${title}\n  ${url}`);
       }
